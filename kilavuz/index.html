@@ -35,7 +35,7 @@ b.k{background:#a85a2a;color:#fff;border-radius:5px;padding:0 6px;font-weight:60
 <main>
 <a class="back" href="/">‹ MEKSET</a>
 <h1>MEKSET Kullanım Kılavuzu</h1>
-<p class="d">Son güncelleme: 8 Kasım 2026 · Her bölüm uygulamadaki menü sırasını izler. Çizimler basit şemalardır; telefonunuzdaki ekran biraz farklı görünebilir.</p>
+<p class="d">Son güncelleme: 25 Kasım 2026 · Her bölüm uygulamadaki menü sırasını izler. Çizimler basit şemalardır; telefonunuzdaki ekran biraz farklı görünebilir.</p>
 
 <div class="toc">
 <b>İçindekiler</b>
@@ -55,6 +55,7 @@ b.k{background:#a85a2a;color:#fff;border-radius:5px;padding:0 6px;font-weight:60
 <li><a href="#olcu">FIT, Ölçü, Kolon ve Niş</a></li>
 <li><a href="#uretim">Üretim</a></li>
 <li><a href="#ipuclari">İpuçları</a></li>
+<li><a href="#yeni">Yeni özellikler: hazır mutfak, ada, gardırop, şablon, sunum, renkler</a></li>
 </ol>
 </div>
 
@@ -263,7 +264,7 @@ b.k{background:#a85a2a;color:#fff;border-radius:5px;padding:0 6px;font-weight:60
 <tr><td>Taç</td><td>Olmasın · Düz taç · Kademeli taç · Klasik taç. Seçince <b>Yükseklik</b> kutusu çıkar. Taç üst dolap dizisinin <b>üstüne</b> eklenir.</td></tr>
 <tr><td>Işık bandı</td><td>Olmasın · Düz ışık bandı · Yuvarlak ışık bandı · Pahlı ışık bandı. Seçince <b>Yükseklik</b> kutusu çıkar. Işık bandı üst dolap dizisinin <b>altına</b> eklenir.</td></tr>
 </table>
-<div class="note">Fiyatlar Proje Ayarları'nda değil, <b>Üretim › Fiyat</b> sekmesinde girilir.</div>
+<div class="note">Fiyatlar Proje Ayarları'nda değil, <b>Üretim › Fiyat</b> menüsünde girilir.</div>
 
 <h2 id="yapim">7. Yapım</h2>
 <h3>7.1 Dolap alanı (duvar ölçüsü)</h3>
@@ -319,109 +320,44 @@ b.k{background:#a85a2a;color:#fff;border-radius:5px;padding:0 6px;font-weight:60
 <tr><td>Ölçü</td><td>Cetvel ölçülerini açar veya kapatır.</td></tr>
 <tr><td>Üretim</td><td>Kesim listesine geçer (<a href="#uretim">14. bölüm</a>).</td></tr>
 </table>
-<p><b>Dolaba tek dokunuş:</b> Yerleşmiş bir dolaba dokununca altta <b class="k">Düzenle</b> ve <b class="k">Kaldır</b> şeridi çıkar. Dolabı kaldırırsanız kısa bir süre <b class="k">Dolap kaldırıldı · Geri al</b> görünür; onay sorusu yoktur, yanlışlıkla silerseniz Geri al deyin.</p>
+<p><b>Dolaba tek dokunuş:</b> Yerleşmiş bir dolaba dokununca o dolabın menüsü açılır (<a href="#dolap">8.3</a>). Dolabı kaldırırsanız kısa bir süre <b class="k">Dolap kaldırıldı · Geri al</b> görünür; onay sorusu yoktur, yanlışlıkla silerseniz Geri al deyin.</p>
 <p><b>Odayı gezmek:</b> Parmağınızla odayı çevirebilir, yaklaşıp uzaklaşabilirsiniz. Ekranın en uygun hale gelmesi için FIT kullanın.</p>
 
 <h2 id="dolap">8. Dolap ekleme ve dolap menüsü</h2>
 <h3>8.1 Dolap türünü seçmek</h3>
-<p><b class="k">Dolap</b> düğmesine dokunun. Önce grup, sonra o grubun çeşitleri çıkar. Köşe çeşitleri yalnız iki duvarlı (KÖŞE) odada görünür.</p>
-<figure class="fig">
-<svg viewBox="0 0 640 250" role="img" aria-label="Dolap türü menüsü">
-<g font-family="system-ui,sans-serif" font-size="13">
-<rect x="10" y="10" width="110" height="230" rx="10" fill="#fff" stroke="#bfae9b" stroke-width="2"/>
-<g text-anchor="middle"><rect x="20" y="20" width="90" height="36" rx="8" fill="#a85a2a"/><text x="65" y="43" fill="#fff">Tezgah altı</text>
-<rect x="20" y="62" width="90" height="36" rx="8" fill="#f3e7d8"/><text x="65" y="85">Normal alt</text>
-<rect x="20" y="104" width="90" height="36" rx="8" fill="#f3e7d8"/><text x="65" y="127">Üst</text>
-<rect x="20" y="146" width="90" height="36" rx="8" fill="#f3e7d8"/><text x="65" y="169">Boy</text>
-<rect x="20" y="188" width="90" height="36" rx="8" fill="#f3e7d8"/><text x="65" y="211">Yan</text></g>
-<path d="M126 125h30" stroke="#a85a2a" stroke-width="3"/><path d="M156 125l-9-7v14z" fill="#a85a2a"/>
-<g fill="#2b2118">
-<text x="172" y="30" font-weight="700">Tezgah altı</text><text x="172" y="50">Normal · Evye / Lavabo · Fırın · Kör köşe · L köşe</text>
-<text x="172" y="82" font-weight="700">Normal alt</text><text x="172" y="102">Normal · Bulaşık mak. yeri · Kör köşe · L köşe</text>
-<text x="172" y="134" font-weight="700">Üst</text><text x="172" y="154">Normal · Kombi dolabı · Kör köşe · L köşe</text>
-<text x="172" y="186" font-weight="700">Boy</text><text x="172" y="206">Normal · Fırın dolabı · Buzdolabı</text>
-<text x="172" y="238" font-weight="700">Yan</text><text x="214" y="238">Yan alt · Yan tezgah altı · Yan üst</text>
-</g></g></svg>
-<figcaption>Önce gruba, sonra çeşide dokunursunuz. Menüyü kapatmak için ✕ kullanın.</figcaption>
-</figure>
-<h3>8.2 Ölçüyü girmek ve yerleştirmek</h3>
-<figure class="fig">
-<svg viewBox="0 0 640 140" role="img" aria-label="Dolap ekleme adımları">
-<g font-family="system-ui,sans-serif" font-size="13" text-anchor="middle">
-<rect x="10" y="20" width="140" height="90" rx="10" fill="#f3e7d8" stroke="#a85a2a"/><text x="80" y="50" font-weight="700">1. Tür seç</text><text x="80" y="72" font-size="12" fill="#7a6a5a">Dolap › grup › çeşit</text>
-<path d="M156 65h30" stroke="#a85a2a" stroke-width="3"/><path d="M186 65l-9-7v14z" fill="#a85a2a"/>
-<rect x="190" y="20" width="140" height="90" rx="10" fill="#f3e7d8" stroke="#a85a2a"/><text x="260" y="50" font-weight="700">2. Ölçü gir</text><text x="260" y="72" font-size="12" fill="#7a6a5a">Genişlik, yükseklik…</text>
-<path d="M336 65h30" stroke="#a85a2a" stroke-width="3"/><path d="M366 65l-9-7v14z" fill="#a85a2a"/>
-<rect x="370" y="20" width="120" height="90" rx="10" fill="#a85a2a"/><text x="430" y="50" font-weight="700" fill="#fff">3. YERLEŞTİR</text><text x="430" y="72" font-size="12" fill="#f7e6d6">duvara oturur</text>
-<path d="M496 65h30" stroke="#a85a2a" stroke-width="3"/><path d="M526 65l-9-7v14z" fill="#a85a2a"/>
-<rect x="530" y="20" width="100" height="90" rx="10" fill="#f3e7d8" stroke="#a85a2a"/><text x="580" y="50" font-weight="700">4. BİTİR</text><text x="580" y="72" font-size="12" fill="#7a6a5a">istersen düzenle</text>
-</g></svg>
-<figcaption>Bir dolabın yolculuğu: tür, ölçü, yerleştirme, bitirme.</figcaption>
-</figure>
-<ol>
-<li>Dolap türünü seçin. Altta dolap menüsü (panel) açılır; başlığında dolabın adı yazar. Köşeli odada hangi duvara konacağı da (ör. "2. Duvar") görünür.</li>
-<li><b>Ölçü</b> sekmesinde kutulara dokunup ölçüleri girin: <b>Genişlik</b>, <b>Yükseklik</b>, <b>Derinlik</b> (üst dolapta ayrıca <b>Yerden yükseklik</b>). Alt kutudaki büyük tuş <b class="k">İleri ›</b> ile sonrakine geçer; son kutuda tuş <b class="k">YERLEŞTİR</b> olur.</li>
-<li>Daha önce aynı türden bir dolap yerleştirdiyseniz <b class="k">Son ölçüyü kullan</b> düğmesi çıkar; ölçüleri yeniden yazmadan alır.</li>
-<li><b class="k">YERLEŞTİR</b> dolabı duvara oturtur. Menü açık kalır ve <b>✓ Dolap yerleşti</b> uyarısı görünür; bu aşamada kapak, iç, bölme gibi ayrıntıları değiştirebilirsiniz.</li>
-<li><b class="k">BİTİR</b> ile dolabı tamamlarsınız. Daha önce yerleşmiş bir dolabı düzenliyorsanız alttaki düğme <b class="k">TAMAM</b> olur.</li>
-<li><b class="k">İptal</b> dolabı eklemeyi vazgeçer. <b class="k">Aynısını ekle</b> aynı ölçü ve içerikte yeni bir dolap hazırlar.</li>
-</ol>
-<div class="note">Panel kapanırsa (dışarı dokunursanız) taslak duvarda durur; altta <b class="k">Yerleştir</b> · <b class="k">Düzenle</b> · <b class="k">İptal</b> şeridi çıkar. Dolap eklerken menüyü parmağınızla sürükleyip yerini değiştirebilirsiniz.</div>
-
-<h3>8.3 Dolap menüsünün sekmeleri</h3>
-<p>Menünün üstündeki sekmeler dolap türüne göre değişir:</p>
+<p><b class="k">Dolap</b> düğmesine dokunun. Önce grup, sonra o grubun çeşitleri çıkar:</p>
 <table>
-<tr><th>Dolap</th><th>Sekmeler</th></tr>
-<tr><td>Normal alt, Üst, Tezgah altı</td><td>Ölçü · İç · Kapak</td></tr>
-<tr><td>Kör köşe, L köşe</td><td>Ölçü · Köşe · İç</td></tr>
-<tr><td>Boy, Fırın dolabı, Buzdolabı, Yan dolaplar</td><td>Ölçü · Bölmeler</td></tr>
-<tr><td>Kombi dolabı</td><td>Ölçü · Kapak</td></tr>
+<tr><th>Grup</th><th>Çeşitler</th></tr>
+<tr><td>Tezgah altı</td><td>Dolap · Kör köşe · L köşe. Dolap seçilince türü: Normal · Evye / Lavabo · Fırın · Blş. mak.</td></tr>
+<tr><td>Normal alt</td><td>Tezgahsız alt dolap (ör. salon, banyo)</td></tr>
+<tr><td>Üst</td><td>Üst dolap, davlumbaz yeri, kör köşe, L köşe</td></tr>
+<tr><td>Boy</td><td>Boy dolap, fırın dolabı, buzdolabı yeri</td></tr>
+<tr><td>Yan/gömme</td><td>Gömme · Gardırop · Büfe · Yan tezgah altı · Yan üst</td></tr>
 </table>
-<h4>Ölçü sekmesi</h4>
+<p class="note">Köşe çeşitleri yalnız iki duvarlı (KÖŞE) odada görünür.</p>
+<h3>8.2 Kendin yap · Öneri · Ada</h3>
+<p>Tezgah altı dolapta, gardıropta ve büfede menünün üstünde seçim vardır:</p>
 <ul>
-<li>Üst dolapta, alt dolapla aranızdaki mesafe ("Alt dolapla arası … mm") gösterilir. 450 mm'den azsa uyarı çıkar: çalışırken başa çarpabilir, davlumbaz sığmayabilir.</li>
-<li>Kolon önündeki dolapta "Kolon önü" notu çıkar; çok sığ dolap (alt ve boy için 300 mm, üst için 150 mm altı) için uyarı verilir.</li>
-<li>Kolondan geniş bir dolap kolona denk gelirse program <b>kolon çentiği</b> açar (çentik ölçüleri kolondan gelir, yalnız okunur). Çentik istemezseniz <b class="k">Kolonun yanına al</b> ile dolabı kolonun yanına kaydırırsınız.</li>
+<li><b class="k">Kendin yap</b>: ölçüleri siz girersiniz (Genişlik, Yükseklik, Derinlik). Tuş takımında <b class="k">İleri ›</b> sonraki kutuya geçer; sonda <b class="k">YERLEŞTİR</b> dolabı duvardaki ilk boş yere oturtur.</li>
+<li><b class="k">Öneri</b>: hazır düzenler. Tezgah altında <a href="#hazir-mutfak">hazır mutfak</a>, gardıropta Standart · Çok askı · Çok çekmece · Sürgülü · Raflı gömme, büfede Kahve köşesi · Vitrinli · Konsol · Gizli kahve · Ayaklı takım · Gömme vitrinli · Bar. Genişliği ve yüksekliği yazın, <b class="k">Yerleştir</b>'e basın; öneri ölçüye göre kendiliğinden kurulur.</li>
+<li><b class="k">Ada</b>: mutfak adası menüsü (<a href="#ada">16.2</a>).</li>
 </ul>
-<h4>Kapak sekmesi</h4>
-<figure class="fig">
-<svg viewBox="0 0 640 150" role="img" aria-label="Kapak açılış yönleri">
-<g font-family="system-ui,sans-serif" font-size="13" text-anchor="middle">
-<g stroke="#7a6a55" stroke-width="2" fill="#ede9e1">
-<rect x="30" y="10" width="100" height="90"/>
-<rect x="190" y="10" width="100" height="90"/>
-<rect x="350" y="10" width="46" height="90"/><rect x="400" y="10" width="46" height="90"/>
-<rect x="510" y="10" width="100" height="90"/></g>
-<path d="M30 10l100 45L30 100" fill="none" stroke="#a85a2a" stroke-dasharray="4 3"/>
-<path d="M290 10l-100 45 100 45" fill="none" stroke="#a85a2a" stroke-dasharray="4 3"/>
-<path d="M350 10l46 45-46 45M446 10l-46 45 46 45" fill="none" stroke="#a85a2a" stroke-dasharray="4 3"/>
-<path d="M510 100l50-45 50 45" fill="none" stroke="#a85a2a" stroke-dasharray="4 3"/>
-<text x="80" y="124">Sağa (menteşe sağda)</text><text x="240" y="124">Sola (menteşe solda)</text><text x="398" y="124">İki kapak: ortadan</text><text x="560" y="124">Yukarı (klapa)</text>
-<text x="320" y="146" font-size="11" fill="#7a6a5a">Kesikli çizgi menteşe tarafını gösterir.</text>
-</g></svg>
-<figcaption>Kapak açılış seçenekleri (şematik). Kesikli "V" menteşenin olduğu kenarı gösterir.</figcaption>
-</figure>
-<ul>
-<li><b>Ön:</b> <b class="k">Kapak</b> · <b class="k">Çekmece</b> · <b class="k">Açık</b> (kapaksız). Üst dolapta çekmece seçeneği yoktur.</li>
-<li><b>Kapak adedi</b> veya <b>Çekmece adedi</b> artı/eksi ile ayarlanır. Geniş dolaplarda kapak adedi genişliğe göre kendiliğinden 1 veya 2 gelir.</li>
-<li><b>Açılış</b> (kapakta): <b class="k">Sola</b> · <b class="k">Sağa</b> · <b class="k">Yukarı (klapa)</b>. İki kapakta varsayılan <i>ortadan açılış</i>tır (hiçbir tuş basılı değil); Sola veya Sağa seçilebilir, seçili tuşa tekrar dokunmak varsayılana döndürür. Klapada tek kapak olur, kulp altta yatay durur ve piston sayısı maliyete girer.</li>
-<li><b>Dağılım</b> (çekmecede): <b class="k">Eşit</b> veya <b class="k">Üstteki dar</b>.</li>
-</ul>
-<h4>İç sekmesi</h4>
-<ul>
-<li><b>Raf:</b> <b class="k">Rafsız</b> / <b class="k">Raflı</b>. Raflıyı seçince <b>Raf adedi</b> ve <b>Raf türü</b> (<b class="k">Hareketli</b> / <b class="k">Sabit</b>) çıkar. Raflar eşit aralıkla dizilir. Çekmeceli dolapta raf olmaz.</li>
-<li><b>Gövde ayrıntıları:</b> <b>Alt kapama</b> ve <b>Arka kapama</b> için <b class="k">Ekle</b> / <b class="k">Çıkart</b>. Arka kapamayı çıkartırsanız arkalık kesim listesine girmez (evye, tesisat gibi yerler için). Alt kapama, evye dolabında yoktur.</li>
-<li><b>Gövde:</b> <b class="k">Tek bölme</b> veya <b class="k">Böl</b>. Böl'de geniş dolap, ortak dikmelerle yan yana bölmelere ayrılır; <b>Bölme sayısı</b> seçilir, bölmeler eşit genişliktedir ve her bölmenin içeriği (Kapak / Çekmece / Açık) ayrı seçilir. Bölmeler arasındaki kapak aralığı Proje Ayarları'ndan gelir.</li>
-<li><b>Yan kapama:</b> Yerleşmiş bir dolabın yanında boşluk varsa <b class="k">Yan kapama koy · sol</b> (veya sağ) çıkar. Konan yan kapama <b class="k">Yan kapamayı kaldır</b> ile alınır; dolgu konduysa <b class="k">Dolguyu kaldır</b> çıkar.</li>
-</ul>
-<h4>Bölmeler sekmesi (Boy, Fırın dolabı, Buzdolabı)</h4>
-<ul>
-<li>Boy dolap önce kapaksız boş kutu olarak gelir. <b class="k">+ Bölme</b> ilk basışta dolabı 3 eşit bölmeye ayırır, sonraki basışlarda bir bölme daha ekler.</li>
-<li>Her bölme bir satırdır (hepsi kapalı başlar, dokunan açılır). Bölmede <b class="k">Kapak</b> · <b class="k">Çekmece</b> · <b class="k">Açık</b> · <b class="k">Cihaz</b> seçilir. Cihaz: Buzdolabı · Fırın · Mikrodalga.</li>
-<li>Her bölmenin <b>yüksekliği</b> girilir; en üstteki "kalan"dır, kendiliğinden hesaplanır.</li>
-<li>Kapaklı veya açık bölmede <b class="k">Rafsız</b> / <b class="k">Raflı</b>, <b>Raf adedi</b>, <b class="k">Hareketli</b> / <b class="k">Sabit</b> seçilir. <b class="k">Askı panosu</b> (vestiyer) cihazsız bölmede eklenebilir.</li>
-<li><b>Gövde ayrıntıları:</b> Alt kapama, Arka kapama ve <b>Menteşe dikmesi</b> (Ekle/Çıkart). Dikme eklenince dikme tarafı için <b class="k">Dikme solda</b> / <b class="k">Dikme sağda</b> seçilir. Dikme kesim listesine çıkar.</li>
-</ul>
+<p>Dolabı parmakla tutup duvarda istediğiniz yere de sürükleyebilirsiniz. Komşu dolaba ya da duvar ucuna 6 cm yaklaşınca yapışır; dolu yere bırakılırsa en yakın boş yerde bekler.</p>
+<h3>8.3 Yerleşmiş dolabın menüsü</h3>
+<p>Dolaba dokunun; altta o dolabın menüsü açılır. Dolap seçiliyken ölçüleri (en, boy, derinlik, sağ ve sol boşluk) sahnede gösterilir.</p>
+<table>
+<tr><th>Tuş</th><th>Ne yapar</th></tr>
+<tr><td>Ölçü</td><td>Genişlik, yükseklik, derinlik (tuş takımıyla).</td></tr>
+<tr><td>Aynısı</td><td>Aynı ölçü ve içerikte yeni dolap hazırlar.</td></tr>
+<tr><td>Sil</td><td>Dolabı kaldırır; kısa süre <b class="k">Geri al</b> çıkar.</td></tr>
+<tr><td>Kapak</td><td>Kapak adedi (− +), açılış <b class="k">Sola</b> · <b class="k">Sağa</b> · <b class="k">Yukarı</b> (klapa), <b class="k">Camlı</b>.</td></tr>
+<tr><td>Çekmece</td><td>Çekmece adedi (− +), dağılım <b class="k">Eşit</b> · <b class="k">Üst dar</b>.</td></tr>
+<tr><td>Açık</td><td>Kapaksız, raflı dolap.</td></tr>
+<tr><td>Raf</td><td>Raf adedi.</td></tr>
+<tr><td>Diğer</td><td>Gövde ayrıntıları (alt/arka kapama, kuşak), köşe ve kolon seçenekleri.</td></tr>
+<tr><td>✓</td><td>Menüyü kapatır.</td></tr>
+</table>
+<p class="note"><b>Gardırop, gömme ve büfede</b> önce dolaba dokunun, şeritte <b class="k">Düzenle</b>'ye basın. Ana satırda Ölçü · Bölme · Kutu · Kapak (Menteşeli / Sürgülü) · Yüklük · Şablon vardır. Bir bölmeye dokununca o bölmenin satırı açılır: <b class="k">Kat</b> (kat sayısı ve yükseklik), <b class="k">Raf</b>, <b class="k">Kapak</b> (Sol · Sağ · Camlı · Ayna · Çekmece · Açık). Düzenlerken kapaklar açık görünür, iç düzen görülsün diye.</p>
 
 <h2 id="turler">9. Dolap türleri</h2>
 <figure class="fig">
@@ -442,12 +378,12 @@ b.k{background:#a85a2a;color:#fff;border-radius:5px;padding:0 6px;font-weight:60
 <table>
 <tr><th>Tür</th><th>Ne için? Dikkat edilecekler</th></tr>
 <tr><td><b>Normal alt</b></td><td>Tam üst tablalı alt dolap. <b>Bulaşık mak. yeri</b>: makine için yer ayırır.</td></tr>
-<tr><td><b>Tezgah altı</b></td><td>Üstü tezgahla kapanacak alt dolap: tam üst tabla yoktur, onun yerine ön ve arka kuşak vardır (<b>Normal</b>: ön yatık + arka dik; genişlik Proje Ayarları › Kuşak genişliği). <b>Evye / Lavabo</b>: iki kuşak da diktir, arkası açıktır. <b>Fırın</b>: altta çekmece, üstte fırın yeri olan tezgah altı dolap; çekmece yüksekliğini siz girersiniz, fırın yeri kalanı alır. Bölmeleri <b>Bölmeler</b> sekmesinden değiştirilir.</td></tr>
+<tr><td><b>Tezgah altı</b></td><td>Üstü tezgahla kapanacak alt dolap: tam üst tabla yoktur, onun yerine ön ve arka kuşak vardır (<b>Normal</b>: ön yatık + arka dik; genişlik Proje Ayarları › Kuşak genişliği). <b>Evye / Lavabo</b>: iki kuşak da diktir, arkası açıktır. <b>Fırın</b>: altta çekmece, üstte fırın yeri olan tezgah altı dolap; çekmece yüksekliğini siz girersiniz, fırın yeri kalanı alır. Çekmece ve fırın yeri dolabın menüsünden değiştirilir.</td></tr>
 <tr><td><b>Üst</b></td><td>Duvara asılı dolap. <b>Yerden yükseklik</b> girilir. Kapak adedi 1 veya 2; yukarı açılan (klapa) seçilebilir. <b>Kombi dolabı</b>: tek kapak, rafsız, altı ve arkası açık; kapakta 3 havalandırma yarığı (usta açar). Öneri genişlik 600, derinlik en az 350 mm. Kombi kılavuzuna ve gaz şirketi kurallarına uyun.</td></tr>
 <tr><td><b>Boy</b></td><td>Yerden yukarı kadar uzanan dolap. Bölmelerle ayrılır (<a href="#dolap">8.3</a>). <b>Fırın dolabı (boy)</b>: <i>Fırın yeri</i> yüksekliği girilir. <b>Buzdolabı</b>: <i>Buzdolabı yeri</i> yüksekliği girilir; üstteki bölme kalan yükseklikle kendiliğinden belirlenir (kapaklı veya açık olabilir). <b>Arkalık: Var/Yok</b> düğmesi vardır. Fırın ve buzdolabı dolabında menteşe dikmesi yoktur.</td></tr>
-<tr><td><b>Kör köşe</b></td><td>Köşede, diğer duvardaki dolabın arkasına uzanan kör bölgeli tek kapaklı dolap. <b>Köşe</b> sekmesinde <i>Kör taraf</i> (köşeye göre otomatik) ve <i>Kör bölge</i> (yerleşince hesaplanır) okunur. Kapak, karşı dolap kapağından 2 mm sonra başlar; kulp dış uçta, menteşe köşe tarafında menteşe dikmesindedir. Kör bölge dar kalırsa uyarı çıkar.</td></tr>
-<tr><td><b>L köşe</b></td><td>İki kollu köşe dolabı. <b>Ölçü</b> sekmesinde <b>Sol kol</b> ve <b>Sağ kol</b> girilir. <b>Köşe</b> sekmesinde: kapak (katlanır iki kanat, ölçüleri gösterilir), <b>Menteşe tarafı</b> (Sol kol / Sağ kol), <b>Köşe dolgusu</b> (Çıkart / Ekle ve hazır ölçüler ya da <b>Dolgu</b> kutusu). Kulp kendiliğinden kulplu kanadın dış ucundadır. Köşe 90° olmalıdır.</td></tr>
-<tr><td><b>Yan</b></td><td><b>Yan alt</b>, <b>Yan tezgah altı</b>, <b>Yan üst</b>: geniş, bölmeli dolaplardır. Boş kutu olarak gelir; <b>+ Bölme</b> ile bölmeler eklenir. Her bölmenin <i>genişliği</i> yazılabilir (boş bırakılanlar kalanı eşit paylaşır). Her bölme kat kat (Alt kat, Üst kat…) ayrılabilir; her katta <b>Kapak</b> / <b>Çekmece</b> / <b>Açık</b>, kapak ve çekmece adedi, raf adedi ve türü, kat yüksekliği seçilir. Bölmeler arasında <b>Dikme ayarı</b> ile menteşe dikmesi (Solda / Sağda) kullanılabilir. Kapaklarda açılış yönü seçilir (yan üstte ayrıca Yukarı). Ortak odada çekmece olmaz; komşu bölmede çekmece varsa program uyarır.</td></tr>
+<tr><td><b>Kör köşe</b></td><td>Köşede, diğer duvardaki dolabın arkasına uzanan kör bölgeli tek kapaklı dolap. <b>Köşe</b> menüsünde <i>Kör taraf</i> (köşeye göre otomatik) ve <i>Kör bölge</i> (yerleşince hesaplanır) okunur. Kapak, karşı dolap kapağından 2 mm sonra başlar; kulp dış uçta, menteşe köşe tarafında menteşe dikmesindedir. Kör bölge dar kalırsa uyarı çıkar.</td></tr>
+<tr><td><b>L köşe</b></td><td>İki kollu köşe dolabı. <b>Ölçü</b> menüsünde <b>Sol kol</b> ve <b>Sağ kol</b> girilir. <b>Köşe</b> menüsünde: kapak (katlanır iki kanat, ölçüleri gösterilir), <b>Menteşe tarafı</b> (Sol kol / Sağ kol), <b>Köşe dolgusu</b> (Çıkart / Ekle ve hazır ölçüler ya da <b>Dolgu</b> kutusu). Kulp kendiliğinden kulplu kanadın dış ucundadır. Köşe 90° olmalıdır.</td></tr>
+<tr><td><b>Yan/gömme</b></td><td><b>Gömme</b>, <b>Gardırop</b>, <b>Büfe</b>, <b>Yan tezgah altı</b>, <b>Yan üst</b>: duvarı kaplayan, bölmeli dolaplar. Gardırop ve büfede hazır öneriler vardır (<a href="#hazir-yap">16.3</a>). Dolaba dokunup <b class="k">Düzenle</b> ile <b class="k">Bölme</b> sayısı, <b class="k">Kutu</b> ayrımı, <b class="k">Kapak</b> (Menteşeli / Sürgülü) ve <b class="k">Yüklük</b> seçilir; bir bölmeye dokununca o bölmenin <b class="k">Kat</b> sayısı ve yüksekliği, <b class="k">Raf</b> ve <b class="k">Kapak</b> (Sol · Sağ · Camlı · Ayna · Çekmece · Açık) seçilir.</td></tr>
 </table>
 
 <h2 id="bosluk">10. Boşluk, dolgu ve yan kapama</h2>
@@ -522,17 +458,17 @@ b.k{background:#a85a2a;color:#fff;border-radius:5px;padding:0 6px;font-weight:60
 <tr><td>Taç ekle / Taçı kaldır</td><td>Üst dolap dizisinin üstüne taç koyar veya kaldırır.</td></tr>
 <tr><td>Işık ekle / Işığı kaldır</td><td>Üst dolapların altına ışık bandı koyar veya kaldırır.</td></tr>
 <tr><td>Baza birleştir / Baza ayır</td><td>Alt dolapların bazalarını tek parça yapar veya dolap dolap ayırır.</td></tr>
-<tr><td>Mermer ekle (sadece görsel) / Mermeri kaldır</td><td>Tezgah üstü mermeri yalnız görünüm içindir; kesim listesine girmez.</td></tr>
-<tr><td>Baza kapama sol / sağ</td><td><b class="k">Var</b> / <b class="k">Yok</b>: bazanın uç tarafı kapansın mı. Yeni dolap konunca varsayılan <b>Var</b>'dır; "Yok" seçiminiz bu proje için hatırlanır. Örnek mutfakta kapamalar kapalı gelir.</td></tr>
-<tr><td>Taç kapama sol / sağ</td><td><b class="k">Var</b> / <b class="k">Yok</b>: tacın uç tarafı kapansın mı.</td></tr>
+<tr><td>Mermer ekle: Siyah ☐ Beyaz ☐</td><td>Kutuya dokununca o renkte mermer gelir; öbür kutu rengi değiştirir; işaretli kutu mermeri kaldırır. Mermer yalnız görünüm içindir, kesim listesine girmez. Mermerli evye dolabında batarya görünür.</td></tr>
+<tr><td>Baza kapama sol ☐ · sağ ☐</td><td>Bazanın uç tarafı kapansın mı (işaretliyse kapanır).</td></tr>
+<tr><td>Taç kapama sol ☐ · sağ ☐</td><td>Tacın uç tarafı kapansın mı (işaretliyse kapanır).</td></tr>
 </table>
 <div class="note">Taç ve ışık bandının türü ve yüksekliği Proje Ayarları › Üst'ten seçilir.</div>
 
 <h2 id="olcu">13. FIT, Ölçü, Kolon ve Niş</h2>
 <h3>FIT</h3>
-<p><b class="k">FIT</b> düğmesi görünüm şeridini açar: <b class="k">−</b> uzaklaştırır, <b class="k">+</b> yaklaştırır, ortadaki <b class="k">FIT</b> odayı ekrana sığdırır.</p>
+<p><b class="k">FIT</b> düğmesi görünüm şeridini açar: <b class="k">−</b> uzaklaştırır, <b class="k">+</b> yaklaştırır, ortadaki <b class="k">FIT</b> odayı ekrana sığdırır, <b class="k">Sunum</b> müşteriye gösterim modunu açar (<a href="#sunum">16.5</a>).</p>
 <h3>Ölçü</h3>
-<p><b class="k">Ölçü</b> cetveli açar: odadaki ölçü yazıları görünür ve <b class="k">Geri al</b> / <b class="k">İleri al</b> belirir. Kapatınca yalnız cetvel çizgisi kalır. Her değişiklik geçmişe yazılır, Geri al ile adım adım dönebilirsiniz.</p>
+<p><b class="k">Ölçü</b> sahnedeki ölçü yazılarını açar veya kapatır. Ne yazdığı <a href="#sahne-olcu">16.8</a>'de. Değişiklikleri geri almak için dolap kaldırınca çıkan <b class="k">Geri al</b> kullanılır.</p>
 <div class="note">Ücretsiz planın deneme döneminde ölçü yazıları gizlidir. Projenizde ücretsiz proje hakkınızı kullanırsanız her şey açılır.</div>
 <p style="background:#f3e7d8;border-left:4px solid #a85a2a;padding:10px 12px;border-radius:8px"><b>Büyük kolaylık:</b> Kolon veya nişi bir kez girdiğinizde dolap ölçüleri kolona göre kendiliğinden yerleşir. Kolonun önüne konan dolap kolona dayanır, kolondan geniş dolapta çentik otomatik açılır ve kesim listesine yazılır.</p><h3>Kolon / Çıkıntı ve Niş / Girinti</h3>
 <p>Duvarda çıkıntı (kolon, baca) veya girinti (niş) varsa onu bir ölçü yazısına dokunarak eklersiniz.</p>
@@ -548,10 +484,10 @@ b.k{background:#a85a2a;color:#fff;border-radius:5px;padding:0 6px;font-weight:60
 <figcaption>Kolon duvardan öne çıkar, niş duvarın içine girer (üstten bakış, şematik).</figcaption>
 </figure>
 <ol>
-<li>Önce duvarı seçin; altta o duvarın şeridi çıkar ("Duvar 1"). Bu şeritte <b class="k">Kolon / Çıkıntı</b>, <b class="k">Niş / Girinti</b> ve <b class="k">Ölçüyü Düzenle</b> düğmeleri vardır.</li>
-<li>Kolon veya nişi seçince üç kutu açılır: <b>Başlangıç</b> (duvarın solundan uzaklık), <b>Genişlik</b>, <b>Derinlik</b>. Değerleri yazıp <b class="k">Tamam</b>'a basın.</li>
+<li>Duvarın ölçü yazısına (ör. 4200) dokunun; altta o duvarın şeridi çıkar ("1. Duvar"). Şeritte <b class="k">Kolon / Çıkıntı</b>, <b class="k">Girinti / Niş</b> ve <b class="k">Duvar ölçüsü</b> düğmeleri vardır.</li>
+<li>Kolon veya nişi seçince üç kutu açılır: <b>Soldan</b> (duvarın solundan uzaklık), <b>Genişlik</b>, <b>Çıkıntı</b> (derinlik). Tuş takımında <b class="k">İleri ›</b> ile geçip <b class="k">Tamam</b>'a basın.</li>
 <li>Başlangıç 0 veya daha büyük, genişlik ve derinlik sıfırdan büyük olmalıdır.</li>
-<li><b>Ölçüyü Düzenle</b> duvarın en ve boy ölçüsünü değiştirir.</li>
+<li><b class="k">Duvar ölçüsü</b> duvarın en ve boy ölçüsünü değiştirir.</li>
 <li>Kolon eklediğiniz yerin önüne konan dolap kolonun yüzüne dayanır; kolondan geniş dolapta çentik açılır (<a href="#dolap">8.3</a>).</li>
 </ol>
 
@@ -577,6 +513,7 @@ b.k{background:#a85a2a;color:#fff;border-radius:5px;padding:0 6px;font-weight:60
 </figure>
 
 <h3>14.1 Kesim</h3>
+<figure class="fig"><img src="/img/u-kesim.jpg" alt="Kesim listesi" style="width:100%;max-width:380px;height:auto;border-radius:8px;display:block;margin:0 auto"><figcaption>Uygulamadaki gerçek Kesim sekmesi (46 dolaplı adalı mutfak).</figcaption></figure>
 <ul>
 <li>Üstte özet: toplam <b>parça</b> sayısı, <b>m²</b> ve kenar bandı <b>metre</b>.</li>
 <li><b>Dolap süzgeci</b> (Tümü ▾) listeyi tek dolaba indirir.</li>
@@ -598,9 +535,11 @@ b.k{background:#a85a2a;color:#fff;border-radius:5px;padding:0 6px;font-weight:60
 </table>
 
 <h3>14.2 Hırdavat</h3>
+<figure class="fig"><img src="/img/u-hirdavat.jpg" alt="Hırdavat listesi" style="width:100%;max-width:380px;height:auto;border-radius:8px;display:block;margin:0 auto"><figcaption>Hırdavat sekmesi: her kalemin toplamı ve dolap dolap adetleri.</figcaption></figure>
 <p>Menteşe, çekmece rayı, kulp, ayak gibi kalemler toplam adet olarak ve her dolaptaki adetleriyle listelenir. Adetler dolap eklendikçe kendiliğinden hesaplanır. Excel, CSV, PDF ve Yazdır düğmeleri vardır. Dolap yoksa "Hırdavat listesi boş" yazar.</p>
 
 <h3>14.3 Fiyat</h3>
+<figure class="fig"><img src="/img/u-fiyat.jpg" alt="Fiyat sekmesi" style="width:100%;max-width:380px;height:auto;border-radius:8px;display:block;margin:0 auto"><figcaption>Fiyat sekmesi: teklif bilgileri ve Maliyet listesi. Fiyat girilmemiş kalemlerde "fiyat gir" yazar.</figcaption></figure>
 <p>Maliyet ve teklifin hepsi buradadır. Önce fiyatlarınızı girersiniz, program toplamı hesaplar.</p>
 <table>
 <tr><th>Bölüm</th><th>İçerik</th></tr>
@@ -612,7 +551,8 @@ b.k{background:#a85a2a;color:#fff;border-radius:5px;padding:0 6px;font-weight:60
 <p>Teklifi <b class="k">Teklifi paylaş</b> ile metin olarak, <b class="k">PDF</b> ile dosya olarak paylaşabilir veya <b class="k">Yazdır</b> ile çıktı alabilirsiniz.</p>
 
 <h3>14.4 Plan</h3>
-<p>Parçalar plakalara dizilir. Plaka ölçüsü ve testere payı Fiyat sekmesinden girilir.</p>
+<figure class="fig"><img src="/img/u-plan.jpg" alt="Plaka kesim planı" style="width:100%;max-width:380px;height:auto;border-radius:8px;display:block;margin:0 auto"><figcaption>Plan sekmesi: parçaların plakaya yerleşimi, doluluk oranı ve en büyük artık.</figcaption></figure>
+<p>Parçalar plakalara dizilir. Plaka ölçüsü ve testere payı Fiyat menüsünden girilir.</p>
 <figure class="fig">
 <svg viewBox="0 0 640 170" role="img" aria-label="Plaka dizilimi şeması">
 <g font-family="system-ui,sans-serif" font-size="11" text-anchor="middle">
@@ -635,13 +575,55 @@ b.k{background:#a85a2a;color:#fff;border-radius:5px;padding:0 6px;font-weight:60
 <h2 id="ipuclari">15. İpuçları</h2>
 <ul>
 <li><b>Sırayı koruyun:</b> Proje Ayarları › Yapım › Üretim. Ayarları dolap koymadan önce yapmak işi kolaylaştırır; sonradan değiştirdiğiniz ayar yalnız yeni veya düzenlediğiniz dolaplara uygulanır.</li>
-<li><b>Kopyalama:</b> Aynı ölçüde birkaç dolap için <b>Aynısını ekle</b> ve <b>Son ölçüyü kullan</b> zaman kazandırır.</li>
+<li><b>Kopyalama:</b> Aynı ölçüde birkaç dolap için <b>Aynısı</b> ve <b>Takım şablonu</b> (16.4) zaman kazandırır.</li>
 <li><b>Yedek:</b> Önemli projeleri ⋯ › <b>Gönder (dosya olarak)</b> ile kendinize yollayın.</li>
 <li><b>Kesmeden önce</b> ilk işlerde ölçüleri kendi hesabınızla kontrol edin ve "Bu listede dikkat edin" kutusunu okuyun.</li>
 <li><b>Kayıt:</b> Projeleriniz telefonunuzda saklanır; sunucuya gönderilmez (<a href="/gizlilik/">Gizlilik Politikası</a>).</li>
 <li><b>Yardım:</b> Soru ve önerileriniz için <a href="mailto:support@mekset.com">support@mekset.com</a>.</li>
 </ul>
 <p class="d">Bu kılavuz uygulamanın güncel sürümüne göre hazırlanmıştır; yeni sürümlerde ekranlar küçük farklılıklar gösterebilir.</p>
+
+<h2 id="yeni">16. Yeni özellikler</h2>
+<h3 id="hazir-mutfak">16.1 Hazır mutfak</h3>
+<ol>
+<li><b class="k">Dolap › Tezgah altı › Dolap › Öneri</b>.</li>
+<li>Ekrandaki dolabı evyenin (su çıkışının) yerine çekip bırakın; sonra ocağın yerine çekip bırakın. Bıraktığınız yer cm olarak yazılır.</li>
+<li>Düzen seçin: Çekmeceli · Klasik · Boy dolap duvarı · Kahve köşeli · Açık raflı. Kutular: Buzdolabı (Sol / Sağ) · Bulaşık mak. · Tavana kadar · Ada (Kare / Oval).</li>
+<li><b class="k">Yerleştir</b>: alt, üst, boy dolaplar, davlumbaz, evye ve mermer kurulur. Beğenmezseniz <b class="k">Geri al</b>.</li>
+</ol>
+<p class="note">Duvarda kolon varsa önce kolonu girin (<a href="#olcu">13</a>). Çok derin kolonda program "dolap kolonun yanına alınmalı" uyarısı verir.</p>
+<h3 id="ada">16.2 Mutfak adası</h3>
+<p><b class="k">Dolap › Tezgah altı › Dolap › Ada</b> ya da adaya dokunun. Satırlar:</p>
+<ul>
+<li><b class="k">Tek</b> · <b class="k">Çift</b> taraflı; sol ve sağ uç <b class="k">Kare</b> · <b class="k">Oval</b> (oval uç açık raflı yarım daire); kare uçta <b class="k">Şelale</b> (mermer yere iner); tek taraflıda <b class="k">Oturma</b> (30 cm tezgah çıkıntısı).</li>
+<li>L odada adanın paralel olduğu duvar: <b class="k">1. Duvar</b> · <b class="k">2. Duvar</b>. Çift taraflıda dolabın gideceği taraf: <b class="k">Mutfak tarafı</b> · <b class="k">Salon tarafı</b>.</li>
+<li><b class="k">Boy</b>, <b class="k">Koridor</b> (duvar dolabıyla ada arası, öneri 100–120 cm), <b class="k">Soldan</b>.</li>
+</ul>
+<p class="note"><b>Geçiş payı:</b> Adanın iki ucunda ve arkasında en az 100 cm geçiş kalmalı. Program kalan geçişi cm olarak yazar; oval uç taşmasını da hesaba katar.</p>
+<p>Adaya dolap koymak için tezgah altı ya da normal alt dolabı adanın üstüne sürükleyin. Dolap seçiliyken ya da Ada menüsü açıkken adanın panelleri hafif şeffaf olur, arkadaki dolaplar görünür. Ada parçaları (sırt paneli, yan kapama, oval uç rafları) kesim listesine "Ada" başlığıyla girer; yarım daire parçalar için şablon/CNC notu yazılır.</p>
+<h3 id="hazir-yap">16.3 Gardırop, büfe, gömme dolap</h3>
+<p><b class="k">Dolap › Yan/gömme</b>. Öneriyi seçin, duvarın enini ve yüksekliğini yazın; bütün duvarı kaplayan takım kurulur. Sonra bölmeye dokunup kat, raf, kapak, ayna ve cam seçin. Yüklüğü kısaltmak için alt katın yüksekliğini büyütün.</p>
+<h3 id="sablon">16.4 Takım şablonu</h3>
+<p>Dolaba dokunun › <b class="k">Şablon</b> › <b class="k">Bitişikler</b> ya da <b class="k">Bu duvarın hepsi</b> › <b class="k">Kaydet</b>. Başka projede <b class="k">Dolap › Yan/gömme</b> altında şablonun adıyla tek seferde kurulur. Köşe dolapları ve yan kapama şablona girmez.</p>
+<h3 id="sunum">16.5 Sunum modu</h3>
+<p><b class="k">FIT › Sunum</b>: ölçüler ve menüler gizlenir, mutfak tam ekranda görünür. Parmakla döndürün, iki parmakla yaklaşın. <b class="k">Başa dön</b> ilk görünüşe, <b class="k">Çık</b> Yapım'a döner.</p>
+<h3 id="gorunum">16.6 Renk, kapak görünümü, mermer</h3>
+<ul>
+<li><b class="k">Proje Ayarları › Gövde › Renk / yüzey</b>: 10 tek renk ve 6 iki renk (gövde / kapak).</li>
+<li><b class="k">Kapak › Kapak görünümü</b>: Düz · Çerçeveli · İnce çerçeve · Dikey çizgili. Yalnız görünüm; kesim listesinde tek parça kapak.</li>
+<li><b class="k">Kapak › Camlı kapak</b>: çerçeve genişliği, cam kalınlığı ve türü (Şeffaf · Buzlu · Füme · Bronz). Cam ve çerçeve parçaları kesim listesine girer.</li>
+<li><b class="k">Taç Baza › Mermer ekle</b>: Siyah ☐ Beyaz ☐. Mermerli evye dolabında batarya ve evye görünür.</li>
+</ul>
+<h3 id="bazasiz">16.7 Bazasız proje</h3>
+<p><b class="k">Proje Ayarları › Alt yapı › Baza yüksekliği › Bazasız (ayaklar görünür)</b>: bütün dolaplarda baza kalkar, krom ayak görünür. Sahnede baza yerine "ayak N" yazar.</p>
+<h3 id="sahne-olcu">16.8 Sahnedeki ölçüler</h3>
+<ul>
+<li>Her dolabın üstünde eni, köşesinde D numarası (kesim listesindeki dolap numarası).</li>
+<li>Sıra sonunda boy (dikine) ve derinlik (mavi); kolon önündeki dolapta "der. 440 (kolon önü)".</li>
+<li>Boş yerler "N boş" (alt sırada ve üst sırada); üst dolabın altında "tezgah-üst N" (mermer varsa tezgahtan).</li>
+<li>Dolap sürüklerken sağ ve sol boşluk canlı yazılır; yapışınca kalın çizgi görünür.</li>
+</ul>
 </main>
+<script data-goatcounter="https://mekset.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

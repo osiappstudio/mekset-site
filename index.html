@@ -58,6 +58,11 @@ footer a{color:#e9b98d}
 .art.phone img{border-radius:18px;box-shadow:none}
 .art.phone .cap{color:#e9d9c4}
 .vidbox video{display:block;width:100%;height:auto;border-radius:14px;background:#000;box-shadow:0 20px 40px -18px rgba(80,45,20,.5)}
+.ucard img{height:auto;aspect-ratio:820/1180;object-fit:cover;object-position:top}
+.vcard.mcard video{aspect-ratio:4/3}
+.vcard video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:10px;background:#e9d9c4}
+.hero .art video{display:block;width:100%;height:auto;border-radius:10px}
+.tag{display:inline-block;font-size:.75rem;font-weight:700;color:#fff;background:var(--cu);border-radius:999px;padding:1px 9px;margin-left:6px;vertical-align:middle}
 </style>
 </head>
 <body>
@@ -66,18 +71,20 @@ footer a{color:#e9b98d}
 <a class="brand" href="/">
 <svg width="36" height="36" viewBox="0 0 100 100" role="img" aria-label="MEKSET logosu"><defs><clipPath id="c"><rect height="68" width="52" x="25" y="16"/></clipPath></defs><g clip-path="url(#c)"><rect fill="#A9692F" height="48" width="17" x="60" y="36"/><path d="M 24 8 L 52 45 L 80 8" fill="none" stroke="#CE9256" stroke-miterlimit="8" stroke-width="15"/><line stroke="#faf6f1" stroke-width="1.6" x1="52" x2="52" y1="30" y2="62"/></g><rect fill="#23252A" height="68" rx="1.2" stroke="#faf6f1" stroke-width="1.6" width="15" x="10" y="16"/><rect fill="#23252A" height="68" rx="1.2" stroke="#faf6f1" stroke-width="1.6" width="14" x="77" y="16"/></svg>
 MEKSET</a>
-<nav><a href="#modeller">Dolaplar</a><a href="#mutfak">Örnek mutfak</a><a href="#nasil">Nasıl çalışır</a><a href="/kilavuz/">Kılavuz</a></nav>
+<nav><a href="#yeni">Yenilikler</a><a href="#modeller">Dolaplar</a><a href="#mutfak">Örnek mutfak</a><a href="#nasil">Nasıl çalışır</a><a href="#sss">SSS</a><a href="/kilavuz/">Kılavuz</a></nav>
 </header>
 
 <div class="hero">
 <div>
-<h1>Dolabı çiz, <span>kesim listesi</span> hazır.</h1>
+<span class="soon" style="margin:0 0 10px;font-weight:700">📱 Telefon ve tablet uygulaması</span>
+<h1>Dolabı oluşturun, <span>kesim listeniz</span> hazır.</h1>
+<p style="font-weight:600;color:var(--ink)">Dolabı ölçmek, çizmek, duvara yerleştirmek, parçaları tek tek hesaplayıp kesime göndermek ne kadar vaktinizi alıyor? MEKSET ile hepsini dakikalar içinde yaparsınız.</p>
 <p>MEKSET, mobilya ve marangoz ustaları için dolap yapımını kolaylaştıran bir telefon ve tablet uygulamasıdır. Duvar ölçüsünü yazarsınız, dolapları yerleştirirsiniz; program her parçanın ölçüsünü, adedini ve kenar bandını liste halinde verir.</p>
-<p class="en">MEKSET is a mobile app for cabinet makers: enter the wall size, place the cabinets, and get a complete cutting list.</p>
-<a class="btn" href="/kilavuz/">Kullanım Kılavuzu</a><a class="btn alt" href="#nasil">Nasıl çalışır?</a><br>
-<span class="soon">Google Play'de yakında · Coming soon on Google Play</span>
+
+<a class="btn" href="mailto:support@mekset.com?subject=MEKSET%20deneme">Denemek için yazın</a><a class="btn alt" href="/kilavuz/">Kullanım Kılavuzu</a><br>
+<span class="soon">Yakında Google Play'de. Denemek için e-posta ile iletişime geçin.</span>
 </div>
-<div class="art"><img src="/img/mutfak.jpg" alt="MEKSET ile hazırlanmış L şeklinde örnek mutfak" width="1600" height="713"><p class="cap">MEKSET uygulamasından örnek mutfak</p>
+<div class="art"><video autoplay muted loop playsinline preload="metadata" poster="/img/v-mutfak-2.jpg" aria-label="MEKSET ile yapılmış kolonlu L mutfak"><source src="/video/mutfak-2.mp4" type="video/mp4"></video><p class="cap">MEKSET ile yapıldı: kolonlu L mutfak, klapa camlı üst kutular</p>
 </div>
 </div>
 </div>
@@ -85,7 +92,7 @@ MEKSET</a>
 <section class="band"><div class="wrap">
 <div class="grid g4" style="text-align:center">
 <div><b style="font-size:1.8rem;color:var(--cu)">3</b><br>adımda iş: Ayarlar · Yapım · Üretim</div>
-<div><b style="font-size:1.8rem;color:var(--cu)">15+</b><br>hazır dolap çeşidi</div>
+<div><b style="font-size:1.8rem;color:var(--cu)">20+</b><br>hazır dolap ve öneri</div>
 <div><b style="font-size:1.8rem;color:var(--cu)">0</b><br>reklam, hesap açma yok</div>
 <div><b style="font-size:1.8rem;color:var(--cu)">mm · cm · inç</b><br>ölçü birimi seçimi</div>
 </div>
@@ -104,18 +111,60 @@ MEKSET</a>
 </div>
 </div></section>
 
+<section id="yeni"><div class="wrap">
+<h2>MEKSET ile neler yapılır?</h2>
+<p class="lead">Aşağıdakilerin hepsi uygulamanın içinde, gerçek ölçülerle yapıldı. Her birinin kesim listesi de hazır.</p>
+<div class="grid" style="grid-template-columns:repeat(2,1fr)">
+<div class="card vcard"><video autoplay muted loop playsinline preload="none" poster="/img/v-mutfak-2.jpg"><source src="/video/mutfak-2.mp4" type="video/mp4"></video><h3>Hazır mutfak <span class="tag">Yeni</span></h3><p>Evyenin ve ocağın yerini gösterin; mutfak kendiliğinden kurulur. Kolon, davlumbaz, tavana kadar dolaplar, klapa camlı kapaklar ve mermer.</p></div>
+<div class="card vcard"><video autoplay muted loop playsinline preload="none" poster="/img/v-bufe.jpg"><source src="/video/bufe.mp4" type="video/mp4"></video><h3>Büfe ve vitrin <span class="tag">Yeni</span></h3><p>Hazır öneriler: vitrinli, kahve köşesi, konsol, bar. Duvarın enine göre kendiliğinden kurulur.</p></div>
+<div class="card vcard"><video autoplay muted loop playsinline preload="none" poster="/img/v-gardirop.jpg"><source src="/video/gardirop.mp4" type="video/mp4"></video><h3>Aynalı gardırop <span class="tag">Yeni</span></h3><p>Bölme, kat, askılık, çekmece; aynalı ve camlı kapaklar. Yüklük yüksekliği istediğiniz gibi.</p></div>
+<div class="card vcard"><video autoplay muted loop playsinline preload="none" poster="/img/v-gomme.jpg"><source src="/video/gomme.mp4" type="video/mp4"></video><h3>Gömme dolap <span class="tag">Yeni</span></h3><p>Tavana kadar, raflı, çok kapaklı. Çerçeveli kapak görünümü ve camlı uç bölmeler.</p></div>
+<div class="card vcard"><video autoplay muted loop playsinline preload="none" poster="/img/v-adali.jpg"><source src="/video/adali-mutfak.mp4" type="video/mp4"></video><h3>Adalı mutfak <span class="tag">Yeni</span></h3><p>Duvar mutfağına tek ya da çift taraflı ada; uçlar kare ya da oval. Geçiş yeri 100 cm'den azsa uyarır.</p></div>
+<div class="card vcard"><video autoplay muted loop playsinline preload="none" poster="/img/v-adali-renk.jpg"><source src="/video/adali-renkler.mp4" type="video/mp4"></video><h3>Aynı mutfak, beş renk</h3><p>Renk Proje Ayarları'ndan bir kez değişir; bütün dolaplar ve ada yeni renge geçer.</p></div>
+</div>
+<div class="grid" style="grid-template-columns:repeat(2,1fr);margin-top:14px">
+<div class="card"><a href="/img/k-bufe-acik.jpg"><img src="/img/k-bufe-acik.jpg" alt="Büfe kapaksız" loading="lazy" style="height:auto;aspect-ratio:16/9;object-fit:cover"></a><h3>Büfe · kapaksız</h3><p>Her bölmenin önü kapak, çekmece ya da açık olabilir. Raf adedi bölme bölme ayarlanır.</p></div>
+<div class="card"><a href="/img/k-gardirop-acik.jpg"><img src="/img/k-gardirop-acik.jpg" alt="Gardırop içi" loading="lazy" style="height:auto;aspect-ratio:16/9;object-fit:cover"></a><h3>Gardırop · iç düzen</h3><p>Bölme ve kat sayısı, askılık, raf ve çekmece; üstte yüklük.</p></div>
+</div>
+<div class="grid g3" style="margin-top:14px">
+<div class="card"><h3>🏝️ Mutfak adası</h3><p>Tek ya da çift taraflı, kare ya da oval uçlu ada. Geçiş payı uyarısı, ada parçaları kesim listesinde.</p></div>
+<div class="card"><h3>🎨 16 renk</h3><p>Tek renk ya da gövde/kapak iki renk. Düz, çerçeveli, ince çerçeve, dikey çizgili kapak; siyah veya beyaz mermer.</p></div>
+<div class="card"><h3>📺 Sunum modu</h3><p>Müşteriye mutfağı tam ekranda, ölçüsüz, parmakla döndürerek gösterin.</p></div>
+<div class="card"><h3>🧩 Takım şablonu</h3><p>Beğendiğiniz dolap takımını kaydedin, başka projede tek dokunuşla kurun.</p></div>
+<div class="card"><h3>🦵 Bazasız proje</h3><p>Baza yerine görünen krom ayak; tek ayarla bütün dolaplarda.</p></div>
+<div class="card"><h3>📏 Kolon ve niş</h3><p>Kolonu bir kez girin; önündeki dolaba çentik kendiliğinden açılır.</p></div>
+<div class="card"><h3>🪵 Ara panel ve açık raf</h3><p>Tezgahla üst dolap arasına düz ya da çıtalı panel, üstüne raf. Duvara açık raf; dolap yanına dolgu ve yan kapama.</p></div>
+<div class="card"><h3>👑 Taç ve ışık bandı</h3><p>Üst dolapların üstüne taç, altına ışık bandı; parçaları kesim listesine kendiliğinden girer.</p></div>
+<div class="card"><h3>📤 Projeyi paylaşın</h3><p>Projeyi .mekset dosyası olarak yedekleyin ya da başka telefona yollayın; orada aynen açılır.</p></div>
+</div>
+</div></section>
+<section id="uretim"><div class="wrap">
+<h2>Dolap biter, üretim listesi hazır</h2>
+<p class="lead">Üretim ekranında dört liste var. Aşağıdakiler 46 dolaplı adalı mutfaktan; resme dokunun, büyüsün.</p>
+<div class="grid g4">
+<div class="card ucard"><a href="/img/u-kesim.jpg"><img src="/img/u-kesim.jpg" alt="Kesim listesi" loading="lazy"></a><h3>Kesim listesi</h3><p>Her parça dolap koduyla: ölçü, kalınlık, bant. Excel, CSV, makine CSV ve PDF; ebatlamaya gönder.</p></div>
+<div class="card ucard"><a href="/img/u-hirdavat.jpg"><img src="/img/u-hirdavat.jpg" alt="Hırdavat listesi" loading="lazy"></a><h3>Hırdavat</h3><p>Menteşe, ray, ayak, askı, vida, cam: toplam adet ve hangi dolaba kaç tane.</p></div>
+<div class="card ucard"><a href="/img/u-fiyat.jpg"><img src="/img/u-fiyat.jpg" alt="Fiyat ve teklif" loading="lazy"></a><h3>Fiyat ve teklif</h3><p>Kendi fiyatlarınızı girin; maliyet, fire, işçilik ve KDV ile müşteriye teklif paylaşın.</p></div>
+<div class="card ucard"><a href="/img/u-plan.jpg"><img src="/img/u-plan.jpg" alt="Plaka kesim planı" loading="lazy"></a><h3>Plaka planı</h3><p>Parçalar plakalara yerleşir: kaç plaka gider, doluluk oranı ve en büyük artık parça.</p></div>
+</div>
+</div></section>
 <section id="modeller" class="band"><div class="wrap">
 <h2>Dolap modelleri</h2>
 <p class="lead">Tezgah altı, alt, üst ve boy dolap; köşe, fırın, buzdolabı ve evye dolapları hazır gelir. Hepsinin ölçüsü, kapağı ve içi değiştirilebilir.</p>
 <div class="grid g3">
-<div class="card"><img src="/img/alt-dolap.jpg" alt="Alt dolap" loading="lazy"><h3>Alt dolap</h3><p>Kapaklı, raflı veya çekmeceli; baza ve tezgah altı seçenekli.</p></div>
-<div class="card"><img src="/img/cekmeceli.jpg" alt="Çekmeceli dolap" loading="lazy"><h3>Çekmeceli dolap</h3><p>Eşit veya üstü dar çekmeceler.</p></div>
-<div class="card"><img src="/img/ust-dolap.jpg" alt="Üst dolap" loading="lazy"><h3>Üst dolap</h3><p>Taç ve ışık bandı seçenekli; kombi dolabı havalandırma yarıklı.</p></div>
-<div class="card"><img src="/img/boy-dolap.jpg" alt="Boy dolap · buzdolabı yeri" loading="lazy"><h3>Boy dolap · buzdolabı yeri</h3><p>Cihaz yeri ve üstünde kapaklı bölme.</p></div>
-<div class="card"><img src="/img/firin-yeri.jpg" alt="Fırın yeri" loading="lazy"><h3>Fırın yeri</h3><p>Altında çekmeceli tezgah altı fırın dolabı.</p></div>
-<div class="card"><img src="/img/kose-boy.jpg" alt="Köşe ve boy dolap" loading="lazy"><h3>Köşe ve boy dolap</h3><p>Boy dolap ve köşede üst dolap; bölme ve kapak seçimi.</p></div>
+<div class="card vcard mcard"><video autoplay muted loop playsinline preload="none" poster="/img/m-alt-dolap.jpg"><source src="/video/m-alt-dolap.mp4" type="video/mp4"></video><h3>Alt dolap</h3><p>Ön yüz kapak, çekmece ya da açık. Raf adedi, hareketli ya da sabit raf. Kapak sola veya sağa açılır; camlı kapak seçilebilir.</p></div>
+<div class="card vcard mcard"><video autoplay muted loop playsinline preload="none" poster="/img/m-ust-dolap.jpg"><source src="/video/m-ust-dolap.mp4" type="video/mp4"></video><h3>Üst dolap · klapa camlı</h3><p>Kapak sola, sağa ya da yukarı (klapa) açılır. Camlı kapak, raf adedi; taç ve ışık bandı.</p></div>
+<div class="card vcard mcard"><video autoplay muted loop playsinline preload="none" poster="/img/m-boy-dolap.jpg"><source src="/video/m-boy-dolap.mp4" type="video/mp4"></video><h3>Boy dolap · buzdolabı yeri</h3><p>Buzdolabı yeri ve üstünde kapaklı bölme. Bölmeli boy dolapta kat ve bölme sayısı ayarlanır.</p></div>
+<div class="card vcard mcard"><video autoplay muted loop playsinline preload="none" poster="/img/m-firin-yeri.jpg"><source src="/video/m-firin-yeri.mp4" type="video/mp4"></video><h3>Fırın yeri</h3><p>Fırın yeri ölçüsü ayarlanır; altında çekmece.</p></div>
+<div class="card vcard mcard"><video autoplay muted loop playsinline preload="none" poster="/img/m-cekmeceli.jpg"><source src="/video/m-cekmeceli.mp4" type="video/mp4"></video><h3>Çekmeceli dolap</h3><p>Çekmece adedi; çekmeceler eşit ya da üstü dar. Her çekmeceye ayrı yükseklik girilebilir.</p></div>
+<div class="card vcard mcard"><video autoplay muted loop playsinline preload="none" poster="/img/m-davlumbaz.jpg"><source src="/video/m-davlumbaz.mp4" type="video/mp4"></video><h3>Davlumbaz yeri</h3><p>Ocağın üstüne davlumbaz; yanlarda ve üstünde üst dolaplar.</p></div>
+<div class="card vcard mcard"><video autoplay muted loop playsinline preload="none" poster="/img/m-kolon.jpg"><source src="/video/m-kolon.mp4" type="video/mp4"></video><h3>Kolon</h3><p>Kolonu bir kez girin; önündeki dolaba çentik kendiliğinden açılır.</p></div>
+<div class="card vcard mcard"><video autoplay muted loop playsinline preload="none" poster="/img/m-kose.jpg"><source src="/video/m-kose.mp4" type="video/mp4"></video><h3>L köşe</h3><p>Sol ve sağ kol ölçüsü girilir; köşe katlanır menteşe hırdavat listesine kendiliğinden eklenir. Kör köşe de var.</p></div>
+<div class="card vcard mcard"><video autoplay muted loop playsinline preload="none" poster="/img/m-evye.jpg"><source src="/video/m-evye.mp4" type="video/mp4"></video><h3>Evye dolabı</h3><p>Siyah ya da beyaz mermer tezgah, evye ve batarya. Duvarda ya da adada.</p></div>
+<div class="card vcard mcard"><a href="/img/m-ada.jpg"><img src="/img/m-ada.jpg" alt="Oval uçlu mutfak adası" loading="lazy" style="height:auto;aspect-ratio:4/3;object-fit:cover"></a><h3>Mutfak adası</h3><p>Tek ya da çift taraflı, kare ya da oval uç. Dolaplar önde oluşur, "Arkaya al" ile karşı tarafa geçer; ada boyu değişince dolaplar orantılı değişir.</p></div>
+<div class="card vcard mcard"><a href="/img/m-kahve.jpg"><img src="/img/m-kahve.jpg" alt="Kahve köşesi" loading="lazy" style="height:auto;aspect-ratio:4/3;object-fit:cover"></a><h3>Kahve köşesi</h3><p>Büfe önerilerinden: alt dolapta kapak ve çekmece, üstte kapaklı dolaplar, çıtalı ara panel ve raf, yanda camlı kule.</p></div>
 </div>
-<p class="lead" style="margin-top:14px">Ayrıca: kör köşe, L köşe, evye dolabı, bulaşık makinesi yeri, yan dolaplar, ara panel ve açık raf. (Görüntüler MEKSET uygulamasından alınmıştır.)</p>
+<p class="lead" style="margin-top:14px">Ayrıca: kör köşe, bulaşık makinesi yeri, yan dolaplar, ara panel ve açık raf. (Görüntüler MEKSET uygulamasından alınmıştır.)</p>
 </div></section>
 
 <section id="mutfak"><div class="wrap two">
@@ -177,11 +226,18 @@ MEKSET</a>
 </div>
 </div></section>
 
+<section id="sss" class="band"><div class="wrap">
+<h2>Sık sorulan sorular</h2>
+<details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">Ücretli mi?</summary><p style="margin-top:8px">Şu an deneme aşamasındadır. Yakında Google Play'de olacak. Denemek için <a href="mailto:support@mekset.com">support@mekset.com</a> adresine yazın.</p></details>
+<details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">Hangi cihazlarda çalışır?</summary><p style="margin-top:8px">Android telefon ve tablette çalışır.</p></details>
+<details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">Projelerim nerede saklanır? Hesap açmam gerekir mi?</summary><p style="margin-top:8px">Projeler, ölçüler ve listeler yalnız sizin cihazınızda saklanır. Hesap açmanız gerekmez. Projeyi .mekset dosyası olarak yedekleyip başka telefona yollayabilirsiniz.</p></details>
+<details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">Kesim listesini atölyeye nasıl gönderirim?</summary><p style="margin-top:8px">Üretim ekranından Excel, CSV, kesim makinesi için CSV ya da PDF olarak paylaşın. "Ebatlamaya gönder" ebat listesini mesaj olarak yollar.</p></details>
+<details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">Ölçülere güvenebilir miyim?</summary><p style="margin-top:8px">Listedeki ölçüler bitmiş ölçüdür (bant dahil). İlk bir iki işte ölçüleri kendi hesabınızla da kontrol etmenizi öneririz.</p></details>
+</div></section>
 <section class="band"><div class="wrap" style="text-align:center">
 <h2>MEKSET'i deneyin</h2>
-<p class="lead" style="margin:0 auto 14px">Uygulama Google Play'de yayına hazırlanıyor. Sorularınız ve önerileriniz için yazın.</p>
-<span class="soon">Google Play'de yakında · Coming soon</span><br>
-<a class="btn" href="mailto:support@mekset.com">support@mekset.com</a><a class="btn alt" href="/kilavuz/">Kullanım Kılavuzu</a>
+<p class="lead" style="margin:0 auto 14px">Yakında Google Play'de. Denemek için e-posta ile iletişime geçin; deneme sürümünü size gönderelim.</p>
+<a class="btn" href="mailto:support@mekset.com?subject=MEKSET%20deneme">support@mekset.com</a><a class="btn alt" href="/kilavuz/">Kullanım Kılavuzu</a>
 </div></section>
 
 <footer><div class="wrap">
@@ -189,5 +245,6 @@ MEKSET</a>
 <a href="/kilavuz/">Kullanım Kılavuzu</a> · <a href="/gizlilik/">Gizlilik Politikası / Privacy Policy</a> · <a href="mailto:support@mekset.com">support@mekset.com</a><br>
 <span style="opacity:.7">© OSI App Studio</span>
 </div></footer>
+<script data-goatcounter="https://mekset.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
