@@ -109,10 +109,10 @@ b.k{background:#a85a2a;color:#fff;border-radius:5px;padding:0 6px;font-weight:60
 <tr><th>Öğe</th><th>Ne işe yarar?</th></tr>
 <tr><td>Dişli simgesi</td><td>Ayarlar ekranını açar.</td></tr>
 <tr><td>Son proje kartı</td><td>En son açtığınız projeyi gösterir. <b class="k">Devam et</b> ile kaldığınız yerden açılır.</td></tr>
-<tr><td>Örnek mutfak</td><td>Hiç projeniz yokken kartta <b class="k">Örnek mutfağa bak</b> çıkar. Örnek mutfağı gezebilir, ölçülere ve kesim listesine bakabilirsiniz; ücretsiz proje hakkınızdan düşmez. Projeniz varsa sağdaki küçük kartta <b class="k">Aç</b> ve <b class="k">Baştan</b> düğmeleri bulunur (Baştan: örneği ilk haline döndürür).</td></tr>
+<tr><td>Örnek mutfak</td><td>Hiç projeniz yokken kartta <b class="k">Örnek mutfağa bak</b> çıkar. Örnek mutfağı gezebilir, ölçülere ve kesim listesine bakabilirsiniz. Projeniz varsa sağdaki küçük kartta <b class="k">Aç</b> ve <b class="k">Baştan</b> düğmeleri bulunur (Baştan: örneği ilk haline döndürür).</td></tr>
 <tr><td><b class="k">Yeni proje</b></td><td>Boş bir proje açar ve sizi Proje Ayarları'na götürür.</td></tr>
 <tr><td>Öğren</td><td>Beş kısa ders: Proje ayarları, Yapım, Kesim, Üretim, Arşiv. Bir karta dokununca ekranda balonlu kısa bir gezi başlar.</td></tr>
-<tr><td>Ücretsiz · N proje hakkı / Pro'ya geç</td><td>Ücretsiz planınızdaki proje hakkını gösterir. Pro'ya geçince sınırsız proje açılır.</td></tr>
+<tr><td>Deneme · N gün kaldı / Pro'ya geç</td><td>14 günlük ücretsiz denemede kalan günü gösterir. Deneme süresince her şey açıktır; süre bitince Üretim sayfası kapanır, Pro'ya geçince yeniden açılır. Projeleriniz silinmez.</td></tr>
 <tr><td>Son projeler</td><td>Önceki projelerinizin küçük kartları. Daha fazlası için <b class="k">Projelerim · Arşiv ›</b>.</td></tr>
 </table>
 
@@ -136,7 +136,7 @@ b.k{background:#a85a2a;color:#fff;border-radius:5px;padding:0 6px;font-weight:60
 <li><b>Karta dokunmak</b> projeyi açar.</li>
 <li><b>Arama kutusu</b> proje adına veya müşteri adına göre süzer.</li>
 <li><b>⋯ menüsü</b> (aktif projelerde): <b class="k">Kopyasını al</b>, <b class="k">Gönder (dosya olarak)</b>, <b class="k">Arşive kaldır</b>.</li>
-<li><b>Arşiv sekmesi:</b> Kartlarda <b class="k">Geri al</b> (aktif listeye döner) ve <b class="k">Sil</b> bulunur. Silmeden önce bir onay sorulur; silinen proje geri gelmez. Ücretsiz planda silmek proje hakkınızı geri vermez.</li>
+<li><b>Arşiv sekmesi:</b> Kartlarda <b class="k">Geri al</b> (aktif listeye döner) ve <b class="k">Sil</b> bulunur. Silmeden önce bir onay sorulur; silinen proje geri gelmez.</li>
 <li><b>Gönder:</b> Projeyi <code>.mekset</code> dosyası olarak paylaşır. Yedek almak veya başka telefona yollamak için kullanın.</li>
 <li><b>Dosyadan aç:</b> Bir <code>.mekset</code> dosyası seçersiniz; "Bu proje eklensin mi?" sorusuna evet derseniz dosya listenize <b>yeni proje</b> olarak eklenir. Telefondaki diğer projeler değişmez.</li>
 </ul>
@@ -146,7 +146,7 @@ b.k{background:#a85a2a;color:#fff;border-radius:5px;padding:0 6px;font-weight:60
 <table>
 <tr><th>Bölüm</th><th>İçerik</th></tr>
 <tr><td>ÖLÇÜ, PARA, DİL</td><td><b>Ölçü birimi:</b> mm, cm veya inç. İlk açılışta telefonunuzun ülkesine göre kendiliğinden seçilir. Kayıtlı projeler etkilenmez.<br><b>Para birimi:</b> satıra dokununca liste açılır (ABD doları, Euro, Sterlin, Türk lirası, Real, Diğer). Döviz çevirme yoktur; fiyatlar ve teklif seçtiğiniz birimde olur.<br><b>Dil:</b> şimdilik Türkçe.</td></tr>
-<tr><td>PLAN</td><td>Ücretsiz plandaki proje hakkınızı gösterir. <b class="k">Pro'ya geç</b> ile Pro bilgi ekranı açılır; ödeme Google Play üzerinden yapılır.</td></tr>
+<tr><td>PLAN</td><td>Deneme süresinde kalan günü ya da Pro durumunu gösterir. <b class="k">Pro'ya geç</b> ile Pro bilgi ekranı açılır; ödeme Google Play üzerinden yapılır.</td></tr>
 <tr><td>YARDIM</td><td><b>Rehberi tekrar göster:</b> ilk açılıştaki kısa rehberi yeniden başlatır.</td></tr>
 <tr><td>GERİ BİLDİRİM</td><td><b>Hata bildir:</b> e-posta uygulamanızı hazır bir mesajla açar; varsa hata kaydı mesaja eklenir. Göndermek sizin kararınızdır.</td></tr>
 <tr><td>HATA KAYDI</td><td>Bir hata olduysa kaydı burada görürsünüz; <b class="k">Kaydı temizle</b> ile silinir.</td></tr>
@@ -473,7 +473,7 @@ b.k{background:#a85a2a;color:#fff;border-radius:5px;padding:0 6px;font-weight:60
 <p><b class="k">FIT</b> düğmesi görünüm şeridini açar: <b class="k">−</b> uzaklaştırır, <b class="k">+</b> yaklaştırır, ortadaki <b class="k">FIT</b> odayı ekrana sığdırır, <b class="k">Sunum</b> müşteriye gösterim modunu açar (<a href="#sunum">16.5</a>).</p>
 <h3>Ölçü</h3>
 <p><b class="k">Ölçü</b> sahnedeki ölçü yazılarını açar veya kapatır. Ne yazdığı <a href="#sahne-olcu">16.8</a>'de. Değişiklikleri geri almak için dolap kaldırınca çıkan <b class="k">Geri al</b> kullanılır.</p>
-<div class="note">Ücretsiz planın deneme döneminde ölçü yazıları gizlidir. Projenizde ücretsiz proje hakkınızı kullanırsanız her şey açılır.</div>
+
 <p style="background:#f3e7d8;border-left:4px solid #a85a2a;padding:10px 12px;border-radius:8px"><b>Büyük kolaylık:</b> Kolon veya nişi bir kez girdiğinizde dolap ölçüleri kolona göre kendiliğinden yerleşir. Kolonun önüne konan dolap kolona dayanır, kolondan geniş dolapta çentik otomatik açılır ve kesim listesine yazılır.</p><h3>Kolon / Çıkıntı ve Niş / Girinti</h3>
 <p>Duvarda çıkıntı (kolon, baca) veya girinti (niş) varsa onu bir ölçü yazısına dokunarak eklersiniz.</p>
 <figure class="fig">
