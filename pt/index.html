@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MEKSET – App de projeto de armários e lista de corte</title>
+<meta name="description" content="MEKSET: app de celular e tablet para marceneiros. Projete armários e cozinhas planejadas na parede e receba a lista de corte completa, lista de ferragens, plano de corte e orçamento.">
+<link rel="canonical" href="https://mekset.com/pt/">
+<link rel="alternate" hreflang="tr" href="https://mekset.com/tr/">
+<link rel="alternate" hreflang="en" href="https://mekset.com/">
+<link rel="alternate" hreflang="pt-BR" href="https://mekset.com/pt/">
+<link rel="alternate" hreflang="x-default" href="https://mekset.com/">
+
+<style>
+:root{--cu:#a85a2a;--cu2:#ce9256;--ink:#2b2118;--bg:#faf6f1;--card:#fff;--sand:#f3e7d8;--line:#e3d5c5;--mute:#7a6a5a}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:var(--cu)}
+.wrap{max-width:980px;margin:0 auto;padding:0 18px}
+header.top{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.25rem;letter-spacing:.04em;color:var(--ink);text-decoration:none}
+nav a{margin-left:16px;text-decoration:none;font-size:.95rem}
+.hero{display:grid;grid-template-columns:.85fr 1.25fr;gap:28px;align-items:center;padding:30px 0 40px}
+.hero h1{font-size:2.3rem;line-height:1.15;margin:0 0 12px}
+.hero h1 span{color:var(--cu)}
+.hero p{font-size:1.08rem;color:#4a3a2c;margin:0 0 10px}
+.en{color:var(--mute);font-size:.95rem}
+.btn{display:inline-block;margin:10px 10px 0 0;padding:12px 20px;background:var(--cu);color:#fff;border-radius:10px;text-decoration:none;font-weight:600}
+.btn.alt{background:#fff;color:var(--cu);border:2px solid var(--cu)}
+.soon{display:inline-block;margin-top:10px;padding:5px 12px;border-radius:999px;background:var(--sand);color:#6b4a30;font-size:.88rem}
+.art{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px}
+.art svg{display:block;width:100%;height:auto}
+section{padding:34px 0}
+h2{font-size:1.55rem;margin:0 0 6px;color:var(--cu)}
+.lead{color:#4a3a2c;margin:0 0 20px;max-width:700px}
+.grid{display:grid;gap:14px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.card h3{margin:8px 0 2px;font-size:1.02rem}
+.card p{margin:0;color:#4a3a2c;font-size:.93rem}
+.card svg{display:block;width:100%;height:auto;border-radius:10px}
+.num{display:inline-flex;width:30px;height:30px;border-radius:50%;background:var(--cu);color:#fff;align-items:center;justify-content:center;font-weight:700}
+.band{background:var(--sand);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;font-size:.93rem;background:#fff;border-radius:10px;overflow:hidden}
+th,td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:left}
+th{background:var(--sand)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
+ul.tick{list-style:none;padding:0;margin:0}
+ul.tick li{padding:4px 0 4px 26px;position:relative}
+ul.tick li:before{content:"✓";position:absolute;left:0;color:var(--cu);font-weight:800}
+footer{background:var(--ink);color:#e9dccd;padding:26px 0;margin-top:30px;font-size:.93rem}
+footer a{color:#e9b98d}
+@media(max-width:760px){.hero,.two{grid-template-columns:1fr}.g3,.g4{grid-template-columns:1fr 1fr}.hero h1{font-size:1.8rem}nav a{margin-left:10px}}
+@media(max-width:430px){.g3,.g4{grid-template-columns:1fr}}
+.art img{display:block;width:100%;height:auto;border-radius:10px}.cap{margin:6px 4px 0;font-size:.85rem;color:var(--mute);text-align:center}.card img{display:block;width:100%;height:210px;object-fit:contain;background:var(--sand);border-radius:10px}.art.phone{max-width:340px;margin:0 auto}
+.art{position:relative;background:linear-gradient(160deg,#fff,#f3e7d8);padding:14px;border-radius:18px;box-shadow:0 30px 60px -20px rgba(80,45,20,.45),0 8px 18px rgba(80,45,20,.15)}
+.art::before{content:"";position:absolute;inset:-30px -20px auto auto;width:70%;height:70%;background:radial-gradient(circle,rgba(206,146,86,.35),transparent 70%);z-index:-1}
+.art img{box-shadow:inset 0 0 0 1px rgba(0,0,0,.06),0 2px 6px rgba(0,0,0,.15)}
+.card{transition:transform .25s,box-shadow .25s;box-shadow:0 10px 24px -12px rgba(80,45,20,.35)}
+.card:hover{transform:translateY(-4px);box-shadow:0 22px 40px -16px rgba(80,45,20,.5)}
+.card img{background:radial-gradient(circle at 50% 35%,#fff,#e9d9c4);box-shadow:inset 0 -14px 24px -14px rgba(80,45,20,.35)}
+.art.phone{background:#1d1712;padding:12px 10px;border-radius:30px;box-shadow:0 34px 60px -18px rgba(0,0,0,.6),inset 0 0 0 2px #3a2f27}
+.art.phone img{border-radius:18px;box-shadow:none}
+.art.phone .cap{color:#e9d9c4}
+.vidbox video{display:block;width:100%;height:auto;border-radius:14px;background:#000;box-shadow:0 20px 40px -18px rgba(80,45,20,.5)}
+.ucard img{height:auto;aspect-ratio:820/1180;object-fit:cover;object-position:top}
+.vcard.mcard video{aspect-ratio:4/3}
+.vcard video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:10px;background:#e9d9c4}
+.hero .art video{display:block;width:100%;height:auto;border-radius:10px}
+.tag{display:inline-block;font-size:.75rem;font-weight:700;color:#fff;background:var(--cu);border-radius:999px;padding:1px 9px;margin-left:6px;vertical-align:middle}
+nav a.lang{font-weight:700;border:1px solid var(--cu);border-radius:999px;padding:2px 10px}
+@media(max-width:760px){header.top{flex-wrap:wrap;gap:6px}nav{width:100%;display:flex;flex-wrap:wrap;gap:4px 14px}nav a{margin-left:0;white-space:nowrap}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+<a class="brand" href="/pt/">
+<svg width="36" height="36" viewBox="0 0 100 100" role="img" aria-label="MEKSET logo"><defs><clipPath id="c"><rect height="68" width="52" x="25" y="16"/></clipPath></defs><g clip-path="url(#c)"><rect fill="#A9692F" height="48" width="17" x="60" y="36"/><path d="M 24 8 L 52 45 L 80 8" fill="none" stroke="#CE9256" stroke-miterlimit="8" stroke-width="15"/><line stroke="#faf6f1" stroke-width="1.6" x1="52" x2="52" y1="30" y2="62"/></g><rect fill="#23252A" height="68" rx="1.2" stroke="#faf6f1" stroke-width="1.6" width="15" x="10" y="16"/><rect fill="#23252A" height="68" rx="1.2" stroke="#faf6f1" stroke-width="1.6" width="14" x="77" y="16"/></svg>
+MEKSET</a>
+<nav><a href="#new">Novidades</a><a href="#models">Armários</a><a href="#sample">Cozinha de exemplo</a><a href="#how">Como funciona</a><a href="#faq">Perguntas</a><a href="/guia/">Guia</a><a href="/" hreflang="en" lang="en" class="lang">English</a><a href="/tr/" hreflang="tr" lang="tr" class="lang">Türkçe</a></nav>
+</header>
+
+<div class="hero">
+<div>
+<span class="soon" style="margin:0 0 10px;font-weight:700">📱 App para celular e tablet</span>
+<h1>Projete o armário, sua <span>lista de corte</span> está pronta.</h1>
+<p style="font-weight:600;color:var(--ink)">Quanto tempo você leva para medir, desenhar, colocar os armários na parede, calcular peça por peça e mandar para o corte? Com o MEKSET você faz tudo em minutos.</p>
+<p>O MEKSET é um app de celular e tablet que facilita a vida do marceneiro. Digite a medida da parede, coloque os armários e o app lista cada peça com medida, quantidade e fita de borda.</p>
+
+<a class="btn" href="https://play.google.com/store/apps/details?id=com.osiappstudio.mekset&hl=pt_BR">Baixe no Google Play</a><a class="btn alt" href="/guia/">Guia do usuário</a><br>
+<span class="soon">Já no Google Play. 14 dias grátis, sem cartão.</span>
+</div>
+<div class="art"><video autoplay muted loop playsinline preload="metadata" poster="/img/v-mutfak-2.jpg" aria-label="Cozinha em L com pilar, feita com o MEKSET"><source src="/video/mutfak-2.mp4" type="video/mp4"></video><p class="cap">Feita com o MEKSET: cozinha em L com pilar, aéreos basculantes de vidro</p>
+</div>
+</div>
+</div>
+
+<section class="band"><div class="wrap">
+<div class="grid g4" style="text-align:center">
+<div><b style="font-size:1.8rem;color:var(--cu)">3</b><br>etapas: Configurações · Montagem · Produção</div>
+<div><b style="font-size:1.8rem;color:var(--cu)">20+</b><br>armários e composições prontos</div>
+<div><b style="font-size:1.8rem;color:var(--cu)">0</b><br>anúncios, sem precisar de conta</div>
+<div><b style="font-size:1.8rem;color:var(--cu)">mm · cm · in</b><br>você escolhe a unidade, frações de polegada até 1/16"</div>
+</div>
+</div></section>
+
+<section id="why"><div class="wrap">
+<h2>Feito para a marcenaria: simples e claro</h2>
+<p class="lead">Nada complicado como um CAD. Digite a medida, o armário encaixa na parede e a lista de peças sai pronta. Tudo no celular ou tablet. O MEKSET faz armários sem quadro (estilo europeu), em MDP ou MDF.</p>
+<div class="grid g3">
+<div class="card"><h3>📐 Menos erro de medida</h3><p>As medidas das peças seguem a espessura da chapa, o fundo, a fita de borda e as folgas de porta que você escolher. As medidas são finais.</p></div>
+<div class="card"><h3>♻️ Menos perda</h3><p>O plano de corte distribui as peças nas chapas e mostra quantas chapas, o aproveitamento de cada uma e a maior sobra.</p></div>
+<div class="card"><h3>💰 Custo e orçamento</h3><p>Digite uma vez os preços de chapa, fita e ferragens. Some mão de obra, lucro e imposto e mande ao cliente um orçamento em PDF.</p></div>
+<div class="card"><h3>📤 Compartilhe</h3><p>Compartilhe a lista de corte em Excel, CSV ou PDF, ou mande direto para a loja que corta as chapas.</p></div>
+<div class="card"><h3>🔒 Seus dados ficam com você</h3><p>Os projetos ficam só no seu aparelho. Sem conta, sem anúncios, sem rastreamento.</p></div>
+<div class="card"><h3>🌍 Qualquer unidade</h3><p>Milímetros, centímetros ou polegadas (com frações). Você também escolhe a moeda (real brasileiro incluso). O app está em português, inglês e turco.</p></div>
+</div>
+</div></section>
+
+<section id="new"><div class="wrap">
+<h2>O que dá para fazer com o MEKSET?</h2>
+<p class="lead">Tudo abaixo foi feito dentro do app com medidas reais, e cada um tem a lista de corte pronta.</p>
+<div class="grid" style="grid-template-columns:repeat(2,1fr)">
+<div class="card vcard"><video autoplay muted loop playsinline preload="none" poster="/img/v-mutfak-2.jpg"><source src="/video/mutfak-2.mp4" type="video/mp4"></video><h3>Cozinha pronta <span class="tag">Novo</span></h3><p>Toque onde vão a pia e o cooktop e a cozinha se monta sozinha: pilar, coifa, armários até o teto, portas basculantes de vidro e bancada.</p></div>
+<div class="card vcard"><video autoplay muted loop playsinline preload="none" poster="/img/v-bufe.jpg"><source src="/video/bufe.mp4" type="video/mp4"></video><h3>Buffet e cristaleira <span class="tag">Novo</span></h3><p>Composições prontas: cristaleira, cantinho do café, aparador, bar. Elas se ajustam sozinhas à largura da parede.</p></div>
+<div class="card vcard"><video autoplay muted loop playsinline preload="none" poster="/img/v-gardirop.jpg"><source src="/video/gardirop.mp4" type="video/mp4"></video><h3>Guarda-roupa com portas de espelho <span class="tag">Novo</span></h3><p>Vãos, prateleiras, cabideiros, gavetas; portas de espelho e de vidro. Maleiro na altura que quiser.</p></div>
+<div class="card vcard"><video autoplay muted loop playsinline preload="none" poster="/img/v-gomme.jpg"><source src="/video/gomme.mp4" type="video/mp4"></video><h3>Armário embutido <span class="tag">Novo</span></h3><p>Do piso ao teto, com prateleiras e muitas portas. Porta com quadro (estilo shaker) e vãos de vidro nas pontas.</p></div>
+<div class="card vcard"><video autoplay muted loop playsinline preload="none" poster="/img/v-adali.jpg"><source src="/video/adali-mutfak.mp4" type="video/mp4"></video><h3>Ilha e península <span class="tag">Novo</span></h3><p>Coloque uma ilha de um ou dois lados, ou uma península presa à parede. Pontas retas ou redondas, lateral em cascata, balanço para assentos, costas com painel canelado. A ilha se enche sozinha de armários e avisa se a passagem for menor que 100 cm.</p></div>
+<div class="card vcard"><video autoplay muted loop playsinline preload="none" poster="/img/v-adali-renk.jpg"><source src="/video/adali-renkler.mp4" type="video/mp4"></video><h3>Uma cozinha, cinco cores</h3><p>Mude a cor uma vez nas Configurações do projeto; todos os armários e a ilha passam para a nova cor.</p></div>
+</div>
+<div class="grid" style="grid-template-columns:repeat(2,1fr);margin-top:14px">
+<div class="card"><a href="/img/k-bufe-acik.jpg"><img src="/img/k-bufe-acik.jpg" alt="Buffet sem portas" loading="lazy" style="height:auto;aspect-ratio:16/9;object-fit:cover"></a><h3>Buffet · sem portas</h3><p>Cada vão pode ter porta, gavetas ou ficar aberto. O número de prateleiras é definido vão a vão.</p></div>
+<div class="card"><a href="/img/k-gardirop-acik.jpg"><img src="/img/k-gardirop-acik.jpg" alt="Interior do guarda-roupa" loading="lazy" style="height:auto;aspect-ratio:16/9;object-fit:cover"></a><h3>Guarda-roupa · interior</h3><p>Número de vãos e níveis, cabideiro, prateleiras e gavetas; maleiro em cima.</p></div>
+</div>
+<div class="grid g3" style="margin-top:14px">
+<div class="card"><h3>🏝️ Ilha e península</h3><p>Um toque muda cada escolha: um ou dois lados, pontas retas ou redondas, ilha ou península, para qual parede fica virada. Cascata, assentos e costas caneladas; as peças da ilha entram na lista de corte.</p></div>
+<div class="card"><h3>🎨 16 cores</h3><p>Uma cor só, ou cores separadas para caixas e portas. Portas lisas, com quadro, quadro fino e frisadas; bancada preta ou branca.</p></div>
+<div class="card"><h3>📺 Modo apresentação</h3><p>Mostre a cozinha ao cliente em tela cheia, sem cotas, girando com o dedo.</p></div>
+<div class="card"><h3>🧩 Modelo de conjunto</h3><p>Salve um conjunto de armários que você gosta e coloque em outro projeto com um toque.</p></div>
+<div class="card"><h3>🦵 Pés em vez de rodapé</h3><p>Pés cromados aparentes no lugar do rodapé, para todos os armários com uma configuração.</p></div>
+<div class="card"><h3>📏 Pilares e nichos</h3><p>Digite o pilar uma vez; o armário na frente dele ganha o recorte automaticamente.</p></div>
+<div class="card"><h3>🪵 Painel intermediário e prateleiras abertas</h3><p>Painel liso ou canelado entre a bancada e os aéreos, com prateleira. Prateleiras abertas na parede; complementos e laterais de acabamento ao lado dos armários.</p></div>
+<div class="card"><h3>👑 Cornija e perfil de luz</h3><p>Cornija em cima dos aéreos, perfil de luz embaixo; as peças entram na lista de corte automaticamente.</p></div>
+<div class="card"><h3>📤 Compartilhe o projeto</h3><p>Faça backup do projeto em arquivo .mekset ou mande para outro celular; ele abre exatamente igual.</p></div>
+</div>
+</div></section>
+<section id="production"><div class="wrap">
+<h2>Armários prontos, listas de produção prontas</h2>
+<p class="lead">A tela de Produção tem quatro listas. Estas são de uma cozinha com ilha e 46 armários; toque numa imagem para ampliar.</p>
+<div class="grid g4">
+<div class="card ucard"><a href="/img/u-kesim.jpg"><img src="/img/u-kesim.jpg" alt="Lista de corte" loading="lazy"></a><h3>Lista de corte</h3><p>Cada peça com o código do armário: medida, espessura, fita. Também agrupada por medida com quantidades. Excel, CSV, CSV para máquina e PDF; enviar para a loja de corte.</p></div>
+<div class="card ucard"><a href="/img/u-hirdavat.jpg"><img src="/img/u-hirdavat.jpg" alt="Lista de ferragens" loading="lazy"></a><h3>Ferragens</h3><p>Dobradiças, corrediças, pés, cabideiros, parafusos, vidro: totais e quantos para cada armário.</p></div>
+<div class="card ucard"><a href="/img/u-fiyat.jpg"><img src="/img/u-fiyat.jpg" alt="Preço e orçamento" loading="lazy"></a><h3>Preço e orçamento</h3><p>Digite seus próprios preços; compartilhe um orçamento com custo, perda, mão de obra e imposto.</p></div>
+<div class="card ucard"><a href="/img/u-plan.jpg"><img src="/img/u-plan.jpg" alt="Plano de corte" loading="lazy"></a><h3>Plano de corte</h3><p>As peças são distribuídas nas chapas: quantas chapas você precisa, o aproveitamento de cada uma e a maior sobra.</p></div>
+</div>
+</div></section>
+<section id="models" class="band"><div class="wrap">
+<h2>Modelos de armário</h2>
+<p class="lead">Balcões, aéreos e torres; armários de canto, forno, geladeira e pia já vêm prontos. Medida, portas e interior, tudo pode ser mudado.</p>
+<div class="grid g3">
+<div class="card vcard mcard"><video autoplay muted loop playsinline preload="none" poster="/img/m-alt-dolap.jpg"><source src="/video/m-alt-dolap.mp4" type="video/mp4"></video><h3>Balcão</h3><p>Frente com porta, gavetas ou aberta. Número de prateleiras, reguláveis ou fixas. Porta abre para a esquerda ou direita; porta de vidro disponível.</p></div>
+<div class="card vcard mcard"><video autoplay muted loop playsinline preload="none" poster="/img/m-ust-dolap.jpg"><source src="/video/m-ust-dolap.mp4" type="video/mp4"></video><h3>Aéreo · basculante de vidro</h3><p>Porta abre para a esquerda, direita ou para cima (basculante). Porta de vidro, número de prateleiras; cornija e perfil de luz.</p></div>
+<div class="card vcard mcard"><video autoplay muted loop playsinline preload="none" poster="/img/m-boy-dolap.jpg"><source src="/video/m-boy-dolap.mp4" type="video/mp4"></video><h3>Torre · espaço da geladeira</h3><p>Espaço da geladeira com um vão de porta em cima. Numa torre dividida você define o número de níveis e vãos.</p></div>
+<div class="card vcard mcard"><video autoplay muted loop playsinline preload="none" poster="/img/m-firin-yeri.jpg"><source src="/video/m-firin-yeri.mp4" type="video/mp4"></video><h3>Torre de forno</h3><p>Vão do forno regulável; gaveta embaixo.</p></div>
+<div class="card vcard mcard"><video autoplay muted loop playsinline preload="none" poster="/img/m-cekmeceli.jpg"><source src="/video/m-cekmeceli.mp4" type="video/mp4"></video><h3>Gaveteiro</h3><p>Número de gavetas; alturas iguais ou gaveta de cima mais baixa. Cada gaveta pode ter sua própria altura.</p></div>
+<div class="card vcard mcard"><video autoplay muted loop playsinline preload="none" poster="/img/m-davlumbaz.jpg"><source src="/video/m-davlumbaz.mp4" type="video/mp4"></video><h3>Espaço da coifa</h3><p>Coifa sobre o cooktop; aéreos ao lado e acima dela.</p></div>
+<div class="card vcard mcard"><video autoplay muted loop playsinline preload="none" poster="/img/m-kolon.jpg"><source src="/video/m-kolon.mp4" type="video/mp4"></video><h3>Pilar</h3><p>Digite o pilar uma vez; o armário na frente dele ganha o recorte automaticamente.</p></div>
+<div class="card vcard mcard"><video autoplay muted loop playsinline preload="none" poster="/img/m-kose.jpg"><source src="/video/m-kose.mp4" type="video/mp4"></video><h3>Canto em L</h3><p>Digite as medidas do braço esquerdo e direito; as dobradiças de canto articuladas entram sozinhas na lista de ferragens. Canto cego também.</p></div>
+<div class="card vcard mcard"><video autoplay muted loop playsinline preload="none" poster="/img/m-evye.jpg"><source src="/video/m-evye.mp4" type="video/mp4"></video><h3>Balcão de pia</h3><p>Bancada preta ou branca com cuba e torneira. Na parede ou na ilha.</p></div>
+<div class="card vcard mcard"><a href="/img/m-ada.jpg"><img src="/img/m-ada.jpg" alt="Ilha de cozinha com pontas redondas" loading="lazy" style="height:auto;aspect-ratio:4/3;object-fit:cover"></a><h3>Ilha · península</h3><p>Ilha de um ou dois lados, ou uma península saindo da parede; pontas retas ou redondas. A ilha se enche sozinha de armários; quando você muda o comprimento, os armários acompanham.</p></div>
+<div class="card vcard mcard"><a href="/img/m-kahve.jpg"><img src="/img/m-kahve.jpg" alt="Cantinho do café" loading="lazy" style="height:auto;aspect-ratio:4/3;object-fit:cover"></a><h3>Cantinho do café</h3><p>Das composições de buffet: balcão com porta e gaveta, armários de porta em cima, painel intermediário canelado com prateleira, torre de vidro ao lado.</p></div>
+</div>
+<p class="lead" style="margin-top:14px">E também: canto cego, espaço da lava-louças, armários laterais, painel intermediário e prateleiras abertas. (As imagens são do app MEKSET.)</p>
+</div></section>
+
+<section id="sample"><div class="wrap two">
+<div>
+<h2>Cozinha de exemplo</h2>
+<p class="lead">Ao abrir o app, uma cozinha em L pronta está esperando. Explore, confira as medidas, veja a lista de corte.</p>
+<ul class="tick">
+<li>Balcões e aéreos já nas paredes</li>
+<li>Abra o menu de qualquer armário e mude medida e portas</li>
+<li>Lista de corte e plano de corte prontos no exemplo</li>
+<li>Toque em "Redefinir" para voltar ao início</li>
+</ul>
+</div>
+<div class="art phone"><img src="/img/telefon.jpg" alt="Tela de Montagem do MEKSET no celular" width="640" height="578"><p class="cap">Tela de Montagem: Voltar, Armário, Painel, Acabamento, AJUSTAR, Medida, Produção embaixo</p></div>
+</div></section>
+
+<section id="video"><div class="wrap">
+<h2>Veja o vídeo</h2>
+<p class="lead">Da parede vazia à lista de corte: montando uma cozinha com o MEKSET.</p>
+<div class="vidbox"><video controls preload="metadata" playsinline poster="/video/poster.jpg"><source src="/video/mekset-yapim.mp4" type="video/mp4"></video></div>
+</div></section>
+
+<section id="how" class="band"><div class="wrap">
+<h2>Como funciona?</h2>
+<p class="lead">Três etapas: configurar, colocar, listar.</p>
+<div class="grid g3">
+<div class="card"><span class="num">1</span><h3>Configurações do projeto</h3><p>Escolha material da chapa, cor, portas, puxadores, dobradiças, rodapé e cornija. Você faz uma vez; os armários novos usam.</p>
+<svg viewBox="0 0 200 90" style="margin-top:8px"><g font-family="system-ui,sans-serif" font-size="10"><rect x="8" y="10" width="44" height="18" rx="9" fill="#a85a2a"/><text x="30" y="23" text-anchor="middle" fill="#fff">Caixa</text><rect x="56" y="10" width="44" height="18" rx="9" fill="#fff" stroke="#a85a2a"/><text x="78" y="23" text-anchor="middle">Porta</text><rect x="104" y="10" width="44" height="18" rx="9" fill="#fff" stroke="#a85a2a"/><text x="126" y="23" text-anchor="middle">Rodapé</text><rect x="152" y="10" width="38" height="18" rx="9" fill="#fff" stroke="#a85a2a"/><text x="171" y="23" text-anchor="middle">Superior</text></g><g fill="#fff" stroke="#e3d5c5"><rect x="8" y="38" width="182" height="14" rx="4"/><rect x="8" y="56" width="182" height="14" rx="4"/></g></svg></div>
+<div class="card"><span class="num">2</span><h3>Montagem</h3><p>Digite a largura e a altura da parede. Escolha o tipo de armário, digite a medida e coloque. Dá para adicionar pilares e nichos.</p>
+<img src="/img/arac-cubugu.jpg" alt="Barra de ferramentas da Montagem" loading="lazy" style="height:auto;margin-top:8px;background:none;border-radius:8px;border:1px solid var(--line)"></div>
+<div class="card"><span class="num">3</span><h3>Produção</h3><p>Lista de corte, ferragens, preço e plano de corte prontos. Compartilhe, imprima, mande para o corte.</p>
+<svg viewBox="0 0 200 90" style="margin-top:8px"><g font-family="system-ui,sans-serif" font-size="9"><rect x="8" y="8" width="184" height="74" rx="6" fill="#fff" stroke="#e3d5c5"/><text x="16" y="24" font-weight="700">D1 · Balcão</text><text x="16" y="40">Lateral (esq.)</text><text x="110" y="40">720 × 560</text><text x="16" y="54">Base</text><text x="110" y="54">562 × 540</text><text x="16" y="68">Porta</text><text x="110" y="68">716 × 596</text></g></svg></div>
+</div>
+</div></section>
+
+<section id="features"><div class="wrap two">
+<div class="art">
+<table>
+<tr><th>Peça</th><th>Medida (mm)</th><th>Qtd</th><th>Fita</th></tr>
+<tr><td>Lateral</td><td>720 × 560</td><td>2</td><td>frente</td></tr>
+<tr><td>Base</td><td>562 × 540</td><td>1</td><td>frente</td></tr>
+<tr><td>Fundo</td><td>708 × 598</td><td>1</td><td>—</td></tr>
+<tr><td>Porta</td><td>716 × 596</td><td>1</td><td>4 bordas</td></tr>
+</table>
+<p class="en" style="margin:8px 4px 0">Exemplo de lista de corte (valores ilustrativos).</p>
+</div>
+<div>
+<h2>O que vem na lista de corte?</h2>
+<ul class="tick">
+<li>Comprimento × largura e espessura de cada peça</li>
+<li>Quais bordas levam fita, e o total em metros</li>
+<li>Agrupada por armário, ou por medida com quantidades (maiores primeiro)</li>
+<li>Material e direção do veio</li>
+<li>Dobradiças, corrediças, puxadores, pés (ferragens)</li>
+<li>Plano de corte, aproveitamento das chapas e sobras</li>
+<li>Excel, CSV, PDF, impressão, envio para a loja de corte</li>
+</ul>
+</div>
+</div></section>
+
+<section id="faq" class="band"><div class="wrap">
+<h2>Perguntas frequentes</h2>
+<details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">É pago?</summary><p style="margin-top:8px">Tudo é grátis por 14 dias desde a primeira abertura, sem cartão. Depois do teste, projetar continua grátis; a página de Produção (lista de corte, ferragens, plano de corte e exportação) precisa do MEKSET Pro, uma assinatura mensal ou anual pelo Google Play. Você pode cancelar quando quiser no Google Play.</p></details>
+<details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">Em quais aparelhos funciona?</summary><p style="margin-top:8px">Celulares e tablets Android.</p></details>
+<details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">Funciona em milímetros?</summary><p style="margin-top:8px">Sim. O MEKSET calcula sempre em milímetros; você também pode ver em centímetros ou polegadas (com frações até 1/16").</p></details>
+<details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">Que tipo de armário ele faz?</summary><p style="margin-top:8px">Móveis planejados sem quadro (estilo europeu) em chapa, como MDP, MDF ou compensado: cozinhas, ilhas, guarda-roupas, buffets e armários embutidos.</p></details>
+<details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">Onde ficam meus projetos? Preciso de conta?</summary><p style="margin-top:8px">Projetos, medidas e listas ficam só no seu aparelho. Não precisa de conta. Você pode fazer backup de um projeto em arquivo .mekset e mandar para outro celular.</p></details>
+<details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">Como mando a lista de corte para a loja?</summary><p style="margin-top:8px">Na tela de Produção, compartilhe em Excel, CSV, CSV para máquina de corte ou PDF. "Enviar para a loja de corte" manda a lista de medidas como mensagem (WhatsApp, e-mail).</p></details>
+<details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">Posso confiar nas medidas?</summary><p style="margin-top:8px">As medidas da lista são finais (com fita de borda). Nos seus primeiros um ou dois trabalhos, recomendamos conferir também com a sua própria conta.</p></details>
+</div></section>
+<section class="band"><div class="wrap" style="text-align:center">
+<h2>Baixe o MEKSET</h2>
+<p class="lead" style="margin:0 auto 14px">Já no Google Play, com 14 dias grátis. Dúvidas ou sugestões? Escreva para support@mekset.com.</p>
+<a class="btn" href="https://play.google.com/store/apps/details?id=com.osiappstudio.mekset&hl=pt_BR">Baixe no Google Play</a><a class="btn alt" href="/guia/">Guia do usuário</a>
+</div></section>
+
+<footer><div class="wrap">
+<b>MEKSET</b> · Projeto de armários e lista de corte para marceneiros<br>
+<a href="/guia/">Guia do usuário</a> · <a href="/gizlilik/#en">Política de privacidade (em inglês)</a> · <a href="mailto:support@mekset.com">support@mekset.com</a> · <a href="/" hreflang="en" lang="en">English</a> · <a href="/tr/" hreflang="tr" lang="tr">Türkçe</a><br>
+<span style="opacity:.7">© OSI App Studio</span>
+</div></footer>
+<script data-goatcounter="https://mekset.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
