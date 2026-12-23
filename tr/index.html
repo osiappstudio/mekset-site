@@ -70,6 +70,19 @@ footer a{color:#e9b98d}
 .tag{display:inline-block;font-size:.75rem;font-weight:700;color:#fff;background:var(--cu);border-radius:999px;padding:1px 9px;margin-left:6px;vertical-align:middle}
 nav a.lang{font-weight:700;border:1px solid var(--cu);border-radius:999px;padding:2px 10px}
 @media(max-width:760px){header.top{flex-wrap:wrap;gap:6px}nav{width:100%;display:flex;flex-wrap:wrap;gap:4px 14px}nav a{margin-left:0;white-space:nowrap}}
+.qtop{grid-template-columns:1fr 1fr}.qtop figure{margin:0}.qtop .big{grid-column:1/-1}.qtop img{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 14px 30px -14px rgba(80,45,20,.5)}.qtop figure:not(.big) img{aspect-ratio:3/2;object-fit:cover}.qtop figcaption{margin-top:6px;font-size:.88rem;color:var(--mute);text-align:center}@media(max-width:430px){.qgrid{grid-template-columns:1fr 1fr}}.qgrid .card img{height:auto;aspect-ratio:1/2;object-fit:cover;object-position:top}
+
+.q3{grid-template-columns:repeat(3,1fr);margin-top:8px}.q3 figure,.qtop figure{margin:0}.q3 img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:14px;box-shadow:0 14px 30px -14px rgba(80,45,20,.5)}.q3 figcaption,.qtop figcaption{margin:6px 4px 0;font-size:.85rem;color:var(--mute);text-align:center}
+.qtop.gal figure:not(.big) img{aspect-ratio:1/1}
+.sub{font-size:1.15rem;margin:28px 0 10px;color:var(--ink)}
+.kredi{border:2px solid var(--cu2);margin-top:28px;padding:18px}.kredi h3{margin-top:0}.kredi:hover{transform:none}
+.kredi .two{align-items:start}.kredi h4{margin:0 0 6px;font-size:1rem;color:var(--cu)}.tbl{margin-top:16px}.tbl td:first-child{font-weight:600}
+@media(max-width:600px){.tbl tr:first-child{display:none}.tbl tr{display:block;padding:8px 0;border-bottom:1px solid var(--line)}.tbl td{display:flex;justify-content:space-between;gap:14px;border:0;padding:3px 10px;text-align:right}.tbl td:first-child{display:block;text-align:left;color:var(--cu)}.tbl td:not(:first-child)::before{content:attr(data-l);white-space:nowrap;color:var(--mute);text-align:left}}
+.fiyat{background:var(--sand);border-radius:12px;padding:16px;margin-top:14px}.fiyat small{color:#5d4d3e;font-size:.85rem}.fiyat .fbas{font-size:1.7rem;line-height:1.2;font-weight:800;color:var(--cu)}.fiyat .fbas,.fiyat .falt{text-wrap:balance}.fiyat .falt{font-weight:600;color:var(--ink);margin:2px 0 12px}
+.fgrid{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:10px;margin-bottom:10px}.fgrid div{min-width:0;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 6px;text-align:center}.fgrid .best{border:2px solid var(--cu)}.fgrid b,.fgrid small{display:block}.buyuk{display:block;font-size:1.25rem;font-weight:800;color:var(--cu);white-space:nowrap}.best .buyuk{font-size:1.5rem}
+@media(max-width:480px){.fiyat{padding:14px 10px}.fiyat .fbas{font-size:1.4rem}.fgrid{gap:5px;grid-template-columns:1.12fr 1fr 1fr}.fgrid div{padding:9px 2px}.fiyat .fgrid small{font-size:.7rem;line-height:1.4}.fgrid b{font-size:.84rem;white-space:nowrap}.buyuk{font-size:1rem}.best .buyuk{font-size:1.1rem}}
+.ycard img{height:auto;aspect-ratio:4/3;object-fit:cover}
+@media(max-width:430px){.q3{grid-template-columns:1fr 1fr}.q3 figure:last-child{grid-column:1/-1}}
 </style>
 </head>
 <body>
@@ -78,7 +91,7 @@ nav a.lang{font-weight:700;border:1px solid var(--cu);border-radius:999px;paddin
 <a class="brand" href="/tr/">
 <svg width="36" height="36" viewBox="0 0 100 100" role="img" aria-label="MEKSET logosu"><defs><clipPath id="c"><rect height="68" width="52" x="25" y="16"/></clipPath></defs><g clip-path="url(#c)"><rect fill="#A9692F" height="48" width="17" x="60" y="36"/><path d="M 24 8 L 52 45 L 80 8" fill="none" stroke="#CE9256" stroke-miterlimit="8" stroke-width="15"/><line stroke="#faf6f1" stroke-width="1.6" x1="52" x2="52" y1="30" y2="62"/></g><rect fill="#23252A" height="68" rx="1.2" stroke="#faf6f1" stroke-width="1.6" width="15" x="10" y="16"/><rect fill="#23252A" height="68" rx="1.2" stroke="#faf6f1" stroke-width="1.6" width="14" x="77" y="16"/></svg>
 MEKSET</a>
-<nav><a href="#yeni">Yenilikler</a><a href="#modeller">Dolaplar</a><a href="#mutfak">Örnek mutfak</a><a href="#nasil">Nasıl çalışır</a><a href="#sss">SSS</a><a href="/kilavuz/">Kılavuz</a><a href="/" hreflang="en" lang="en" class="lang">English</a><a href="/pt/" hreflang="pt-BR" lang="pt-BR" class="lang">Português</a></nav>
+<nav><a href="#quick">Hızlı dolap</a><a href="#yeni">Yenilikler</a><a href="#modeller">Dolaplar</a><a href="#mutfak">Örnek mutfak</a><a href="#nasil">Nasıl çalışır</a><a href="#sss">SSS</a><a href="/kilavuz/">Kılavuz</a><a href="/" hreflang="en" lang="en" class="lang">English</a><a href="/pt/" hreflang="pt-BR" lang="pt-BR" class="lang">Português</a></nav>
 </header>
 
 <div class="hero">
@@ -95,6 +108,48 @@ MEKSET</a>
 </div>
 </div>
 </div>
+
+<section id="quick"><div class="wrap">
+<h2>Yenilikler: Hızlı dolap <span class="tag">YENİ</span></h2>
+<p class="lead">Kâğıda çizdiğiniz dolabın fotoğrafını çekin ya da hazır başlangıçtan ilerleyin. Birkaç dokunuşla dolap 3D olur, kesim listesi hazırlanır.</p>
+<div class="grid qtop">
+<figure><a href="/img/q-cizim-tr.jpg"><img src="/img/q-cizim-tr.jpg" alt="Kâğıttaki dolap çizimi" loading="lazy"></a><figcaption>Kâğıttaki çizim</figcaption></figure>
+<figure><a href="/img/q-3d.jpg"><img src="/img/q-3d.jpg" alt="MEKSET 3D görünüm" loading="lazy"></a><figcaption>MEKSET 3D</figcaption></figure>
+<figure class="big"><a href="/img/q-gercek.jpg"><img src="/img/q-gercek.jpg" alt="Aynı mutfağın Gerçek görünümü" loading="lazy"></a><figcaption>Gerçek görünüm (yapay zekâ)</figcaption></figure>
+</div>
+<h3 class="sub">Bir örnek daha: pencereli mutfak, çıtalı cam</h3>
+<div class="grid q3">
+<figure><a href="/img/q2-cizim-tr.jpg"><img src="/img/q2-cizim-tr.jpg" alt="Kâğıttaki çizim" loading="lazy"></a><figcaption>Kâğıttaki çizim</figcaption></figure>
+<figure><a href="/img/q2-3d.jpg"><img src="/img/q2-3d.jpg" alt="MEKSET 3D" loading="lazy"></a><figcaption>MEKSET 3D</figcaption></figure>
+<figure><a href="/img/q2-gercek.jpg"><img src="/img/q2-gercek.jpg" alt="Gerçek görünüm (yapay zekâ)" loading="lazy"></a><figcaption>Gerçek görünüm (yapay zekâ)</figcaption></figure>
+</div>
+<div class="grid g4 qgrid" style="margin-top:28px">
+<div class="card"><a href="/img/q-okundu-tr.jpg"><img src="/img/q-okundu-tr.jpg" alt="Kâğıttan okunan dolap" loading="lazy"></a><h3>📷 Kâğıttan çek</h3><p>Çiziminizin fotoğrafını çekin; MEKSET dolapları, bölmeleri ve ölçüleri okur. Yazmadığınız ölçüyü kırmızı gösterir. Okuma her zaman kusursuz değildir: krokide dokunup düzeltirsiniz.</p></div>
+<div class="card"><a href="/img/q-menu-tr.jpg"><img src="/img/q-menu-tr.jpg" alt="Hızlı dolap menüsü" loading="lazy"></a><h3>🗂️ Ya da elle başla</h3><p>Mutfak, gardırop ya da büfe seçin. Enini ve tavanı yazın, başlangıç hazır gelir.</p></div>
+<div class="card"><a href="/img/q-duzen-tr.jpg"><img src="/img/q-duzen-tr.jpg" alt="Kat düzenleme" loading="lazy"></a><h3>👆 Dokun, değiştir</h3><p>Bir kata dokunun: kapak, çekmece, açık raf, cam, klapa. Kat bölün, dolap ekleyin, L köşe yapın.</p></div>
+<div class="card"><a href="/img/q-gardirop-tr.jpg"><img src="/img/q-gardirop-tr.jpg" alt="Aynalı ve vitrinli gardırop" loading="lazy"></a><h3>✨ Süsle</h3><p>Aynalı, vitrinli, çıtalı görünümleri tek dokunuşla deneyin.</p></div>
+</div>
+<h3 class="sub">Gerçek görünümden örnekler</h3>
+<div class="grid qtop gal">
+<figure><a href="/img/g-gardirop.jpg"><img src="/img/g-gardirop.jpg" alt="Aynalı gardırop" loading="lazy"></a><figcaption>Aynalı gardırop</figcaption></figure>
+<figure><a href="/img/g-mutfak-krem.jpg"><img src="/img/g-mutfak-krem.jpg" alt="Krem mutfak" loading="lazy"></a><figcaption>Krem mutfak</figcaption></figure>
+<figure class="big"><a href="/img/g-mutfak-mese.jpg"><img src="/img/g-mutfak-mese.jpg" alt="Meşe çerçeveli mutfak" loading="lazy"></a><figcaption>Meşe çerçeveli mutfak</figcaption></figure>
+</div>
+<p class="cap" style="text-align:left">Dolapların hepsi MEKSET'te kuruldu; resimleri yapay zekâ hazırladı.</p>
+<div class="card kredi" id="kredi"><h3>🖼️ Gerçek görünüm</h3><p>3D dolabınız fotoğraf gibi bir resme dönüşür; müşteriye WhatsApp ile gönderirsiniz. Dolabın kapağı, çekmecesi, penceresi ve aynası kendi yerinde kalır; ışık, tezgah ve dekor yapay zekâyla eklenir. Sonuç <b>temsilî görseldir</b>, göndermeden önce bir göz atın.</p>
+<div class="fiyat"><p class="fbas">Bir resim 44,40 TL</p><p class="falt">50 kredilik pakette, KDV dahil. 1 dolardan bile ucuz.</p><div class="fgrid"><div class=best><b>50 kredi</b><span class="buyuk">44,40 TL</span><small>resim başına<br>paket 2.219,99 TL</small></div><div><b>10 kredi</b><span class="buyuk">56 TL</span><small>resim başına<br>paket 559,99 TL</small></div><div><b>1 kredi</b><span class="buyuk">61,99 TL</span><small>tek resim</small></div></div><small>Aralık 2026 fiyatlarıdır, KDV dahildir. Son fiyatı Google Play gösterir.</small></div>
+<div class="two" style="margin-top:14px"><div><h4>Neden krediyle, neden abonelikten ayrı?</h4><p>Her resmi, o an sizin dolabınız için güçlü bir yapay zekâ sunucusu çizer ve her resmin ayrı bir maliyeti vardır. Bu yüzden abonelik ücretine katılmaz; kullandığınız kadar kredi alırsınız.</p></div>
+<ul class="tick"><li>1 resim = 1 kredi. Resim hazırlanamazsa kredi düşmez.</li><li>Abonelik gibi her ay para çekilmez; bir kez alırsınız, bitince isterseniz yine alırsınız.</li><li>Pro olmadan da kredi alabilirsiniz. Kredinin süresi dolmaz.</li><li>Pro'da her ay 1 resim hediye.</li><li>İstemezseniz hiç almayın: elle çizim, 3D ve kesim listesi kredi istemez.</li></ul></div>
+<div class="tbl"><table><tr><th></th><th>14 gün deneme</th><th>Deneme bitince</th><th>MEKSET Pro</th></tr><tr><td data-l="">Elle çizim, 3D, Sunum</td><td data-l="14 gün deneme">Ücretsiz</td><td data-l="Deneme bitince">Ücretsiz</td><td data-l="MEKSET Pro">Dahil</td></tr><tr><td data-l="">Kâğıttan çek (çizim okutma)</td><td data-l="14 gün deneme">Toplam 3</td><td data-l="Deneme bitince">Pro'da</td><td data-l="MEKSET Pro">Günde 6</td></tr><tr><td data-l="">Üretim: kesim listesi, hırdavat, plaka, maliyet</td><td data-l="14 gün deneme">Dahil</td><td data-l="Deneme bitince">Pro'da</td><td data-l="MEKSET Pro">Dahil</td></tr><tr><td data-l="">Gerçek görünüm (yapay zekâ resmi)</td><td data-l="14 gün deneme">Resim başına 1 kredi</td><td data-l="Deneme bitince">Resim başına 1 kredi</td><td data-l="MEKSET Pro">Ayda 1 hediye, sonra 1 kredi</td></tr></table></div>
+<p class="cap" style="text-align:left;margin:10px 0 0">Kâğıttan çek ve Gerçek görünüm internet ister; geri kalanı internetsiz çalışır.</p></div>
+<h3 class="sub">Bu sürümde gelen diğer yenilikler</h3>
+<div class="grid g4">
+<div class="card ycard"><a href="/img/y-kapi.jpg"><img src="/img/y-kapi.jpg" alt="Kapı, pencere ve üstü dolap" loading="lazy"></a><h3>🚪 Kapı, pencere ve üstü dolap</h3><p>Odanın kapısını ve penceresini duvara koyun, dolaplar ona göre dizilsin. Kapının üstüne kısa dolap tek dokunuşla gelir; kapı rengi seçilir.</p></div>
+<div class="card ycard"><a href="/img/y-ayna.jpg"><img src="/img/y-ayna.jpg" alt="Duvar aynası" loading="lazy"></a><h3>🪞 Duvar aynası</h3><p>Oval, yuvarlak ya da köşeli. Ölçüsünü yazın, parmakla yerine kaydırın.</p></div>
+<div class="card ycard"><a href="/img/y-davlumbaz.jpg"><img src="/img/y-davlumbaz.jpg" alt="Davlumbaz" loading="lazy"></a><h3>🍳 Davlumbaz</h3><p>Açıkta dursun, üstüne dolap gelsin ya da aspiratör dolabının içine girsin. Ocağa çok yakınsa uyarır.</p></div>
+<div class="card ycard"><a href="/img/y-cita.jpg"><img src="/img/y-cita.jpg" alt="Çıtalı cam" loading="lazy"></a><h3>🔲 Çıtalı cam</h3><p>Camlı kapakta 2 × 2, 2 × 3 ya da 3 × 3 çıta. Çıtalar ölçüleriyle kesim listesinde.</p></div>
+</div>
+</div></section>
 
 <section class="band"><div class="wrap">
 <div class="grid g4" style="text-align:center">
@@ -113,7 +168,7 @@ MEKSET</a>
 <div class="card"><h3>♻️ Az fire</h3><p>Kesim planı parçaları plakaya dizer; plaka sayısını, doluluğu ve kalan artığı gösterir.</p></div>
 <div class="card"><h3>💰 Maliyet ve teklif</h3><p>Plaka, bant, hırdavat fiyatınızı bir kez girin. İşçilik, kâr ve KDV ile müşteriye PDF teklif hazırlayın.</p></div>
 <div class="card"><h3>📤 Paylaşın</h3><p>Kesim listesini Excel, CSV, PDF olarak paylaşın ya da ebatlama atölyesine gönderin.</p></div>
-<div class="card"><h3>🔒 Verileriniz sizde</h3><p>Projeler yalnız cihazınızda saklanır. Hesap, reklam ve takip yoktur.</p></div>
+<div class="card"><h3>🔒 Verileriniz sizde</h3><p>Projeler yalnız cihazınızda saklanır. Hesap, reklam ve takip yoktur. Yalnız Kâğıttan çek ve Gerçek görünüm'de seçtiğiniz resim işlenmek için sunucuya gider.</p></div>
 <div class="card"><h3>🌍 Her ölçü birimi</h3><p>Milimetre, santimetre veya inç. Para birimini de siz seçersiniz. Uygulama Türkçe, İngilizce ve Portekizce (Brezilya).</p></div>
 </div>
 </div></section>
@@ -235,9 +290,10 @@ MEKSET</a>
 
 <section id="sss" class="band"><div class="wrap">
 <h2>Sık sorulan sorular</h2>
-<details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">Ücretli mi?</summary><p style="margin-top:8px">İlk açılıştan itibaren 14 gün boyunca her şey ücretsiz, kart gerekmez. Sonrasında tasarım ücretsiz kalır; Üretim sayfası (kesim listesi, hırdavat, levha planı ve dışa aktarma) için MEKSET Pro gerekir: Google Play'den aylık ya da yıllık abonelik. İstediğiniz zaman Google Play'den iptal edebilirsiniz.</p></details>
+<details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">Ücretli mi?</summary><p style="margin-top:8px">İlk açılıştan itibaren 14 gün ücretsiz, kart gerekmez; denemede 3 çizim okutma da vardır. Yalnız Gerçek görünüm resimleri abonelikten ayrıdır, krediyle alınır. Sonrasında tasarım ücretsiz kalır; Üretim sayfası (kesim listesi, hırdavat, levha planı ve dışa aktarma) için MEKSET Pro gerekir: Google Play'den aylık ya da yıllık abonelik. İstediğiniz zaman Google Play'den iptal edebilirsiniz.</p></details>
+<details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">Gerçek görünüm neden abonelikten ayrı?</summary><p style="margin-top:8px">Her resmi yapay zekâ sunucusu o an sizin için çizer ve her resmin ayrı maliyeti vardır. Aboneliğe katsaydık, hiç resim almayan ustanın da ücreti artardı. Bu yüzden kullandığınız kadar kredi alırsınız: 1 resim 1 kredi; 50 kredilik pakette bir resim 44,40 TL'ye gelir (KDV dahil). Pro'da her ay 1 resim hediyedir. Krediler Pro olmadan da alınır, süresi dolmaz.</p></details>
 <details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">Hangi cihazlarda çalışır?</summary><p style="margin-top:8px">Android telefon ve tablette çalışır.</p></details>
-<details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">Projelerim nerede saklanır? Hesap açmam gerekir mi?</summary><p style="margin-top:8px">Projeler, ölçüler ve listeler yalnız sizin cihazınızda saklanır. Hesap açmanız gerekmez. Projeyi .mekset dosyası olarak yedekleyip başka telefona yollayabilirsiniz.</p></details>
+<details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">Projelerim nerede saklanır? Hesap açmam gerekir mi?</summary><p style="margin-top:8px">Projeler, ölçüler ve listeler yalnız sizin cihazınızda saklanır. Kâğıttan çek ve Gerçek görünüm kullanırsanız o resim işlenmek için sunucuya gönderilir. Hesap açmanız gerekmez. Projeyi .mekset dosyası olarak yedekleyip başka telefona yollayabilirsiniz.</p></details>
 <details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">Kesim listesini atölyeye nasıl gönderirim?</summary><p style="margin-top:8px">Üretim ekranından Excel, CSV, kesim makinesi için CSV ya da PDF olarak paylaşın. "Ebatlamaya gönder" ebat listesini mesaj olarak yollar.</p></details>
 <details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">Ölçülere güvenebilir miyim?</summary><p style="margin-top:8px">Listedeki ölçüler bitmiş ölçüdür (bant dahil). İlk bir iki işte ölçüleri kendi hesabınızla da kontrol etmenizi öneririz.</p></details>
 </div></section>

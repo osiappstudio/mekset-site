@@ -71,6 +71,19 @@ footer a{color:#e9b98d}
 .tag{display:inline-block;font-size:.75rem;font-weight:700;color:#fff;background:var(--cu);border-radius:999px;padding:1px 9px;margin-left:6px;vertical-align:middle}
 nav a.lang{font-weight:700;border:1px solid var(--cu);border-radius:999px;padding:2px 10px}
 @media(max-width:760px){header.top{flex-wrap:wrap;gap:6px}nav{width:100%;display:flex;flex-wrap:wrap;gap:4px 14px}nav a{margin-left:0;white-space:nowrap}}
+.qtop{grid-template-columns:1fr 1fr}.qtop figure{margin:0}.qtop .big{grid-column:1/-1}.qtop img{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 14px 30px -14px rgba(80,45,20,.5)}.qtop figure:not(.big) img{aspect-ratio:3/2;object-fit:cover}.qtop figcaption{margin-top:6px;font-size:.88rem;color:var(--mute);text-align:center}@media(max-width:430px){.qgrid{grid-template-columns:1fr 1fr}}.qgrid .card img{height:auto;aspect-ratio:1/2;object-fit:cover;object-position:top}
+
+.q3{grid-template-columns:repeat(3,1fr);margin-top:8px}.q3 figure,.qtop figure{margin:0}.q3 img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:14px;box-shadow:0 14px 30px -14px rgba(80,45,20,.5)}.q3 figcaption,.qtop figcaption{margin:6px 4px 0;font-size:.85rem;color:var(--mute);text-align:center}
+.qtop.gal figure:not(.big) img{aspect-ratio:1/1}
+.sub{font-size:1.15rem;margin:28px 0 10px;color:var(--ink)}
+.kredi{border:2px solid var(--cu2);margin-top:28px;padding:18px}.kredi h3{margin-top:0}.kredi:hover{transform:none}
+.kredi .two{align-items:start}.kredi h4{margin:0 0 6px;font-size:1rem;color:var(--cu)}.tbl{margin-top:16px}.tbl td:first-child{font-weight:600}
+@media(max-width:600px){.tbl tr:first-child{display:none}.tbl tr{display:block;padding:8px 0;border-bottom:1px solid var(--line)}.tbl td{display:flex;justify-content:space-between;gap:14px;border:0;padding:3px 10px;text-align:right}.tbl td:first-child{display:block;text-align:left;color:var(--cu)}.tbl td:not(:first-child)::before{content:attr(data-l);white-space:nowrap;color:var(--mute);text-align:left}}
+.fiyat{background:var(--sand);border-radius:12px;padding:16px;margin-top:14px}.fiyat small{color:#5d4d3e;font-size:.85rem}.fiyat .fbas{font-size:1.7rem;line-height:1.2;font-weight:800;color:var(--cu)}.fiyat .fbas,.fiyat .falt{text-wrap:balance}.fiyat .falt{font-weight:600;color:var(--ink);margin:2px 0 12px}
+.fgrid{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:10px;margin-bottom:10px}.fgrid div{min-width:0;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 6px;text-align:center}.fgrid .best{border:2px solid var(--cu)}.fgrid b,.fgrid small{display:block}.buyuk{display:block;font-size:1.25rem;font-weight:800;color:var(--cu);white-space:nowrap}.best .buyuk{font-size:1.5rem}
+@media(max-width:480px){.fiyat{padding:14px 10px}.fiyat .fbas{font-size:1.4rem}.fgrid{gap:5px;grid-template-columns:1.12fr 1fr 1fr}.fgrid div{padding:9px 2px}.fiyat .fgrid small{font-size:.7rem;line-height:1.4}.fgrid b{font-size:.84rem;white-space:nowrap}.buyuk{font-size:1rem}.best .buyuk{font-size:1.1rem}}
+.ycard img{height:auto;aspect-ratio:4/3;object-fit:cover}
+@media(max-width:430px){.q3{grid-template-columns:1fr 1fr}.q3 figure:last-child{grid-column:1/-1}}
 </style>
 </head>
 <body>
@@ -79,7 +92,7 @@ nav a.lang{font-weight:700;border:1px solid var(--cu);border-radius:999px;paddin
 <a class="brand" href="/">
 <svg width="36" height="36" viewBox="0 0 100 100" role="img" aria-label="MEKSET logo"><defs><clipPath id="c"><rect height="68" width="52" x="25" y="16"/></clipPath></defs><g clip-path="url(#c)"><rect fill="#A9692F" height="48" width="17" x="60" y="36"/><path d="M 24 8 L 52 45 L 80 8" fill="none" stroke="#CE9256" stroke-miterlimit="8" stroke-width="15"/><line stroke="#faf6f1" stroke-width="1.6" x1="52" x2="52" y1="30" y2="62"/></g><rect fill="#23252A" height="68" rx="1.2" stroke="#faf6f1" stroke-width="1.6" width="15" x="10" y="16"/><rect fill="#23252A" height="68" rx="1.2" stroke="#faf6f1" stroke-width="1.6" width="14" x="77" y="16"/></svg>
 MEKSET</a>
-<nav><a href="#new">What's new</a><a href="#models">Cabinets</a><a href="#sample">Sample kitchen</a><a href="#how">How it works</a><a href="#faq">FAQ</a><a href="/guide/">Guide</a><a href="/tr/" hreflang="tr" lang="tr" class="lang">Türkçe</a><a href="/pt/" hreflang="pt-BR" lang="pt-BR" class="lang">Português</a></nav>
+<nav><a href="#quick">Quick cabinets</a><a href="#new">What's new</a><a href="#models">Cabinets</a><a href="#sample">Sample kitchen</a><a href="#how">How it works</a><a href="#faq">FAQ</a><a href="/guide/">Guide</a><a href="/tr/" hreflang="tr" lang="tr" class="lang">Türkçe</a><a href="/pt/" hreflang="pt-BR" lang="pt-BR" class="lang">Português</a></nav>
 </header>
 
 <div class="hero">
@@ -96,6 +109,48 @@ MEKSET</a>
 </div>
 </div>
 </div>
+
+<section id="quick"><div class="wrap">
+<h2>What's new: Quick cabinets <span class="tag">NEW</span></h2>
+<p class="lead">Take a photo of the cabinet you sketched on paper, or start from a ready layout. A few taps later it is in 3D and the cut list is ready.</p>
+<div class="grid qtop">
+<figure><a href="/img/q-cizim-en.jpg"><img src="/img/q-cizim-en.jpg" alt="Cabinet sketch on paper" loading="lazy"></a><figcaption>Sketch on paper</figcaption></figure>
+<figure><a href="/img/q-3d.jpg"><img src="/img/q-3d.jpg" alt="MEKSET 3D view" loading="lazy"></a><figcaption>MEKSET 3D</figcaption></figure>
+<figure class="big"><a href="/img/q-gercek.jpg"><img src="/img/q-gercek.jpg" alt="Real view of the same kitchen" loading="lazy"></a><figcaption>Real view (AI)</figcaption></figure>
+</div>
+<h3 class="sub">One more example: a kitchen with a window and glass bars</h3>
+<div class="grid q3">
+<figure><a href="/img/q2-cizim-en.jpg"><img src="/img/q2-cizim-en.jpg" alt="Sketch on paper" loading="lazy"></a><figcaption>Sketch on paper</figcaption></figure>
+<figure><a href="/img/q2-3d.jpg"><img src="/img/q2-3d.jpg" alt="MEKSET 3D" loading="lazy"></a><figcaption>MEKSET 3D</figcaption></figure>
+<figure><a href="/img/q2-gercek.jpg"><img src="/img/q2-gercek.jpg" alt="Real view (AI)" loading="lazy"></a><figcaption>Real view (AI)</figcaption></figure>
+</div>
+<div class="grid g4 qgrid" style="margin-top:28px">
+<div class="card"><a href="/img/q-okundu-en.jpg"><img src="/img/q-okundu-en.jpg" alt="Cabinets read from paper" loading="lazy"></a><h3>📷 Read from paper</h3><p>Take a photo of your sketch; MEKSET reads the cabinets, sections and sizes. A size you did not write is shown in red. Reading is not always perfect: tap the drawing to fix it.</p></div>
+<div class="card"><a href="/img/q-menu-en.jpg"><img src="/img/q-menu-en.jpg" alt="Quick cabinets menu" loading="lazy"></a><h3>🗂️ Or start by hand</h3><p>Pick a kitchen, wardrobe or buffet. Type the width and the ceiling, and a ready layout appears.</p></div>
+<div class="card"><a href="/img/q-duzen-en.jpg"><img src="/img/q-duzen-en.jpg" alt="Editing a level" loading="lazy"></a><h3>👆 Tap to change</h3><p>Tap a level: door, drawer, open shelf, glass, lift-up. Split levels, add cabinets, make an L corner.</p></div>
+<div class="card"><a href="/img/q-gardirop-en.jpg"><img src="/img/q-gardirop-en.jpg" alt="Wardrobe with mirror and glass" loading="lazy"></a><h3>✨ Decorate</h3><p>Try mirror, glass and slatted looks with one tap.</p></div>
+</div>
+<h3 class="sub">Real view examples</h3>
+<div class="grid qtop gal">
+<figure><a href="/img/g-gardirop.jpg"><img src="/img/g-gardirop.jpg" alt="Wardrobe with mirrors" loading="lazy"></a><figcaption>Wardrobe with mirrors</figcaption></figure>
+<figure><a href="/img/g-mutfak-krem.jpg"><img src="/img/g-mutfak-krem.jpg" alt="Cream kitchen" loading="lazy"></a><figcaption>Cream kitchen</figcaption></figure>
+<figure class="big"><a href="/img/g-mutfak-mese.jpg"><img src="/img/g-mutfak-mese.jpg" alt="Kitchen with an oak frame" loading="lazy"></a><figcaption>Kitchen with an oak frame</figcaption></figure>
+</div>
+<p class="cap" style="text-align:left">All cabinets were built in MEKSET; the pictures were made by AI.</p>
+<div class="card kredi" id="kredi"><h3>🖼️ Real view</h3><p>Your 3D cabinets become a photo-like picture you can send to the customer. Doors, drawers, window and mirror stay where they are; light, countertop and decor are added by AI. The result is an <b>illustration</b>, so take a look before you send it.</p>
+<div class="fiyat"><p class="fbas">A picture for less than $1</p><p class="falt">Only $0.72 per picture in the pack of 50</p><div class="fgrid"><div class=best><b>50 credits</b><span class="buyuk">$0.72</span><small>per picture<br>pack $35.99</small></div><div><b>10 credits</b><span class="buyuk">$0.90</span><small>per picture<br>pack $8.99</small></div><div><b>1 credit</b><span class="buyuk">$0.99</span><small>one picture</small></div></div><small>US prices before tax. Google Play shows the final price in your currency.</small></div>
+<div class="two" style="margin-top:14px"><div><h4>Why credits, and why separate from the subscription?</h4><p>A powerful AI server draws each picture for your cabinets at that moment, and every picture has its own cost. That is why it is not part of the subscription price: you buy credits for what you use.</p></div>
+<ul class="tick"><li>1 picture = 1 credit. If a picture cannot be made, no credit is used.</li><li>No monthly charge like a subscription: you buy once, and buy again only if you want to.</li><li>You can buy credits without Pro. Credits do not expire.</li><li>Pro includes 1 free picture every month.</li><li>Do not need it? Skip it: drawing, 3D and the cut list never use credits.</li></ul></div>
+<div class="tbl"><table><tr><th></th><th>14-day trial</th><th>After the trial</th><th>MEKSET Pro</th></tr><tr><td data-l="">Drawing by hand, 3D, presentation</td><td data-l="14-day trial">Free</td><td data-l="After the trial">Free</td><td data-l="MEKSET Pro">Included</td></tr><tr><td data-l="">Read from paper (sketch reading)</td><td data-l="14-day trial">3 in total</td><td data-l="After the trial">With Pro</td><td data-l="MEKSET Pro">6 a day</td></tr><tr><td data-l="">Production: cut list, hardware, sheets, cost</td><td data-l="14-day trial">Included</td><td data-l="After the trial">With Pro</td><td data-l="MEKSET Pro">Included</td></tr><tr><td data-l="">Real view (AI picture)</td><td data-l="14-day trial">1 credit per picture</td><td data-l="After the trial">1 credit per picture</td><td data-l="MEKSET Pro">1 free a month, then 1 credit</td></tr></table></div>
+<p class="cap" style="text-align:left;margin:10px 0 0">Read from paper and Real view need an internet connection; everything else works offline.</p></div>
+<h3 class="sub">Also new in this version</h3>
+<div class="grid g4">
+<div class="card ycard"><a href="/img/y-kapi.jpg"><img src="/img/y-kapi.jpg" alt="Door, window and cabinet above" loading="lazy"></a><h3>🚪 Door, window and cabinet above</h3><p>Put the room door and the window on the wall and fit the cabinets around them. A short cabinet above the door takes one tap; pick the door color.</p></div>
+<div class="card ycard"><a href="/img/y-ayna.jpg"><img src="/img/y-ayna.jpg" alt="Wall mirror" loading="lazy"></a><h3>🪞 Wall mirror</h3><p>Oval, round or rectangular. Type the size and drag it into place.</p></div>
+<div class="card ycard"><a href="/img/y-davlumbaz.jpg"><img src="/img/y-davlumbaz.jpg" alt="Hood" loading="lazy"></a><h3>🍳 Hood</h3><p>Leave it exposed, put a cabinet above it or hide it in a built-in hood cabinet. A warning appears if it is too close to the cooktop.</p></div>
+<div class="card ycard"><a href="/img/y-cita.jpg"><img src="/img/y-cita.jpg" alt="Glass with bars" loading="lazy"></a><h3>🔲 Glass with bars</h3><p>2 × 2, 2 × 3 or 3 × 3 bars on glass doors. The bars are in the cut list with their sizes.</p></div>
+</div>
+</div></section>
 
 <section class="band"><div class="wrap">
 <div class="grid g4" style="text-align:center">
@@ -114,7 +169,7 @@ MEKSET</a>
 <div class="card"><h3>♻️ Less waste</h3><p>The sheet layout nests the parts on full sheets and shows the sheet count, how full each sheet is and the largest offcut.</p></div>
 <div class="card"><h3>💰 Cost and quote</h3><p>Enter your sheet, banding and hardware prices once. Add labor, profit and tax, and send the customer a PDF quote.</p></div>
 <div class="card"><h3>📤 Share</h3><p>Share the cut list as Excel, CSV or PDF, or send it straight to your panel shop.</p></div>
-<div class="card"><h3>🔒 Your data stays with you</h3><p>Projects are stored only on your device. No account, no ads, no tracking.</p></div>
+<div class="card"><h3>🔒 Your data stays with you</h3><p>Projects are stored only on your device. No account, no ads, no tracking. Only with Read from paper and Real view, the picture you choose is sent to our server to be processed.</p></div>
 <div class="card"><h3>🌍 Any unit</h3><p>Millimeters, centimeters or inches (with fractions). You choose the currency too. The app is in English, Turkish and Portuguese (Brazil).</p></div>
 </div>
 </div></section>
@@ -235,11 +290,12 @@ MEKSET</a>
 
 <section id="faq" class="band"><div class="wrap">
 <h2>Frequently asked questions</h2>
-<details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">Is it paid?</summary><p style="margin-top:8px">Everything is free for 14 days from the first launch, no card needed. After that, designing stays free; the Production page (cut list, hardware, sheet layout and exports) needs MEKSET Pro, a monthly or yearly subscription on Google Play. You can cancel any time on Google Play.</p></details>
+<details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">Is it paid?</summary><p style="margin-top:8px">MEKSET is free for 14 days from the first launch, no card needed, including 3 sketch readings. Only Real view pictures are separate from the subscription and need credits. After that, designing stays free; the Production page (cut list, hardware, sheet layout and exports) needs MEKSET Pro, a monthly or yearly subscription on Google Play. You can cancel any time on Google Play.</p></details>
+<details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">Why is Real view separate from the subscription?</summary><p style="margin-top:8px">An AI server draws each picture for you, and every picture has its own cost. If it were part of the subscription, everyone would pay more, even those who never use it. So you buy credits for what you use: 1 picture, 1 credit; in the pack of 50 a picture comes to about $0.72. Pro includes 1 free picture every month. Credits can be bought without Pro and do not expire.</p></details>
 <details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">Which devices does it run on?</summary><p style="margin-top:8px">Android phones and tablets.</p></details>
 <details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">Does it work in inches?</summary><p style="margin-top:8px">Yes. Choose millimeters, centimeters or inches. In inches you can type and read fractions down to 1/16" (for example 23 5/8).</p></details>
 <details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">What kind of cabinets does it make?</summary><p style="margin-top:8px">Frameless (European-style) cabinets from sheet material such as melamine, MDF or plywood: kitchens, islands, wardrobes, sideboards and built-in cabinets. Face-frame cabinets are not supported yet.</p></details>
-<details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">Where are my projects stored? Do I need an account?</summary><p style="margin-top:8px">Projects, sizes and lists are stored only on your device. No account is needed. You can back up a project as a .mekset file and send it to another phone.</p></details>
+<details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">Where are my projects stored? Do I need an account?</summary><p style="margin-top:8px">Projects, sizes and lists are stored only on your device. If you use Read from paper or Real view, that picture is sent to our server to be processed. No account is needed. You can back up a project as a .mekset file and send it to another phone.</p></details>
 <details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">How do I send the cut list to the shop?</summary><p style="margin-top:8px">From the Production screen, share it as Excel, CSV, CSV for cutting machines, or PDF. "Send to panel shop" sends the size list as a message.</p></details>
 <details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">Can I trust the sizes?</summary><p style="margin-top:8px">Sizes in the list are finished sizes (including banding). For your first one or two jobs, we recommend checking them against your own calculation too.</p></details>
 </div></section>

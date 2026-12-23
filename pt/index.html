@@ -71,6 +71,19 @@ footer a{color:#e9b98d}
 .tag{display:inline-block;font-size:.75rem;font-weight:700;color:#fff;background:var(--cu);border-radius:999px;padding:1px 9px;margin-left:6px;vertical-align:middle}
 nav a.lang{font-weight:700;border:1px solid var(--cu);border-radius:999px;padding:2px 10px}
 @media(max-width:760px){header.top{flex-wrap:wrap;gap:6px}nav{width:100%;display:flex;flex-wrap:wrap;gap:4px 14px}nav a{margin-left:0;white-space:nowrap}}
+.qtop{grid-template-columns:1fr 1fr}.qtop figure{margin:0}.qtop .big{grid-column:1/-1}.qtop img{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 14px 30px -14px rgba(80,45,20,.5)}.qtop figure:not(.big) img{aspect-ratio:3/2;object-fit:cover}.qtop figcaption{margin-top:6px;font-size:.88rem;color:var(--mute);text-align:center}@media(max-width:430px){.qgrid{grid-template-columns:1fr 1fr}}.qgrid .card img{height:auto;aspect-ratio:1/2;object-fit:cover;object-position:top}
+
+.q3{grid-template-columns:repeat(3,1fr);margin-top:8px}.q3 figure,.qtop figure{margin:0}.q3 img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:14px;box-shadow:0 14px 30px -14px rgba(80,45,20,.5)}.q3 figcaption,.qtop figcaption{margin:6px 4px 0;font-size:.85rem;color:var(--mute);text-align:center}
+.qtop.gal figure:not(.big) img{aspect-ratio:1/1}
+.sub{font-size:1.15rem;margin:28px 0 10px;color:var(--ink)}
+.kredi{border:2px solid var(--cu2);margin-top:28px;padding:18px}.kredi h3{margin-top:0}.kredi:hover{transform:none}
+.kredi .two{align-items:start}.kredi h4{margin:0 0 6px;font-size:1rem;color:var(--cu)}.tbl{margin-top:16px}.tbl td:first-child{font-weight:600}
+@media(max-width:600px){.tbl tr:first-child{display:none}.tbl tr{display:block;padding:8px 0;border-bottom:1px solid var(--line)}.tbl td{display:flex;justify-content:space-between;gap:14px;border:0;padding:3px 10px;text-align:right}.tbl td:first-child{display:block;text-align:left;color:var(--cu)}.tbl td:not(:first-child)::before{content:attr(data-l);white-space:nowrap;color:var(--mute);text-align:left}}
+.fiyat{background:var(--sand);border-radius:12px;padding:16px;margin-top:14px}.fiyat small{color:#5d4d3e;font-size:.85rem}.fiyat .fbas{font-size:1.7rem;line-height:1.2;font-weight:800;color:var(--cu)}.fiyat .fbas,.fiyat .falt{text-wrap:balance}.fiyat .falt{font-weight:600;color:var(--ink);margin:2px 0 12px}
+.fgrid{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:10px;margin-bottom:10px}.fgrid div{min-width:0;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 6px;text-align:center}.fgrid .best{border:2px solid var(--cu)}.fgrid b,.fgrid small{display:block}.buyuk{display:block;font-size:1.25rem;font-weight:800;color:var(--cu);white-space:nowrap}.best .buyuk{font-size:1.5rem}
+@media(max-width:480px){.fiyat{padding:14px 10px}.fiyat .fbas{font-size:1.4rem}.fgrid{gap:5px;grid-template-columns:1.12fr 1fr 1fr}.fgrid div{padding:9px 2px}.fiyat .fgrid small{font-size:.7rem;line-height:1.4}.fgrid b{font-size:.84rem;white-space:nowrap}.buyuk{font-size:1rem}.best .buyuk{font-size:1.1rem}}
+.ycard img{height:auto;aspect-ratio:4/3;object-fit:cover}
+@media(max-width:430px){.q3{grid-template-columns:1fr 1fr}.q3 figure:last-child{grid-column:1/-1}}
 </style>
 </head>
 <body>
@@ -79,7 +92,7 @@ nav a.lang{font-weight:700;border:1px solid var(--cu);border-radius:999px;paddin
 <a class="brand" href="/pt/">
 <svg width="36" height="36" viewBox="0 0 100 100" role="img" aria-label="MEKSET logo"><defs><clipPath id="c"><rect height="68" width="52" x="25" y="16"/></clipPath></defs><g clip-path="url(#c)"><rect fill="#A9692F" height="48" width="17" x="60" y="36"/><path d="M 24 8 L 52 45 L 80 8" fill="none" stroke="#CE9256" stroke-miterlimit="8" stroke-width="15"/><line stroke="#faf6f1" stroke-width="1.6" x1="52" x2="52" y1="30" y2="62"/></g><rect fill="#23252A" height="68" rx="1.2" stroke="#faf6f1" stroke-width="1.6" width="15" x="10" y="16"/><rect fill="#23252A" height="68" rx="1.2" stroke="#faf6f1" stroke-width="1.6" width="14" x="77" y="16"/></svg>
 MEKSET</a>
-<nav><a href="#new">Novidades</a><a href="#models">Armários</a><a href="#sample">Cozinha de exemplo</a><a href="#how">Como funciona</a><a href="#faq">Perguntas</a><a href="/guia/">Guia</a><a href="/" hreflang="en" lang="en" class="lang">English</a><a href="/tr/" hreflang="tr" lang="tr" class="lang">Türkçe</a></nav>
+<nav><a href="#quick">Armário rápido</a><a href="#new">Novidades</a><a href="#models">Armários</a><a href="#sample">Cozinha de exemplo</a><a href="#how">Como funciona</a><a href="#faq">Perguntas</a><a href="/guia/">Guia</a><a href="/" hreflang="en" lang="en" class="lang">English</a><a href="/tr/" hreflang="tr" lang="tr" class="lang">Türkçe</a></nav>
 </header>
 
 <div class="hero">
@@ -96,6 +109,48 @@ MEKSET</a>
 </div>
 </div>
 </div>
+
+<section id="quick"><div class="wrap">
+<h2>Novidades: Armário rápido <span class="tag">NOVO</span></h2>
+<p class="lead">Fotografe o armário que você desenhou no papel ou comece com um layout pronto. Com poucos toques ele aparece em 3D e a lista de corte fica pronta.</p>
+<div class="grid qtop">
+<figure><a href="/img/q-cizim-pt.jpg"><img src="/img/q-cizim-pt.jpg" alt="Desenho do armário no papel" loading="lazy"></a><figcaption>Desenho no papel</figcaption></figure>
+<figure><a href="/img/q-3d.jpg"><img src="/img/q-3d.jpg" alt="Vista 3D do MEKSET" loading="lazy"></a><figcaption>MEKSET 3D</figcaption></figure>
+<figure class="big"><a href="/img/q-gercek.jpg"><img src="/img/q-gercek.jpg" alt="Visão real da mesma cozinha" loading="lazy"></a><figcaption>Visão real (IA)</figcaption></figure>
+</div>
+<h3 class="sub">Mais um exemplo: cozinha com janela e vidro com travessas</h3>
+<div class="grid q3">
+<figure><a href="/img/q2-cizim-pt.jpg"><img src="/img/q2-cizim-pt.jpg" alt="Desenho no papel" loading="lazy"></a><figcaption>Desenho no papel</figcaption></figure>
+<figure><a href="/img/q2-3d.jpg"><img src="/img/q2-3d.jpg" alt="MEKSET 3D" loading="lazy"></a><figcaption>MEKSET 3D</figcaption></figure>
+<figure><a href="/img/q2-gercek.jpg"><img src="/img/q2-gercek.jpg" alt="Visão real (IA)" loading="lazy"></a><figcaption>Visão real (IA)</figcaption></figure>
+</div>
+<div class="grid g4 qgrid" style="margin-top:28px">
+<div class="card"><a href="/img/q-okundu-pt.jpg"><img src="/img/q-okundu-pt.jpg" alt="Armários lidos do papel" loading="lazy"></a><h3>📷 Ler do papel</h3><p>Fotografe o seu desenho; o MEKSET lê os armários, as divisões e as medidas. A medida que você não escreveu aparece em vermelho. A leitura nem sempre é perfeita: toque no desenho para corrigir.</p></div>
+<div class="card"><a href="/img/q-menu-pt.jpg"><img src="/img/q-menu-pt.jpg" alt="Menu Armário rápido" loading="lazy"></a><h3>🗂️ Ou comece à mão</h3><p>Escolha cozinha, guarda-roupa ou buffet. Digite a largura e o teto e o layout aparece pronto.</p></div>
+<div class="card"><a href="/img/q-duzen-pt.jpg"><img src="/img/q-duzen-pt.jpg" alt="Edição de um nível" loading="lazy"></a><h3>👆 Toque e mude</h3><p>Toque num nível: porta, gaveta, nicho aberto, vidro, basculante. Divida níveis, adicione armários, faça um canto em L.</p></div>
+<div class="card"><a href="/img/q-gardirop-pt.jpg"><img src="/img/q-gardirop-pt.jpg" alt="Guarda-roupa com espelho e vitrine" loading="lazy"></a><h3>✨ Decorar</h3><p>Experimente espelho, vitrine e ripado com um toque.</p></div>
+</div>
+<h3 class="sub">Exemplos da Visão real</h3>
+<div class="grid qtop gal">
+<figure><a href="/img/g-gardirop.jpg"><img src="/img/g-gardirop.jpg" alt="Guarda-roupa com espelhos" loading="lazy"></a><figcaption>Guarda-roupa com espelhos</figcaption></figure>
+<figure><a href="/img/g-mutfak-krem.jpg"><img src="/img/g-mutfak-krem.jpg" alt="Cozinha creme" loading="lazy"></a><figcaption>Cozinha creme</figcaption></figure>
+<figure class="big"><a href="/img/g-mutfak-mese.jpg"><img src="/img/g-mutfak-mese.jpg" alt="Cozinha com moldura de carvalho" loading="lazy"></a><figcaption>Cozinha com moldura de carvalho</figcaption></figure>
+</div>
+<p class="cap" style="text-align:left">Todos os armários foram montados no MEKSET; as imagens foram feitas por IA.</p>
+<div class="card kredi" id="kredi"><h3>🖼️ Visão real</h3><p>O seu armário em 3D vira uma imagem com cara de foto para enviar ao cliente pelo WhatsApp. Portas, gavetas, janela e espelho ficam no lugar; luz, bancada e decoração são adicionadas pela IA. O resultado é uma <b>imagem ilustrativa</b>: confira antes de enviar.</p>
+<div class="fiyat"><p class="fbas">Uma imagem por menos de US$ 1</p><p class="falt">No pacote de 50, só US$ 0,72 por imagem</p><div class="fgrid"><div class=best><b>50 créditos</b><span class="buyuk">US$ 0,72</span><small>por imagem<br>pacote US$ 35,99</small></div><div><b>10 créditos</b><span class="buyuk">US$ 0,90</span><small>por imagem<br>pacote US$ 8,99</small></div><div><b>1 crédito</b><span class="buyuk">US$ 0,99</span><small>uma imagem</small></div></div><small>Preços sem impostos. O Google Play mostra o preço final na sua moeda.</small></div>
+<div class="two" style="margin-top:14px"><div><h4>Por que créditos, e por que fora da assinatura?</h4><p>Cada imagem é desenhada na hora, para o seu armário, por um servidor de IA potente, e cada imagem tem um custo próprio. Por isso ela não entra no preço da assinatura: você compra créditos conforme usa.</p></div>
+<ul class="tick"><li>1 imagem = 1 crédito. Se a imagem não puder ser feita, nenhum crédito é usado.</li><li>Não há cobrança mensal como na assinatura: você compra uma vez e só compra de novo se quiser.</li><li>Você pode comprar créditos sem o Pro. Os créditos não vencem.</li><li>O Pro inclui 1 imagem grátis por mês.</li><li>Não precisa? É só não usar: desenho, 3D e lista de corte nunca gastam créditos.</li></ul></div>
+<div class="tbl"><table><tr><th></th><th>Teste de 14 dias</th><th>Depois do teste</th><th>MEKSET Pro</th></tr><tr><td data-l="">Desenho à mão, 3D, apresentação</td><td data-l="Teste de 14 dias">Grátis</td><td data-l="Depois do teste">Grátis</td><td data-l="MEKSET Pro">Incluído</td></tr><tr><td data-l="">Ler do papel (leitura do desenho)</td><td data-l="Teste de 14 dias">3 no total</td><td data-l="Depois do teste">Com o Pro</td><td data-l="MEKSET Pro">6 por dia</td></tr><tr><td data-l="">Produção: lista de corte, ferragens, chapas, custo</td><td data-l="Teste de 14 dias">Incluído</td><td data-l="Depois do teste">Com o Pro</td><td data-l="MEKSET Pro">Incluído</td></tr><tr><td data-l="">Visão real (imagem por IA)</td><td data-l="Teste de 14 dias">1 crédito por imagem</td><td data-l="Depois do teste">1 crédito por imagem</td><td data-l="MEKSET Pro">1 grátis por mês, depois 1 crédito</td></tr></table></div>
+<p class="cap" style="text-align:left;margin:10px 0 0">Ler do papel e Visão real precisam de internet; o resto funciona sem internet.</p></div>
+<h3 class="sub">Outras novidades desta versão</h3>
+<div class="grid g4">
+<div class="card ycard"><a href="/img/y-kapi.jpg"><img src="/img/y-kapi.jpg" alt="Porta, janela e armário em cima" loading="lazy"></a><h3>🚪 Porta, janela e armário em cima</h3><p>Coloque a porta e a janela do ambiente na parede e encaixe os armários em volta. O armário baixo em cima da porta sai com um toque; escolha a cor da porta.</p></div>
+<div class="card ycard"><a href="/img/y-ayna.jpg"><img src="/img/y-ayna.jpg" alt="Espelho de parede" loading="lazy"></a><h3>🪞 Espelho de parede</h3><p>Oval, redondo ou retangular. Digite a medida e arraste até o lugar.</p></div>
+<div class="card ycard"><a href="/img/y-davlumbaz.jpg"><img src="/img/y-davlumbaz.jpg" alt="Coifa" loading="lazy"></a><h3>🍳 Coifa</h3><p>Deixe aparente, coloque um armário em cima ou esconda no armário do depurador. Avisa se ficar perto demais do cooktop.</p></div>
+<div class="card ycard"><a href="/img/y-cita.jpg"><img src="/img/y-cita.jpg" alt="Vidro com travessas" loading="lazy"></a><h3>🔲 Vidro com travessas</h3><p>Travessas 2 × 2, 2 × 3 ou 3 × 3 na porta de vidro. Elas entram na lista de corte com as medidas.</p></div>
+</div>
+</div></section>
 
 <section class="band"><div class="wrap">
 <div class="grid g4" style="text-align:center">
@@ -114,7 +169,7 @@ MEKSET</a>
 <div class="card"><h3>♻️ Menos perda</h3><p>O plano de corte distribui as peças nas chapas e mostra quantas chapas, o aproveitamento de cada uma e a maior sobra.</p></div>
 <div class="card"><h3>💰 Custo e orçamento</h3><p>Digite uma vez os preços de chapa, fita e ferragens. Some mão de obra, lucro e imposto e mande ao cliente um orçamento em PDF.</p></div>
 <div class="card"><h3>📤 Compartilhe</h3><p>Compartilhe a lista de corte em Excel, CSV ou PDF, ou mande direto para a loja que corta as chapas.</p></div>
-<div class="card"><h3>🔒 Seus dados ficam com você</h3><p>Os projetos ficam só no seu aparelho. Sem conta, sem anúncios, sem rastreamento.</p></div>
+<div class="card"><h3>🔒 Seus dados ficam com você</h3><p>Os projetos ficam só no seu aparelho. Sem conta, sem anúncios, sem rastreamento. Só em Ler do papel e Visão real a imagem escolhida vai ao nosso servidor para ser processada.</p></div>
 <div class="card"><h3>🌍 Qualquer unidade</h3><p>Milímetros, centímetros ou polegadas (com frações). Você também escolhe a moeda (real brasileiro incluso). O app está em português, inglês e turco.</p></div>
 </div>
 </div></section>
@@ -235,11 +290,12 @@ MEKSET</a>
 
 <section id="faq" class="band"><div class="wrap">
 <h2>Perguntas frequentes</h2>
-<details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">É pago?</summary><p style="margin-top:8px">Tudo é grátis por 14 dias desde a primeira abertura, sem cartão. Depois do teste, projetar continua grátis; a página de Produção (lista de corte, ferragens, plano de corte e exportação) precisa do MEKSET Pro, uma assinatura mensal ou anual pelo Google Play. Você pode cancelar quando quiser no Google Play.</p></details>
+<details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">É pago?</summary><p style="margin-top:8px">O MEKSET é grátis por 14 dias desde a primeira abertura, sem cartão, com 3 leituras de desenho incluídas. Só as imagens da Visão real ficam fora da assinatura e usam créditos. Depois do teste, projetar continua grátis; a página de Produção (lista de corte, ferragens, plano de corte e exportação) precisa do MEKSET Pro, uma assinatura mensal ou anual pelo Google Play. Você pode cancelar quando quiser no Google Play.</p></details>
+<details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">Por que a Visão real fica fora da assinatura?</summary><p style="margin-top:8px">Um servidor de IA desenha cada imagem para você, e cada imagem tem um custo próprio. Se ela entrasse na assinatura, todos pagariam mais, até quem nunca usa. Por isso você compra créditos conforme usa: 1 imagem, 1 crédito; no pacote de 50 cada imagem sai por cerca de US$ 0,72. O Pro inclui 1 imagem grátis por mês. Os créditos podem ser comprados sem o Pro e não vencem.</p></details>
 <details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">Em quais aparelhos funciona?</summary><p style="margin-top:8px">Celulares e tablets Android.</p></details>
 <details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">Funciona em milímetros?</summary><p style="margin-top:8px">Sim. O MEKSET calcula sempre em milímetros; você também pode ver em centímetros ou polegadas (com frações até 1/16").</p></details>
 <details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">Que tipo de armário ele faz?</summary><p style="margin-top:8px">Móveis planejados sem quadro (estilo europeu) em chapa, como MDP, MDF ou compensado: cozinhas, ilhas, guarda-roupas, buffets e armários embutidos.</p></details>
-<details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">Onde ficam meus projetos? Preciso de conta?</summary><p style="margin-top:8px">Projetos, medidas e listas ficam só no seu aparelho. Não precisa de conta. Você pode fazer backup de um projeto em arquivo .mekset e mandar para outro celular.</p></details>
+<details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">Onde ficam meus projetos? Preciso de conta?</summary><p style="margin-top:8px">Projetos, medidas e listas ficam só no seu aparelho. Se você usar Ler do papel ou Visão real, essa imagem é enviada ao nosso servidor para ser processada. Não precisa de conta. Você pode fazer backup de um projeto em arquivo .mekset e mandar para outro celular.</p></details>
 <details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">Como mando a lista de corte para a loja?</summary><p style="margin-top:8px">Na tela de Produção, compartilhe em Excel, CSV, CSV para máquina de corte ou PDF. "Enviar para a loja de corte" manda a lista de medidas como mensagem (WhatsApp, e-mail).</p></details>
 <details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">Posso confiar nas medidas?</summary><p style="margin-top:8px">As medidas da lista são finais (com fita de borda). Nos seus primeiros um ou dois trabalhos, recomendamos conferir também com a sua própria conta.</p></details>
 </div></section>
@@ -251,7 +307,7 @@ MEKSET</a>
 
 <footer><div class="wrap">
 <b>MEKSET</b> · Projeto de armários e lista de corte para marceneiros<br>
-<a href="/guia/">Guia do usuário</a> · <a href="/gizlilik/#en">Política de privacidade (em inglês)</a> · <a href="mailto:support@mekset.com">support@mekset.com</a> · <a href="/" hreflang="en" lang="en">English</a> · <a href="/tr/" hreflang="tr" lang="tr">Türkçe</a><br>
+<a href="/guia/">Guia do usuário</a> · <a href="/gizlilik/#pt">Política de privacidade (em inglês)</a> · <a href="mailto:support@mekset.com">support@mekset.com</a> · <a href="/" hreflang="en" lang="en">English</a> · <a href="/tr/" hreflang="tr" lang="tr">Türkçe</a><br>
 <span style="opacity:.7">© OSI App Studio</span>
 </div></footer>
 <script data-goatcounter="https://mekset.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
