@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MEKSET – Appli pour concevoir des meubles et sortir la liste de débit</title>
+<meta name="description" content="MEKSET : appli pour téléphone et tablette, pour menuisiers et agenceurs. Concevez cuisines et placards sur le mur et obtenez la liste de débit, la quincaillerie, le plan de découpe et le devis.">
+<link rel="canonical" href="https://mekset.com/fr/">
+<link rel="alternate" hreflang="tr" href="https://mekset.com/tr/">
+<link rel="alternate" hreflang="en" href="https://mekset.com/">
+<link rel="alternate" hreflang="pt-BR" href="https://mekset.com/pt/">
+<link rel="alternate" hreflang="es" href="https://mekset.com/es/">
+<link rel="alternate" hreflang="fr" href="https://mekset.com/fr/">
+<link rel="alternate" hreflang="x-default" href="https://mekset.com/">
+
+<style>
+:root{--cu:#a85a2a;--cu2:#ce9256;--ink:#2b2118;--bg:#faf6f1;--card:#fff;--sand:#f3e7d8;--line:#e3d5c5;--mute:#7a6a5a}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:var(--cu)}
+.wrap{max-width:980px;margin:0 auto;padding:0 18px}
+header.top{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.25rem;letter-spacing:.04em;color:var(--ink);text-decoration:none}
+nav a{margin-left:16px;text-decoration:none;font-size:.95rem}
+.hero{display:grid;grid-template-columns:.85fr 1.25fr;gap:28px;align-items:center;padding:30px 0 40px}
+.hero h1{font-size:2.3rem;line-height:1.15;margin:0 0 12px}
+.hero h1 span{color:var(--cu)}
+.hero p{font-size:1.08rem;color:#4a3a2c;margin:0 0 10px}
+.en{color:var(--mute);font-size:.95rem}
+.btn{display:inline-block;margin:10px 10px 0 0;padding:12px 20px;background:var(--cu);color:#fff;border-radius:10px;text-decoration:none;font-weight:600}
+.btn.alt{background:#fff;color:var(--cu);border:2px solid var(--cu)}
+.soon{display:inline-block;margin-top:10px;padding:5px 12px;border-radius:999px;background:var(--sand);color:#6b4a30;font-size:.88rem}
+.art{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px}
+.art svg{display:block;width:100%;height:auto}
+section{padding:34px 0}
+h2{font-size:1.55rem;margin:0 0 6px;color:var(--cu)}
+.lead{color:#4a3a2c;margin:0 0 20px;max-width:700px}
+.grid{display:grid;gap:14px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.card h3{margin:8px 0 2px;font-size:1.02rem}
+.card p{margin:0;color:#4a3a2c;font-size:.93rem}
+.card svg{display:block;width:100%;height:auto;border-radius:10px}
+.num{display:inline-flex;width:30px;height:30px;border-radius:50%;background:var(--cu);color:#fff;align-items:center;justify-content:center;font-weight:700}
+.band{background:var(--sand);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;font-size:.93rem;background:#fff;border-radius:10px;overflow:hidden}
+th,td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:left}
+th{background:var(--sand)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
+ul.tick{list-style:none;padding:0;margin:0}
+ul.tick li{padding:4px 0 4px 26px;position:relative}
+ul.tick li:before{content:"✓";position:absolute;left:0;color:var(--cu);font-weight:800}
+footer{background:var(--ink);color:#e9dccd;padding:26px 0;margin-top:30px;font-size:.93rem}
+footer a{color:#e9b98d}
+@media(max-width:760px){.hero,.two{grid-template-columns:1fr}.g3,.g4{grid-template-columns:1fr 1fr}.hero h1{font-size:1.8rem}nav a{margin-left:10px}}
+@media(max-width:430px){.g3,.g4{grid-template-columns:1fr}}
+.art img{display:block;width:100%;height:auto;border-radius:10px}.cap{margin:6px 4px 0;font-size:.85rem;color:var(--mute);text-align:center}.card img{display:block;width:100%;height:210px;object-fit:contain;background:var(--sand);border-radius:10px}.art.phone{max-width:340px;margin:0 auto}
+.art{position:relative;background:linear-gradient(160deg,#fff,#f3e7d8);padding:14px;border-radius:18px;box-shadow:0 30px 60px -20px rgba(80,45,20,.45),0 8px 18px rgba(80,45,20,.15)}
+.art::before{content:"";position:absolute;inset:-30px -20px auto auto;width:70%;height:70%;background:radial-gradient(circle,rgba(206,146,86,.35),transparent 70%);z-index:-1}
+.art img{box-shadow:inset 0 0 0 1px rgba(0,0,0,.06),0 2px 6px rgba(0,0,0,.15)}
+.card{transition:transform .25s,box-shadow .25s;box-shadow:0 10px 24px -12px rgba(80,45,20,.35)}
+.card:hover{transform:translateY(-4px);box-shadow:0 22px 40px -16px rgba(80,45,20,.5)}
+.card img{background:radial-gradient(circle at 50% 35%,#fff,#e9d9c4);box-shadow:inset 0 -14px 24px -14px rgba(80,45,20,.35)}
+.art.phone{background:#1d1712;padding:12px 10px;border-radius:30px;box-shadow:0 34px 60px -18px rgba(0,0,0,.6),inset 0 0 0 2px #3a2f27}
+.art.phone img{border-radius:18px;box-shadow:none}
+.art.phone .cap{color:#e9d9c4}
+.vidbox video{display:block;width:100%;height:auto;border-radius:14px;background:#000;box-shadow:0 20px 40px -18px rgba(80,45,20,.5)}
+.ucard img{height:auto;aspect-ratio:820/1180;object-fit:cover;object-position:top}
+.vcard.mcard video{aspect-ratio:4/3}
+.vcard video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:10px;background:#e9d9c4}
+.hero .art video{display:block;width:100%;height:auto;border-radius:10px}
+.tag{display:inline-block;font-size:.75rem;font-weight:700;color:#fff;background:var(--cu);border-radius:999px;padding:1px 9px;margin-left:6px;vertical-align:middle}
+nav a.lang{font-weight:700;border:1px solid var(--cu);border-radius:999px;padding:2px 10px}
+@media(max-width:760px){header.top{flex-wrap:wrap;gap:6px}nav{width:100%;display:flex;flex-wrap:wrap;gap:4px 14px}nav a{margin-left:0;white-space:nowrap}}
+.qtop{grid-template-columns:1fr 1fr}.qtop figure{margin:0}.qtop .big{grid-column:1/-1}.qtop img{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 14px 30px -14px rgba(80,45,20,.5)}.qtop figure:not(.big) img{aspect-ratio:3/2;object-fit:cover}.qtop figcaption{margin-top:6px;font-size:.88rem;color:var(--mute);text-align:center}@media(max-width:430px){.qgrid{grid-template-columns:1fr 1fr}}.qgrid .card img{height:auto;aspect-ratio:1/2;object-fit:cover;object-position:top}
+
+.q3{grid-template-columns:repeat(3,1fr);margin-top:8px}.q3 figure,.qtop figure{margin:0}.q3 img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:14px;box-shadow:0 14px 30px -14px rgba(80,45,20,.5)}.q3 figcaption,.qtop figcaption{margin:6px 4px 0;font-size:.85rem;color:var(--mute);text-align:center}
+.qtop.gal figure:not(.big) img{aspect-ratio:1/1}
+.sub{font-size:1.15rem;margin:28px 0 10px;color:var(--ink)}
+.kredi{border:2px solid var(--cu2);margin-top:28px;padding:18px}.kredi h3{margin-top:0}.kredi:hover{transform:none}
+.kredi .two{align-items:start}.kredi h4{margin:0 0 6px;font-size:1rem;color:var(--cu)}.tbl{margin-top:16px}.tbl td:first-child{font-weight:600}
+@media(max-width:600px){.tbl tr:first-child{display:none}.tbl tr{display:block;padding:8px 0;border-bottom:1px solid var(--line)}.tbl td{display:flex;justify-content:space-between;gap:14px;border:0;padding:3px 10px;text-align:right}.tbl td:first-child{display:block;text-align:left;color:var(--cu)}.tbl td:not(:first-child)::before{content:attr(data-l);white-space:nowrap;color:var(--mute);text-align:left}}
+.fiyat{background:var(--sand);border-radius:12px;padding:16px;margin-top:14px}.fiyat small{color:#5d4d3e;font-size:.85rem}.fiyat .fbas{font-size:1.7rem;line-height:1.2;font-weight:800;color:var(--cu)}.fiyat .fbas,.fiyat .falt{text-wrap:balance}.fiyat .falt{font-weight:600;color:var(--ink);margin:2px 0 12px}
+.fgrid{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:10px;margin-bottom:10px}.fgrid div{min-width:0;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 6px;text-align:center}.fgrid .best{border:2px solid var(--cu)}.fgrid b,.fgrid small{display:block}.buyuk{display:block;font-size:1.25rem;font-weight:800;color:var(--cu);white-space:nowrap}.best .buyuk{font-size:1.5rem}
+@media(max-width:480px){.fiyat{padding:14px 10px}.fiyat .fbas{font-size:1.4rem}.fgrid{gap:5px;grid-template-columns:1.12fr 1fr 1fr}.fgrid div{padding:9px 2px}.fiyat .fgrid small{font-size:.7rem;line-height:1.4}.fgrid b{font-size:.84rem;white-space:nowrap}.buyuk{font-size:1rem}.best .buyuk{font-size:1.1rem}}
+.ycard img{height:auto;aspect-ratio:4/3;object-fit:cover}
+@media(max-width:430px){.q3{grid-template-columns:1fr 1fr}.q3 figure:last-child{grid-column:1/-1}}
+nav{display:flex;flex-wrap:wrap;justify-content:flex-end;row-gap:6px}nav a{white-space:nowrap}@media(max-width:760px){nav{justify-content:flex-start}}
+html{overflow-x:clip}.two>*{min-width:0}@media(max-width:420px){.art table{font-size:.8rem}.art td,.art th{padding-left:5px;padding-right:5px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+<a class="brand" href="/fr/">
+<svg width="36" height="36" viewBox="0 0 100 100" role="img" aria-label="Logo MEKSET"><defs><clipPath id="c"><rect height="68" width="52" x="25" y="16"/></clipPath></defs><g clip-path="url(#c)"><rect fill="#A9692F" height="48" width="17" x="60" y="36"/><path d="M 24 8 L 52 45 L 80 8" fill="none" stroke="#CE9256" stroke-miterlimit="8" stroke-width="15"/><line stroke="#faf6f1" stroke-width="1.6" x1="52" x2="52" y1="30" y2="62"/></g><rect fill="#23252A" height="68" rx="1.2" stroke="#faf6f1" stroke-width="1.6" width="15" x="10" y="16"/><rect fill="#23252A" height="68" rx="1.2" stroke="#faf6f1" stroke-width="1.6" width="14" x="77" y="16"/></svg>
+MEKSET</a>
+<nav><a href="#quick">Meubles rapides</a><a href="#new">Nouveautés</a><a href="#models">Meubles</a><a href="#sample">Cuisine d'exemple</a><a href="#how">Comment ça marche</a><a href="#faq">FAQ</a><a href="/guide/">Guide</a><a href="#contact">Écrivez-nous</a><a href="/" hreflang="en" lang="en" class="lang">English</a><a href="/tr/" hreflang="tr" lang="tr" class="lang">Türkçe</a><a href="/pt/" hreflang="pt-BR" lang="pt-BR" class="lang">Português</a><a href="/es/" hreflang="es" lang="es" class="lang">Español</a></nav>
+</header>
+
+<div class="hero">
+<div>
+<span class="soon" style="margin:0 0 10px;font-weight:700">📱 Appli pour téléphone et tablette</span>
+<h1>Dessinez le meuble, votre <span>liste de débit</span> est prête.</h1>
+<p style="font-weight:600;color:var(--ink)">Combien de temps vous faut-il pour mesurer, dessiner, placer les meubles sur le mur, puis calculer chaque pièce et l'envoyer à la découpe ? Avec MEKSET, tout se fait en quelques minutes.</p>
+<p>MEKSET est une appli pour téléphone et tablette qui facilite la fabrication de meubles aux menuisiers et aux agenceurs. Entrez les dimensions du mur, placez les meubles, et l'appli donne la liste de toutes les pièces : dimensions, quantité et chants plaqués.</p>
+
+<a class="btn" href="https://play.google.com/store/apps/details?id=com.osiappstudio.mekset&hl=fr">Disponible sur Google Play</a><a class="btn alt" href="/guide/">Guide d'utilisation (en anglais)</a><br>
+<span class="soon">Déjà sur Google Play. 14 jours gratuits, sans carte bancaire.</span>
+<p style="margin:12px 0 0;font-size:.95rem"><b>Bientôt sur iPhone et iPad.</b> <a href="mailto:support@mekset.com?subject=MEKSET%20iPhone%20%2F%20iPad">Écrivez-nous et nous vous préviendrons dès sa sortie.</a></p>
+</div>
+<div class="art"><video autoplay muted loop playsinline preload="metadata" poster="/img/v-mutfak-2.jpg" aria-label="Cuisine en L avec un poteau, faite avec MEKSET"><source src="/video/mutfak-2.mp4" type="video/mp4"></video><p class="cap">Fait avec MEKSET : cuisine en L avec un poteau et des meubles hauts à portes relevables vitrées</p>
+</div>
+</div>
+</div>
+
+<section id="quick"><div class="wrap">
+<h2>Nouveauté : Meubles rapides <span class="tag">NOUVEAU</span></h2>
+<p class="lead">Prenez en photo le meuble que vous avez dessiné sur papier, ou partez d'une disposition prête. Quelques gestes plus tard, il est en 3D et la liste de débit est prête.</p>
+<div class="grid qtop">
+<figure><a href="/img/q-cizim-fr.jpg"><img src="/img/q-cizim-fr.jpg" alt="Croquis d'un meuble sur papier" loading="lazy"></a><figcaption>Croquis sur papier</figcaption></figure>
+<figure><a href="/img/q-3d.jpg"><img src="/img/q-3d.jpg" alt="Vue 3D de MEKSET" loading="lazy"></a><figcaption>MEKSET 3D</figcaption></figure>
+<figure class="big"><a href="/img/q-gercek.jpg"><img src="/img/q-gercek.jpg" alt="Vue réaliste de la même cuisine" loading="lazy"></a><figcaption>Vue réaliste (IA)</figcaption></figure>
+</div>
+<h3 class="sub">Un autre exemple : une cuisine avec une fenêtre et des vitres à croisillons</h3>
+<div class="grid q3">
+<figure><a href="/img/q2-cizim-fr.jpg"><img src="/img/q2-cizim-fr.jpg" alt="Croquis sur papier" loading="lazy"></a><figcaption>Croquis sur papier</figcaption></figure>
+<figure><a href="/img/q2-3d.jpg"><img src="/img/q2-3d.jpg" alt="MEKSET 3D" loading="lazy"></a><figcaption>MEKSET 3D</figcaption></figure>
+<figure><a href="/img/q2-gercek.jpg"><img src="/img/q2-gercek.jpg" alt="Vue réaliste (IA)" loading="lazy"></a><figcaption>Vue réaliste (IA)</figcaption></figure>
+</div>
+<div class="grid g4 qgrid" style="margin-top:28px">
+<div class="card"><a href="/img/q-okundu-fr.jpg"><img src="/img/q-okundu-fr.jpg" alt="Meubles lus sur le papier" loading="lazy"></a><h3>📷 Lire un croquis</h3><p>Prenez votre croquis en photo : MEKSET lit les meubles, les sections et les cotes. Une cote que vous n'avez pas écrite s'affiche en rouge. La lecture n'est pas toujours parfaite : touchez le dessin pour corriger.</p></div>
+<div class="card"><a href="/img/q-menu-fr.jpg"><img src="/img/q-menu-fr.jpg" alt="Menu Meubles rapides" loading="lazy"></a><h3>🗂️ Ou commencez à la main</h3><p>Choisissez cuisine, placard ou buffet. Entrez la largeur et le plafond : une disposition prête apparaît.</p></div>
+<div class="card"><a href="/img/q-duzen-fr.jpg"><img src="/img/q-duzen-fr.jpg" alt="Modification d'un niveau" loading="lazy"></a><h3>👆 Touchez pour modifier</h3><p>Touchez un niveau : porte, tiroir, étagère ouverte, vitre, porte relevable. Divisez les niveaux, ajoutez des meubles, faites un angle en L.</p></div>
+<div class="card"><a href="/img/q-gardirop-fr.jpg"><img src="/img/q-gardirop-fr.jpg" alt="Placard avec miroir et vitre" loading="lazy"></a><h3>✨ Décorez</h3><p>Essayez le miroir, la vitre et les tasseaux d'un seul geste.</p></div>
+</div>
+<h3 class="sub">Exemples de vue réaliste</h3>
+<div class="grid qtop gal">
+<figure><a href="/img/g-gardirop.jpg"><img src="/img/g-gardirop.jpg" alt="Placard avec miroirs" loading="lazy"></a><figcaption>Placard avec miroirs</figcaption></figure>
+<figure><a href="/img/g-mutfak-krem.jpg"><img src="/img/g-mutfak-krem.jpg" alt="Cuisine crème" loading="lazy"></a><figcaption>Cuisine crème</figcaption></figure>
+<figure class="big"><a href="/img/g-mutfak-mese.jpg"><img src="/img/g-mutfak-mese.jpg" alt="Cuisine avec encadrement en chêne" loading="lazy"></a><figcaption>Cuisine avec encadrement en chêne</figcaption></figure>
+</div>
+<p class="cap" style="text-align:left">Tous les meubles ont été montés dans MEKSET ; les images ont été faites par une IA.</p>
+<div class="card kredi" id="kredi"><h3>🖼️ Vue réaliste</h3><p>Vos meubles en 3D deviennent une image proche d'une photo, à envoyer au client. Portes, tiroirs, fenêtre et miroir restent à leur place ; la lumière, le plan de travail et la décoration sont ajoutés par l'IA. Le résultat est une <b>illustration</b> : regardez-la avant de l'envoyer.</p>
+<div class="fiyat"><p class="fbas">Une image pour moins de 1 $</p><p class="falt">Seulement 0,72 $ par image avec le pack de 50</p><div class="fgrid"><div class=best><b>50 crédits</b><span class="buyuk">0,72 $</span><small>par image<br>pack à 35,99 $</small></div><div><b>10 crédits</b><span class="buyuk">0,90 $</span><small>par image<br>pack à 8,99 $</small></div><div><b>1 crédit</b><span class="buyuk">0,99 $</span><small>une image</small></div></div><small>Prix pour les États-Unis, hors taxes. Google Play affiche le prix final dans votre monnaie.</small></div>
+<div class="two" style="margin-top:14px"><div><h4>Pourquoi des crédits, et pourquoi à part de l'abonnement ?</h4><p>Un puissant serveur d'IA dessine chaque image pour vos meubles sur le moment, et chaque image a son propre coût. C'est pourquoi elle n'est pas comprise dans le prix de l'abonnement : vous achetez des crédits selon vos besoins.</p></div>
+<ul class="tick"><li>1 image = 1 crédit. Si une image ne peut pas être faite, aucun crédit n'est utilisé.</li><li>Pas de prélèvement mensuel comme pour un abonnement : vous achetez une fois, et vous en rachetez seulement si vous le voulez.</li><li>Vous pouvez acheter des crédits sans Pro. Les crédits n'expirent pas.</li><li>Pro comprend 1 image gratuite chaque mois.</li><li>Vous n'en avez pas besoin ? Aucun souci : le dessin, la 3D et la liste de débit n'utilisent jamais de crédits.</li></ul></div>
+<div class="tbl"><table><tr><th></th><th>Essai de 14 jours</th><th>Après l'essai</th><th>MEKSET Pro</th></tr><tr><td data-l="">Dessin à la main, 3D, présentation</td><td data-l="Essai de 14 jours">Gratuit</td><td data-l="Après l'essai">Gratuit</td><td data-l="MEKSET Pro">Compris</td></tr><tr><td data-l="">Lire un croquis</td><td data-l="Essai de 14 jours">3 au total</td><td data-l="Après l'essai">Avec Pro</td><td data-l="MEKSET Pro">6 par jour</td></tr><tr><td data-l="">Production : liste de débit, quincaillerie, panneaux, coût</td><td data-l="Essai de 14 jours">Compris</td><td data-l="Après l'essai">Avec Pro</td><td data-l="MEKSET Pro">Compris</td></tr><tr><td data-l="">Vue réaliste (image par IA)</td><td data-l="Essai de 14 jours">1 crédit par image</td><td data-l="Après l'essai">1 crédit par image</td><td data-l="MEKSET Pro">1 gratuite par mois, puis 1 crédit</td></tr></table></div>
+<p class="cap" style="text-align:left;margin:10px 0 0">Lire un croquis et Vue réaliste ont besoin d'internet ; tout le reste fonctionne hors ligne.</p></div>
+<h3 class="sub">Aussi dans cette version</h3>
+<div class="grid g4">
+<div class="card ycard"><a href="/img/y-kapi.jpg"><img src="/img/y-kapi.jpg" alt="Porte, fenêtre et meuble au-dessus" loading="lazy"></a><h3>🚪 Porte, fenêtre et meuble au-dessus</h3><p>Placez la porte de la pièce et la fenêtre sur le mur, et disposez les meubles autour. Un petit meuble au-dessus de la porte s'ajoute d'un geste ; choisissez la couleur de la porte.</p></div>
+<div class="card ycard"><a href="/img/y-ayna.jpg"><img src="/img/y-ayna.jpg" alt="Miroir mural" loading="lazy"></a><h3>🪞 Miroir mural</h3><p>Ovale, rond ou rectangulaire. Entrez la dimension et faites-le glisser à sa place.</p></div>
+<div class="card ycard"><a href="/img/y-davlumbaz.jpg"><img src="/img/y-davlumbaz.jpg" alt="Hotte" loading="lazy"></a><h3>🍳 Hotte</h3><p>Laissez-la apparente, mettez un meuble au-dessus ou cachez-la dans un meuble de hotte. Un avertissement s'affiche si elle est trop près de la plaque de cuisson.</p></div>
+<div class="card ycard"><a href="/img/y-cita.jpg"><img src="/img/y-cita.jpg" alt="Vitre à croisillons" loading="lazy"></a><h3>🔲 Vitre à croisillons</h3><p>Croisillons de 2 × 2, 2 × 3 ou 3 × 3 sur les portes vitrées. Ils figurent dans la liste de débit avec leurs dimensions.</p></div>
+</div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<div class="grid g4" style="text-align:center">
+<div><b style="font-size:1.8rem;color:var(--cu)">3</b><br>étapes : Réglages · Conception · Production</div>
+<div><b style="font-size:1.8rem;color:var(--cu)">20+</b><br>meubles et dispositions prêts</div>
+<div><b style="font-size:1.8rem;color:var(--cu)">0</b><br>publicité, aucun compte nécessaire</div>
+<div><b style="font-size:1.8rem;color:var(--cu)">mm · cm · po</b><br>l'unité de votre choix, fractions de pouce jusqu'à 1/16"</div>
+</div>
+</div></section>
+
+<section id="why"><div class="wrap">
+<h2>Pensé pour l'atelier : simple et clair</h2>
+<p class="lead">Moins compliqué qu'un logiciel de CAO. Entrez la dimension, le meuble se cale contre le mur, la liste des pièces sort. Tout sur votre téléphone ou votre tablette. MEKSET fait des meubles à caisson, sans cadre de façade (style européen).</p>
+<div class="grid g3">
+<div class="card"><h3>📐 Moins d'erreurs de mesure</h3><p>Les dimensions des pièces suivent l'épaisseur du panneau, le fond, le chant et les jeux de porte que vous choisissez. Ce sont des dimensions finies.</p></div>
+<div class="card"><h3>♻️ Moins de pertes</h3><p>Le plan de découpe range les pièces sur des panneaux entiers et montre le nombre de panneaux, le remplissage de chacun et la plus grande chute.</p></div>
+<div class="card"><h3>💰 Coût et devis</h3><p>Entrez une fois vos prix de panneaux, de chants et de quincaillerie. Ajoutez main-d'œuvre, marge et TVA, et envoyez au client un devis en PDF.</p></div>
+<div class="card"><h3>📤 Partagez</h3><p>Partagez la liste de débit en Excel, CSV ou PDF, ou envoyez-la directement à votre atelier de découpe.</p></div>
+<div class="card"><h3>🔒 Vos données restent chez vous</h3><p>Les projets sont enregistrés seulement sur votre appareil. Ni compte, ni publicité, ni suivi. Seules les fonctions Lire un croquis et Vue réaliste envoient l'image que vous choisissez à notre serveur pour la traiter.</p></div>
+<div class="card"><h3>🌍 L'unité de votre choix</h3><p>Millimètres, centimètres ou pouces (avec fractions). Vous choisissez aussi la monnaie. L'appli est en français, anglais, espagnol, portugais (Brésil) et turc.</p></div>
+</div>
+</div></section>
+
+<section id="new"><div class="wrap">
+<h2>Que pouvez-vous faire avec MEKSET ?</h2>
+<p class="lead">Tout ce que vous voyez ci-dessous a été fait dans l'appli avec de vraies dimensions, et chaque meuble a sa liste de débit prête.</p>
+<div class="grid" style="grid-template-columns:repeat(2,1fr)">
+<div class="card vcard"><video autoplay muted loop playsinline preload="none" poster="/img/v-mutfak-2.jpg"><source src="/video/mutfak-2.mp4" type="video/mp4"></video><h3>Cuisine prête <span class="tag">Nouveau</span></h3><p>Touchez l'endroit de l'évier et de la plaque de cuisson, et la cuisine s'organise toute seule : poteau, hotte, meubles jusqu'au plafond, portes relevables vitrées et plan de travail.</p></div>
+<div class="card vcard"><video autoplay muted loop playsinline preload="none" poster="/img/v-bufe.jpg"><source src="/video/bufe.mp4" type="video/mp4"></video><h3>Buffet et vitrine <span class="tag">Nouveau</span></h3><p>Dispositions prêtes : vitrine, coin café, console, bar. Elles s'adaptent toutes seules à la largeur du mur.</p></div>
+<div class="card vcard"><video autoplay muted loop playsinline preload="none" poster="/img/v-gardirop.jpg"><source src="/video/gardirop.mp4" type="video/mp4"></video><h3>Placard avec portes à miroir <span class="tag">Nouveau</span></h3><p>Sections, tablettes, tringles, tiroirs ; portes à miroir et vitrées. Surmeuble à la hauteur que vous voulez.</p></div>
+<div class="card vcard"><video autoplay muted loop playsinline preload="none" poster="/img/v-gomme.jpg"><source src="/video/gomme.mp4" type="video/mp4"></video><h3>Meuble encastré <span class="tag">Nouveau</span></h3><p>Du sol au plafond, avec tablettes et plusieurs portes. Portes à cadre et sections vitrées aux extrémités.</p></div>
+<div class="card vcard"><video autoplay muted loop playsinline preload="none" poster="/img/v-adali.jpg"><source src="/video/adali-mutfak.mp4" type="video/mp4"></video><h3>Îlot et presqu'île <span class="tag">Nouveau</span></h3><p>Ajoutez un îlot à une ou deux faces, ou une presqu'île contre le mur. Extrémités droites ou arrondies, côté cascade, coin repas, panneau arrière rainuré. L'îlot se remplit tout seul de meubles et vous avertit si le passage fait moins de 100 cm.</p></div>
+<div class="card vcard"><video autoplay muted loop playsinline preload="none" poster="/img/v-adali-renk.jpg"><source src="/video/adali-renkler.mp4" type="video/mp4"></video><h3>Une cuisine, cinq couleurs</h3><p>Changez la couleur une seule fois dans Réglages du projet ; tous les meubles et l'îlot prennent la nouvelle couleur.</p></div>
+</div>
+<div class="grid" style="grid-template-columns:repeat(2,1fr);margin-top:14px">
+<div class="card"><a href="/img/k-bufe-acik.jpg"><img src="/img/k-bufe-acik.jpg" alt="Buffet sans portes" loading="lazy" style="height:auto;aspect-ratio:16/9;object-fit:cover"></a><h3>Buffet · sans portes</h3><p>Chaque section peut avoir une porte, des tiroirs ou rester ouverte. Le nombre de tablettes se choisit section par section.</p></div>
+<div class="card"><a href="/img/k-gardirop-acik.jpg"><img src="/img/k-gardirop-acik.jpg" alt="Intérieur du placard" loading="lazy" style="height:auto;aspect-ratio:16/9;object-fit:cover"></a><h3>Placard · intérieur</h3><p>Nombre de sections et de niveaux, tringle, tablettes et tiroirs ; surmeuble en haut.</p></div>
+</div>
+<div class="grid g3" style="margin-top:14px">
+<div class="card"><h3>🏝️ Îlot et presqu'île</h3><p>Un geste change chaque option : une ou deux faces, extrémités droites ou arrondies, îlot ou presqu'île, et le mur qu'il regarde. Cascade, coin repas et arrière rainuré ; les pièces de l'îlot vont dans la liste de débit.</p></div>
+<div class="card"><h3>🎨 16 couleurs</h3><p>Une seule couleur, ou des couleurs différentes pour le caisson et les portes. Portes lisses, à cadre, à cadre fin et rainurées ; plan de travail noir ou blanc.</p></div>
+<div class="card"><h3>📺 Mode Présentation</h3><p>Montrez la cuisine au client en plein écran, sans cotes, en la faisant tourner du doigt.</p></div>
+<div class="card"><h3>🧩 Modèle d'ensemble de meubles</h3><p>Enregistrez un ensemble de meubles qui vous plaît et placez-le dans un autre projet d'un seul geste.</p></div>
+<div class="card"><h3>🦵 Pieds à la place de la plinthe</h3><p>Pieds chromés apparents à la place de la plinthe, sur tous les meubles avec un seul réglage.</p></div>
+<div class="card"><h3>📏 Poteaux et niches</h3><p>Entrez le poteau une seule fois ; le meuble placé devant reçoit son encoche automatiquement.</p></div>
+<div class="card"><h3>🪵 Crédence et étagères murales</h3><p>Panneau lisse ou rainuré entre le plan de travail et les meubles hauts, avec étagère. Étagères murales ouvertes ; fileurs et joues à côté des meubles.</p></div>
+<div class="card"><h3>👑 Corniche et cache-lumière</h3><p>Corniche au-dessus des meubles hauts, cache-lumière en dessous ; leurs pièces s'ajoutent automatiquement à la liste de débit.</p></div>
+<div class="card"><h3>📤 Partagez le projet</h3><p>Sauvegardez le projet dans un fichier .mekset ou envoyez-le sur un autre téléphone ; il s'ouvre à l'identique.</p></div>
+</div>
+</div></section>
+<section id="production"><div class="wrap">
+<h2>Meubles terminés, listes de production prêtes</h2>
+<p class="lead">L'écran Production a quatre listes. Celles-ci viennent d'une cuisine de 46 meubles avec îlot ; touchez une image pour l'agrandir.</p>
+<div class="grid g4">
+<div class="card ucard"><a href="/img/u-kesim-fr.jpg"><img src="/img/u-kesim-fr.jpg" alt="Liste de débit" loading="lazy"></a><h3>Liste de débit</h3><p>Chaque pièce avec le code de son meuble : dimensions, épaisseur, chants. Aussi groupées par dimension, avec les quantités. Excel, CSV, CSV pour machine et PDF ; envoi à l'atelier de découpe.</p></div>
+<div class="card ucard"><a href="/img/u-hirdavat-fr.jpg"><img src="/img/u-hirdavat-fr.jpg" alt="Liste de quincaillerie" loading="lazy"></a><h3>Quincaillerie</h3><p>Charnières, coulisses, pieds, tringles, vis, verre : les totaux et la quantité pour chaque meuble.</p></div>
+<div class="card ucard"><a href="/img/u-fiyat-fr.jpg"><img src="/img/u-fiyat-fr.jpg" alt="Prix et devis" loading="lazy"></a><h3>Prix et devis</h3><p>Entrez vos propres prix ; partagez un devis avec coût, pertes, main-d'œuvre et TVA.</p></div>
+<div class="card ucard"><a href="/img/u-plan-fr.jpg"><img src="/img/u-plan-fr.jpg" alt="Plan de découpe" loading="lazy"></a><h3>Plan de découpe</h3><p>Les pièces sont rangées sur les panneaux : combien il en faut, le remplissage de chacun et la plus grande chute.</p></div>
+</div>
+</div></section>
+<section id="models" class="band"><div class="wrap">
+<h2>Modèles de meubles</h2>
+<p class="lead">Meubles bas, meubles hauts et colonnes ; les meubles d'angle, pour four, réfrigérateur et évier sont déjà prêts. Dimensions, portes et intérieur sont modifiables.</p>
+<div class="grid g3">
+<div class="card vcard mcard"><video autoplay muted loop playsinline preload="none" poster="/img/m-alt-dolap.jpg"><source src="/video/m-alt-dolap.mp4" type="video/mp4"></video><h3>Meuble bas</h3><p>Porte, tiroirs ou façade ouverte. Nombre de tablettes, réglables ou fixes. La porte s'ouvre à gauche ou à droite ; porte vitrée possible.</p></div>
+<div class="card vcard mcard"><video autoplay muted loop playsinline preload="none" poster="/img/m-ust-dolap.jpg"><source src="/video/m-ust-dolap.mp4" type="video/mp4"></video><h3>Meuble haut · porte relevable vitrée</h3><p>La porte s'ouvre à gauche, à droite ou vers le haut (relevable). Porte vitrée, nombre de tablettes ; corniche et cache-lumière.</p></div>
+<div class="card vcard mcard"><video autoplay muted loop playsinline preload="none" poster="/img/m-boy-dolap.jpg"><source src="/video/m-boy-dolap.mp4" type="video/mp4"></video><h3>Colonne · emplacement pour réfrigérateur</h3><p>Emplacement pour réfrigérateur avec une porte au-dessus. Dans une colonne divisée, vous choisissez le nombre de niveaux et de sections.</p></div>
+<div class="card vcard mcard"><video autoplay muted loop playsinline preload="none" poster="/img/m-firin-yeri.jpg"><source src="/video/m-firin-yeri.mp4" type="video/mp4"></video><h3>Emplacement pour four</h3><p>Niche de four réglable ; tiroir en dessous.</p></div>
+<div class="card vcard mcard"><video autoplay muted loop playsinline preload="none" poster="/img/m-cekmeceli.jpg"><source src="/video/m-cekmeceli.mp4" type="video/mp4"></video><h3>Meuble à tiroirs</h3><p>Nombre de tiroirs ; hauteurs égales ou tiroir du haut moins haut. Chaque tiroir peut avoir sa propre hauteur.</p></div>
+<div class="card vcard mcard"><video autoplay muted loop playsinline preload="none" poster="/img/m-davlumbaz.jpg"><source src="/video/m-davlumbaz.mp4" type="video/mp4"></video><h3>Emplacement pour hotte</h3><p>Hotte au-dessus de la plaque de cuisson ; meubles hauts à côté et au-dessus.</p></div>
+<div class="card vcard mcard"><video autoplay muted loop playsinline preload="none" poster="/img/m-kolon.jpg"><source src="/video/m-kolon.mp4" type="video/mp4"></video><h3>Poteau</h3><p>Entrez le poteau une seule fois ; le meuble placé devant reçoit son encoche automatiquement.</p></div>
+<div class="card vcard mcard"><video autoplay muted loop playsinline preload="none" poster="/img/m-kose.jpg"><source src="/video/m-kose.mp4" type="video/mp4"></video><h3>Angle en L</h3><p>Entrez la longueur des côtés gauche et droit ; les charnières d'angle pliantes s'ajoutent automatiquement à la liste de quincaillerie. Il y a aussi l'angle aveugle.</p></div>
+<div class="card vcard mcard"><video autoplay muted loop playsinline preload="none" poster="/img/m-evye.jpg"><source src="/video/m-evye.mp4" type="video/mp4"></video><h3>Meuble sous-évier</h3><p>Plan de travail noir ou blanc avec évier et robinet. Contre le mur ou sur l'îlot.</p></div>
+<div class="card vcard mcard"><a href="/img/m-ada.jpg"><img src="/img/m-ada.jpg" alt="Îlot de cuisine à extrémités arrondies" loading="lazy" style="height:auto;aspect-ratio:4/3;object-fit:cover"></a><h3>Îlot de cuisine · presqu'île</h3><p>Îlot à une ou deux faces, ou presqu'île contre le mur ; extrémités droites ou arrondies. L'îlot se remplit tout seul de meubles ; si vous changez sa longueur, les meubles s'adaptent.</p></div>
+<div class="card vcard mcard"><a href="/img/m-kahve.jpg"><img src="/img/m-kahve.jpg" alt="Coin café" loading="lazy" style="height:auto;aspect-ratio:4/3;object-fit:cover"></a><h3>Coin café</h3><p>Parmi les dispositions de buffet : meuble bas avec porte et tiroir, meubles à portes au-dessus, crédence rainurée avec étagère et colonne vitrée sur le côté.</p></div>
+</div>
+<p class="lead" style="margin-top:14px">Aussi : angle aveugle, emplacement pour lave-vaisselle, meubles latéraux, crédence et étagères murales. (Les images viennent de l'appli MEKSET.)</p>
+</div></section>
+
+<section id="sample"><div class="wrap two">
+<div>
+<h2>Cuisine d'exemple</h2>
+<p class="lead">À l'ouverture de l'appli, une cuisine en L vous attend, toute prête. Parcourez-la, vérifiez les cotes, regardez la liste de débit.</p>
+<ul class="tick">
+<li>Meubles bas et hauts déjà placés sur les murs</li>
+<li>Ouvrez le menu de n'importe quel meuble et changez ses dimensions et ses portes</li>
+<li>Liste de débit et plan de découpe déjà prêts sur l'exemple</li>
+<li>Touchez « Recommencer » pour revenir au départ</li>
+</ul>
+</div>
+<div class="art phone"><img src="/img/telefon-fr.jpg" alt="Écran Conception de MEKSET sur un téléphone" width="640" height="578"><p class="cap">Écran Conception : en bas, Retour, Meuble, Panneau, Finitions, FIT, Cotes et Production</p></div>
+</div></section>
+
+<section id="video"><div class="wrap">
+<h2>Regardez la vidéo</h2>
+<p class="lead">Du mur vide à la liste de débit : une cuisine faite avec MEKSET.</p>
+<div class="vidbox"><video controls preload="metadata" playsinline poster="/video/poster.jpg"><source src="/video/mekset-yapim.mp4" type="video/mp4"></video></div>
+</div></section>
+
+<section id="how" class="band"><div class="wrap">
+<h2>Comment ça marche ?</h2>
+<p class="lead">Trois étapes : régler, placer, lister.</p>
+<div class="grid g3">
+<div class="card"><span class="num">1</span><h3>Réglages du projet</h3><p>Choisissez le matériau, la couleur, les portes, les poignées, les charnières, la plinthe et la corniche. Vous le faites une seule fois ; les nouveaux meubles en tiennent compte.</p>
+<svg viewBox="0 0 200 90" style="margin-top:8px"><g font-family="system-ui,sans-serif" font-size="10"><rect x="8" y="10" width="44" height="18" rx="9" fill="#a85a2a"/><text x="30" y="23" text-anchor="middle" fill="#fff">Caisson</text><rect x="56" y="10" width="44" height="18" rx="9" fill="#fff" stroke="#a85a2a"/><text x="78" y="23" text-anchor="middle">Porte</text><rect x="104" y="10" width="44" height="18" rx="9" fill="#fff" stroke="#a85a2a"/><text x="126" y="23" text-anchor="middle">Base</text><rect x="152" y="10" width="38" height="18" rx="9" fill="#fff" stroke="#a85a2a"/><text x="171" y="23" text-anchor="middle">Haut</text></g><g fill="#fff" stroke="#e3d5c5"><rect x="8" y="38" width="182" height="14" rx="4"/><rect x="8" y="56" width="182" height="14" rx="4"/></g></svg></div>
+<div class="card"><span class="num">2</span><h3>Conception</h3><p>Entrez la largeur et la hauteur du mur. Choisissez le type de meuble, entrez ses dimensions et placez-le. Vous pouvez ajouter des poteaux et des niches.</p>
+<img src="/img/arac-cubugu-fr.jpg" alt="Barre d'outils de l'écran Conception" loading="lazy" style="height:auto;margin-top:8px;background:none;border-radius:8px;border:1px solid var(--line)"></div>
+<div class="card"><span class="num">3</span><h3>Production</h3><p>Liste de débit, quincaillerie, prix et plan de découpe sont prêts. Partagez, imprimez, envoyez à la découpe.</p>
+<svg viewBox="0 0 200 90" style="margin-top:8px"><g font-family="system-ui,sans-serif" font-size="9"><rect x="8" y="8" width="184" height="74" rx="6" fill="#fff" stroke="#e3d5c5"/><text x="16" y="24" font-weight="700">D1 · Meuble bas</text><text x="16" y="40">Côté (gauche)</text><text x="110" y="40">720 × 560</text><text x="16" y="54">Dessous</text><text x="110" y="54">562 × 540</text><text x="16" y="68">Porte</text><text x="110" y="68">716 × 596</text></g></svg></div>
+</div>
+</div></section>
+
+<section id="features"><div class="wrap two">
+<div class="art">
+<table>
+<tr><th>Pièce</th><th>Dimensions (mm)</th><th>Qté</th><th>Chants</th></tr>
+<tr><td>Côté</td><td>720 × 560</td><td>2</td><td>avant</td></tr>
+<tr><td>Dessous</td><td>562 × 540</td><td>1</td><td>avant</td></tr>
+<tr><td>Fond</td><td>708 × 598</td><td>1</td><td>—</td></tr>
+<tr><td>Porte</td><td>716 × 596</td><td>1</td><td>4 chants</td></tr>
+</table>
+<p class="en" style="margin:8px 4px 0">Exemple de liste de débit (chiffres donnés à titre d'exemple).</p>
+</div>
+<div>
+<h2>Que contient la liste de débit ?</h2>
+<ul class="tick">
+<li>Longueur × largeur et épaisseur de chaque pièce</li>
+<li>Les chants à plaquer et le total en mètres</li>
+<li>Groupée par meuble, ou par dimension avec les quantités (du plus grand au plus petit)</li>
+<li>Matériau et sens du fil</li>
+<li>Charnières, coulisses, poignées, pieds (quincaillerie)</li>
+<li>Plan de découpe, remplissage des panneaux et chutes</li>
+<li>Excel, CSV, PDF, impression, envoi à l'atelier de découpe</li>
+</ul>
+</div>
+</div></section>
+
+<section id="faq" class="band"><div class="wrap">
+<h2>Questions fréquentes</h2>
+<details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">Est-ce payant ?</summary><p style="margin-top:8px">MEKSET est gratuit pendant 14 jours à partir de la première ouverture, sans carte bancaire, avec 3 lectures de croquis comprises. Seules les images de Vue réaliste sont à part de l'abonnement et demandent des crédits. Ensuite, la conception reste gratuite ; la page Production (liste de débit, quincaillerie, plan de découpe et fichiers) demande MEKSET Pro, un abonnement mensuel ou annuel sur Google Play. Vous pouvez résilier quand vous voulez sur Google Play.</p></details>
+<details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">Pourquoi Vue réaliste est-elle à part de l'abonnement ?</summary><p style="margin-top:8px">Un serveur d'IA dessine chaque image pour vous, et chaque image a son propre coût. Si elle était comprise dans l'abonnement, tout le monde paierait plus, même ceux qui ne s'en servent jamais. Vous achetez donc des crédits selon vos besoins : 1 image, 1 crédit ; avec le pack de 50, une image revient à environ 0,72 $. Pro comprend 1 image gratuite chaque mois. Les crédits s'achètent aussi sans Pro et n'expirent pas.</p></details>
+<details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">Sur quels appareils fonctionne-t-elle ?</summary><p style="margin-top:8px">Sur les téléphones et tablettes Android.</p></details>
+<details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">Fonctionne-t-elle en pouces ?</summary><p style="margin-top:8px">Oui. Choisissez millimètres, centimètres ou pouces. En pouces, vous pouvez écrire et lire des fractions jusqu'à 1/16" (par exemple 23 5/8).</p></details>
+<details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">Quel type de meubles fait-elle ?</summary><p style="margin-top:8px">Des meubles à caisson, sans cadre de façade (style européen), en panneaux de mélaminé, MDF ou contreplaqué : cuisines, îlots, placards, buffets et meubles encastrés. Les meubles à cadre de façade (style américain) ne sont pas encore pris en charge.</p></details>
+<details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">Où sont enregistrés mes projets ? Me faut-il un compte ?</summary><p style="margin-top:8px">Les projets, les dimensions et les listes sont enregistrés seulement sur votre appareil. Si vous utilisez Lire un croquis ou Vue réaliste, cette image est envoyée à notre serveur pour être traitée. Aucun compte n'est nécessaire. Vous pouvez sauvegarder un projet dans un fichier .mekset et l'envoyer sur un autre téléphone.</p></details>
+<details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">Comment envoyer la liste de débit à l'atelier de découpe ?</summary><p style="margin-top:8px">Depuis l'écran Production, partagez-la en Excel, CSV, CSV pour machine de découpe ou PDF. « Envoyer à la découpe » envoie la liste des dimensions par message.</p></details>
+<details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:700">Puis-je me fier aux dimensions ?</summary><p style="margin-top:8px">Les dimensions de la liste sont des dimensions finies (chants compris). Pour vos deux premiers travaux, nous vous conseillons de les comparer aussi avec votre propre calcul.</p></details>
+</div></section>
+<section id="contact" class="band"><div class="wrap" style="text-align:center">
+<h2>Installez MEKSET</h2>
+<p class="lead" style="margin:0 auto 14px">Déjà sur Google Play, gratuit pendant 14 jours. Une question ou une idée ? Écrivez à <a href="mailto:support@mekset.com">support@mekset.com</a>.</p>
+<a class="btn" href="https://play.google.com/store/apps/details?id=com.osiappstudio.mekset&hl=fr">Disponible sur Google Play</a><a class="btn alt" href="/guide/">Guide d'utilisation (en anglais)</a><a class="btn alt" href="mailto:support@mekset.com?subject=MEKSET">Écrivez-nous</a>
+</div></section>
+
+<footer><div class="wrap">
+<b>MEKSET</b> · Conception de meubles et listes de débit pour menuisiers et agenceurs<br>
+<a href="/guide/">Guide d'utilisation (en anglais)</a> · <a href="/gizlilik/#en">Politique de confidentialité (en anglais)</a> · <a href="mailto:support@mekset.com">support@mekset.com</a> · <a href="/" hreflang="en" lang="en">English</a> · <a href="/tr/" hreflang="tr" lang="tr">Türkçe</a> · <a href="/pt/" hreflang="pt-BR" lang="pt-BR">Português</a> · <a href="/es/" hreflang="es" lang="es">Español</a><br>
+<span style="opacity:.7">© OSI App Studio</span>
+</div></footer>
+<script data-goatcounter="https://mekset.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
